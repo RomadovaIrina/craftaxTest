@@ -1,0 +1,902 @@
+[
+ {
+  "episode_id": "final_eval-place_table-0000",
+  "goal": "place_table",
+  "map_seed": 30477803,
+  "env_seed": 30977803,
+  "gen_seed": 30477803,
+  "split": "final_eval",
+  "core30": true
+ },
+ {
+  "episode_id": "final_eval-place_table-0001",
+  "goal": "place_table",
+  "map_seed": 30447589,
+  "env_seed": 30947589,
+  "gen_seed": 30447589,
+  "split": "final_eval",
+  "core30": true
+ },
+ {
+  "episode_id": "final_eval-place_table-0002",
+  "goal": "place_table",
+  "map_seed": 30336708,
+  "env_seed": 30836708,
+  "gen_seed": 30336708,
+  "split": "final_eval",
+  "core30": true
+ },
+ {
+  "episode_id": "final_eval-place_table-0003",
+  "goal": "place_table",
+  "map_seed": 30190648,
+  "env_seed": 30690648,
+  "gen_seed": 30190648,
+  "split": "final_eval",
+  "core30": true
+ },
+ {
+  "episode_id": "final_eval-place_table-0004",
+  "goal": "place_table",
+  "map_seed": 30225103,
+  "env_seed": 30725103,
+  "gen_seed": 30225103,
+  "split": "final_eval",
+  "core30": true
+ },
+ {
+  "episode_id": "final_eval-place_table-0005",
+  "goal": "place_table",
+  "map_seed": 30338330,
+  "env_seed": 30838330,
+  "gen_seed": 30338330,
+  "split": "final_eval",
+  "core30": true
+ },
+ {
+  "episode_id": "final_eval-place_table-0006",
+  "goal": "place_table",
+  "map_seed": 30430100,
+  "env_seed": 30930100,
+  "gen_seed": 30430100,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-place_table-0007",
+  "goal": "place_table",
+  "map_seed": 30165199,
+  "env_seed": 30665199,
+  "gen_seed": 30165199,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-place_table-0008",
+  "goal": "place_table",
+  "map_seed": 30108087,
+  "env_seed": 30608087,
+  "gen_seed": 30108087,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-place_table-0009",
+  "goal": "place_table",
+  "map_seed": 30279155,
+  "env_seed": 30779155,
+  "gen_seed": 30279155,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-place_table-0010",
+  "goal": "place_table",
+  "map_seed": 30087081,
+  "env_seed": 30587081,
+  "gen_seed": 30087081,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-place_table-0011",
+  "goal": "place_table",
+  "map_seed": 30302523,
+  "env_seed": 30802523,
+  "gen_seed": 30302523,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-place_table-0012",
+  "goal": "place_table",
+  "map_seed": 30363147,
+  "env_seed": 30863147,
+  "gen_seed": 30363147,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-place_table-0013",
+  "goal": "place_table",
+  "map_seed": 30149148,
+  "env_seed": 30649148,
+  "gen_seed": 30149148,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-place_table-0014",
+  "goal": "place_table",
+  "map_seed": 30200078,
+  "env_seed": 30700078,
+  "gen_seed": 30200078,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-place_table-0015",
+  "goal": "place_table",
+  "map_seed": 30231521,
+  "env_seed": 30731521,
+  "gen_seed": 30231521,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-place_table-0016",
+  "goal": "place_table",
+  "map_seed": 30109951,
+  "env_seed": 30609951,
+  "gen_seed": 30109951,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-place_table-0017",
+  "goal": "place_table",
+  "map_seed": 30224262,
+  "env_seed": 30724262,
+  "gen_seed": 30224262,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-place_table-0018",
+  "goal": "place_table",
+  "map_seed": 30029309,
+  "env_seed": 30529309,
+  "gen_seed": 30029309,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-place_table-0019",
+  "goal": "place_table",
+  "map_seed": 30477317,
+  "env_seed": 30977317,
+  "gen_seed": 30477317,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-make_wood_pickaxe-0000",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 30368868,
+  "env_seed": 30868868,
+  "gen_seed": 30368868,
+  "split": "final_eval",
+  "core30": true
+ },
+ {
+  "episode_id": "final_eval-make_wood_pickaxe-0001",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 30384746,
+  "env_seed": 30884746,
+  "gen_seed": 30384746,
+  "split": "final_eval",
+  "core30": true
+ },
+ {
+  "episode_id": "final_eval-make_wood_pickaxe-0002",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 30190758,
+  "env_seed": 30690758,
+  "gen_seed": 30190758,
+  "split": "final_eval",
+  "core30": true
+ },
+ {
+  "episode_id": "final_eval-make_wood_pickaxe-0003",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 30353766,
+  "env_seed": 30853766,
+  "gen_seed": 30353766,
+  "split": "final_eval",
+  "core30": true
+ },
+ {
+  "episode_id": "final_eval-make_wood_pickaxe-0004",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 30404237,
+  "env_seed": 30904237,
+  "gen_seed": 30404237,
+  "split": "final_eval",
+  "core30": true
+ },
+ {
+  "episode_id": "final_eval-make_wood_pickaxe-0005",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 30189723,
+  "env_seed": 30689723,
+  "gen_seed": 30189723,
+  "split": "final_eval",
+  "core30": true
+ },
+ {
+  "episode_id": "final_eval-make_wood_pickaxe-0006",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 30358482,
+  "env_seed": 30858482,
+  "gen_seed": 30358482,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-make_wood_pickaxe-0007",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 30367740,
+  "env_seed": 30867740,
+  "gen_seed": 30367740,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-make_wood_pickaxe-0008",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 30119321,
+  "env_seed": 30619321,
+  "gen_seed": 30119321,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-make_wood_pickaxe-0009",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 30380333,
+  "env_seed": 30880333,
+  "gen_seed": 30380333,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-make_wood_pickaxe-0010",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 30421158,
+  "env_seed": 30921158,
+  "gen_seed": 30421158,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-make_wood_pickaxe-0011",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 30165247,
+  "env_seed": 30665247,
+  "gen_seed": 30165247,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-make_wood_pickaxe-0012",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 30070523,
+  "env_seed": 30570523,
+  "gen_seed": 30070523,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-make_wood_pickaxe-0013",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 30391797,
+  "env_seed": 30891797,
+  "gen_seed": 30391797,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-make_wood_pickaxe-0014",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 30187645,
+  "env_seed": 30687645,
+  "gen_seed": 30187645,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-make_wood_pickaxe-0015",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 30294188,
+  "env_seed": 30794188,
+  "gen_seed": 30294188,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-make_wood_pickaxe-0016",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 30002237,
+  "env_seed": 30502237,
+  "gen_seed": 30002237,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-make_wood_pickaxe-0017",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 30116627,
+  "env_seed": 30616627,
+  "gen_seed": 30116627,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-make_wood_pickaxe-0018",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 30460204,
+  "env_seed": 30960204,
+  "gen_seed": 30460204,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-make_wood_pickaxe-0019",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 30369406,
+  "env_seed": 30869406,
+  "gen_seed": 30369406,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-collect_stone-0000",
+  "goal": "collect_stone",
+  "map_seed": 30144039,
+  "env_seed": 30644039,
+  "gen_seed": 30144039,
+  "split": "final_eval",
+  "core30": true
+ },
+ {
+  "episode_id": "final_eval-collect_stone-0001",
+  "goal": "collect_stone",
+  "map_seed": 30379146,
+  "env_seed": 30879146,
+  "gen_seed": 30379146,
+  "split": "final_eval",
+  "core30": true
+ },
+ {
+  "episode_id": "final_eval-collect_stone-0002",
+  "goal": "collect_stone",
+  "map_seed": 30107640,
+  "env_seed": 30607640,
+  "gen_seed": 30107640,
+  "split": "final_eval",
+  "core30": true
+ },
+ {
+  "episode_id": "final_eval-collect_stone-0003",
+  "goal": "collect_stone",
+  "map_seed": 30423701,
+  "env_seed": 30923701,
+  "gen_seed": 30423701,
+  "split": "final_eval",
+  "core30": true
+ },
+ {
+  "episode_id": "final_eval-collect_stone-0004",
+  "goal": "collect_stone",
+  "map_seed": 30302950,
+  "env_seed": 30802950,
+  "gen_seed": 30302950,
+  "split": "final_eval",
+  "core30": true
+ },
+ {
+  "episode_id": "final_eval-collect_stone-0005",
+  "goal": "collect_stone",
+  "map_seed": 30244431,
+  "env_seed": 30744431,
+  "gen_seed": 30244431,
+  "split": "final_eval",
+  "core30": true
+ },
+ {
+  "episode_id": "final_eval-collect_stone-0006",
+  "goal": "collect_stone",
+  "map_seed": 30344906,
+  "env_seed": 30844906,
+  "gen_seed": 30344906,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-collect_stone-0007",
+  "goal": "collect_stone",
+  "map_seed": 30027882,
+  "env_seed": 30527882,
+  "gen_seed": 30027882,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-collect_stone-0008",
+  "goal": "collect_stone",
+  "map_seed": 30012508,
+  "env_seed": 30512508,
+  "gen_seed": 30012508,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-collect_stone-0009",
+  "goal": "collect_stone",
+  "map_seed": 30040036,
+  "env_seed": 30540036,
+  "gen_seed": 30040036,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-collect_stone-0010",
+  "goal": "collect_stone",
+  "map_seed": 30360912,
+  "env_seed": 30860912,
+  "gen_seed": 30360912,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-collect_stone-0011",
+  "goal": "collect_stone",
+  "map_seed": 30139607,
+  "env_seed": 30639607,
+  "gen_seed": 30139607,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-collect_stone-0012",
+  "goal": "collect_stone",
+  "map_seed": 30062053,
+  "env_seed": 30562053,
+  "gen_seed": 30062053,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-collect_stone-0013",
+  "goal": "collect_stone",
+  "map_seed": 30285937,
+  "env_seed": 30785937,
+  "gen_seed": 30285937,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-collect_stone-0014",
+  "goal": "collect_stone",
+  "map_seed": 30169431,
+  "env_seed": 30669431,
+  "gen_seed": 30169431,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-collect_stone-0015",
+  "goal": "collect_stone",
+  "map_seed": 30362768,
+  "env_seed": 30862768,
+  "gen_seed": 30362768,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-collect_stone-0016",
+  "goal": "collect_stone",
+  "map_seed": 30313935,
+  "env_seed": 30813935,
+  "gen_seed": 30313935,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-collect_stone-0017",
+  "goal": "collect_stone",
+  "map_seed": 30203052,
+  "env_seed": 30703052,
+  "gen_seed": 30203052,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-collect_stone-0018",
+  "goal": "collect_stone",
+  "map_seed": 30176556,
+  "env_seed": 30676556,
+  "gen_seed": 30176556,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-collect_stone-0019",
+  "goal": "collect_stone",
+  "map_seed": 30208710,
+  "env_seed": 30708710,
+  "gen_seed": 30208710,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-make_stone_pickaxe-0000",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 30274196,
+  "env_seed": 30774196,
+  "gen_seed": 30274196,
+  "split": "final_eval",
+  "core30": true
+ },
+ {
+  "episode_id": "final_eval-make_stone_pickaxe-0001",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 30094641,
+  "env_seed": 30594641,
+  "gen_seed": 30094641,
+  "split": "final_eval",
+  "core30": true
+ },
+ {
+  "episode_id": "final_eval-make_stone_pickaxe-0002",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 30131113,
+  "env_seed": 30631113,
+  "gen_seed": 30131113,
+  "split": "final_eval",
+  "core30": true
+ },
+ {
+  "episode_id": "final_eval-make_stone_pickaxe-0003",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 30065704,
+  "env_seed": 30565704,
+  "gen_seed": 30065704,
+  "split": "final_eval",
+  "core30": true
+ },
+ {
+  "episode_id": "final_eval-make_stone_pickaxe-0004",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 30336984,
+  "env_seed": 30836984,
+  "gen_seed": 30336984,
+  "split": "final_eval",
+  "core30": true
+ },
+ {
+  "episode_id": "final_eval-make_stone_pickaxe-0005",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 30437759,
+  "env_seed": 30937759,
+  "gen_seed": 30437759,
+  "split": "final_eval",
+  "core30": true
+ },
+ {
+  "episode_id": "final_eval-make_stone_pickaxe-0006",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 30392467,
+  "env_seed": 30892467,
+  "gen_seed": 30392467,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-make_stone_pickaxe-0007",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 30387952,
+  "env_seed": 30887952,
+  "gen_seed": 30387952,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-make_stone_pickaxe-0008",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 30415984,
+  "env_seed": 30915984,
+  "gen_seed": 30415984,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-make_stone_pickaxe-0009",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 30226711,
+  "env_seed": 30726711,
+  "gen_seed": 30226711,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-make_stone_pickaxe-0010",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 30475275,
+  "env_seed": 30975275,
+  "gen_seed": 30475275,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-make_stone_pickaxe-0011",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 30142355,
+  "env_seed": 30642355,
+  "gen_seed": 30142355,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-make_stone_pickaxe-0012",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 30205698,
+  "env_seed": 30705698,
+  "gen_seed": 30205698,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-make_stone_pickaxe-0013",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 30077980,
+  "env_seed": 30577980,
+  "gen_seed": 30077980,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-make_stone_pickaxe-0014",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 30492050,
+  "env_seed": 30992050,
+  "gen_seed": 30492050,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-make_stone_pickaxe-0015",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 30276001,
+  "env_seed": 30776001,
+  "gen_seed": 30276001,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-make_stone_pickaxe-0016",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 30077666,
+  "env_seed": 30577666,
+  "gen_seed": 30077666,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-make_stone_pickaxe-0017",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 30267354,
+  "env_seed": 30767354,
+  "gen_seed": 30267354,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-make_stone_pickaxe-0018",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 30468571,
+  "env_seed": 30968571,
+  "gen_seed": 30468571,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-make_stone_pickaxe-0019",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 30474463,
+  "env_seed": 30974463,
+  "gen_seed": 30474463,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-collect_iron-0000",
+  "goal": "collect_iron",
+  "map_seed": 30048367,
+  "env_seed": 30548367,
+  "gen_seed": 30048367,
+  "split": "final_eval",
+  "core30": true
+ },
+ {
+  "episode_id": "final_eval-collect_iron-0001",
+  "goal": "collect_iron",
+  "map_seed": 30090207,
+  "env_seed": 30590207,
+  "gen_seed": 30090207,
+  "split": "final_eval",
+  "core30": true
+ },
+ {
+  "episode_id": "final_eval-collect_iron-0002",
+  "goal": "collect_iron",
+  "map_seed": 30036988,
+  "env_seed": 30536988,
+  "gen_seed": 30036988,
+  "split": "final_eval",
+  "core30": true
+ },
+ {
+  "episode_id": "final_eval-collect_iron-0003",
+  "goal": "collect_iron",
+  "map_seed": 30200376,
+  "env_seed": 30700376,
+  "gen_seed": 30200376,
+  "split": "final_eval",
+  "core30": true
+ },
+ {
+  "episode_id": "final_eval-collect_iron-0004",
+  "goal": "collect_iron",
+  "map_seed": 30184554,
+  "env_seed": 30684554,
+  "gen_seed": 30184554,
+  "split": "final_eval",
+  "core30": true
+ },
+ {
+  "episode_id": "final_eval-collect_iron-0005",
+  "goal": "collect_iron",
+  "map_seed": 30359365,
+  "env_seed": 30859365,
+  "gen_seed": 30359365,
+  "split": "final_eval",
+  "core30": true
+ },
+ {
+  "episode_id": "final_eval-collect_iron-0006",
+  "goal": "collect_iron",
+  "map_seed": 30090539,
+  "env_seed": 30590539,
+  "gen_seed": 30090539,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-collect_iron-0007",
+  "goal": "collect_iron",
+  "map_seed": 30166609,
+  "env_seed": 30666609,
+  "gen_seed": 30166609,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-collect_iron-0008",
+  "goal": "collect_iron",
+  "map_seed": 30060819,
+  "env_seed": 30560819,
+  "gen_seed": 30060819,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-collect_iron-0009",
+  "goal": "collect_iron",
+  "map_seed": 30331310,
+  "env_seed": 30831310,
+  "gen_seed": 30331310,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-collect_iron-0010",
+  "goal": "collect_iron",
+  "map_seed": 30024732,
+  "env_seed": 30524732,
+  "gen_seed": 30024732,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-collect_iron-0011",
+  "goal": "collect_iron",
+  "map_seed": 30228848,
+  "env_seed": 30728848,
+  "gen_seed": 30228848,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-collect_iron-0012",
+  "goal": "collect_iron",
+  "map_seed": 30253982,
+  "env_seed": 30753982,
+  "gen_seed": 30253982,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-collect_iron-0013",
+  "goal": "collect_iron",
+  "map_seed": 30110952,
+  "env_seed": 30610952,
+  "gen_seed": 30110952,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-collect_iron-0014",
+  "goal": "collect_iron",
+  "map_seed": 30245084,
+  "env_seed": 30745084,
+  "gen_seed": 30245084,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-collect_iron-0015",
+  "goal": "collect_iron",
+  "map_seed": 30288341,
+  "env_seed": 30788341,
+  "gen_seed": 30288341,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-collect_iron-0016",
+  "goal": "collect_iron",
+  "map_seed": 30269854,
+  "env_seed": 30769854,
+  "gen_seed": 30269854,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-collect_iron-0017",
+  "goal": "collect_iron",
+  "map_seed": 30009566,
+  "env_seed": 30509566,
+  "gen_seed": 30009566,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-collect_iron-0018",
+  "goal": "collect_iron",
+  "map_seed": 30106085,
+  "env_seed": 30606085,
+  "gen_seed": 30106085,
+  "split": "final_eval",
+  "core30": false
+ },
+ {
+  "episode_id": "final_eval-collect_iron-0019",
+  "goal": "collect_iron",
+  "map_seed": 30032205,
+  "env_seed": 30532205,
+  "gen_seed": 30032205,
+  "split": "final_eval",
+  "core30": false
+ }
+]

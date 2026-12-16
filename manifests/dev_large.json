@@ -1,0 +1,2402 @@
+[
+ {
+  "episode_id": "devL-place_table-0000",
+  "goal": "place_table",
+  "map_seed": 10105840,
+  "env_seed": 10605840,
+  "gen_seed": 10105840,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0001",
+  "goal": "place_table",
+  "map_seed": 10017911,
+  "env_seed": 10517911,
+  "gen_seed": 10017911,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0002",
+  "goal": "place_table",
+  "map_seed": 10460043,
+  "env_seed": 10960043,
+  "gen_seed": 10460043,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0003",
+  "goal": "place_table",
+  "map_seed": 10129574,
+  "env_seed": 10629574,
+  "gen_seed": 10129574,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0004",
+  "goal": "place_table",
+  "map_seed": 10352057,
+  "env_seed": 10852057,
+  "gen_seed": 10352057,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0005",
+  "goal": "place_table",
+  "map_seed": 10400976,
+  "env_seed": 10900976,
+  "gen_seed": 10400976,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0006",
+  "goal": "place_table",
+  "map_seed": 10484423,
+  "env_seed": 10984423,
+  "gen_seed": 10484423,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0007",
+  "goal": "place_table",
+  "map_seed": 10280912,
+  "env_seed": 10780912,
+  "gen_seed": 10280912,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0008",
+  "goal": "place_table",
+  "map_seed": 10369241,
+  "env_seed": 10869241,
+  "gen_seed": 10369241,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0009",
+  "goal": "place_table",
+  "map_seed": 10210649,
+  "env_seed": 10710649,
+  "gen_seed": 10210649,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0010",
+  "goal": "place_table",
+  "map_seed": 10267089,
+  "env_seed": 10767089,
+  "gen_seed": 10267089,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0011",
+  "goal": "place_table",
+  "map_seed": 10486097,
+  "env_seed": 10986097,
+  "gen_seed": 10486097,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0012",
+  "goal": "place_table",
+  "map_seed": 10375133,
+  "env_seed": 10875133,
+  "gen_seed": 10375133,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0013",
+  "goal": "place_table",
+  "map_seed": 10469720,
+  "env_seed": 10969720,
+  "gen_seed": 10469720,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0014",
+  "goal": "place_table",
+  "map_seed": 10202394,
+  "env_seed": 10702394,
+  "gen_seed": 10202394,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0015",
+  "goal": "place_table",
+  "map_seed": 10346963,
+  "env_seed": 10846963,
+  "gen_seed": 10346963,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0016",
+  "goal": "place_table",
+  "map_seed": 10143399,
+  "env_seed": 10643399,
+  "gen_seed": 10143399,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0017",
+  "goal": "place_table",
+  "map_seed": 10315686,
+  "env_seed": 10815686,
+  "gen_seed": 10315686,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0018",
+  "goal": "place_table",
+  "map_seed": 10333035,
+  "env_seed": 10833035,
+  "gen_seed": 10333035,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0019",
+  "goal": "place_table",
+  "map_seed": 10495675,
+  "env_seed": 10995675,
+  "gen_seed": 10495675,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0020",
+  "goal": "place_table",
+  "map_seed": 10295385,
+  "env_seed": 10795385,
+  "gen_seed": 10295385,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0021",
+  "goal": "place_table",
+  "map_seed": 10456308,
+  "env_seed": 10956308,
+  "gen_seed": 10456308,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0022",
+  "goal": "place_table",
+  "map_seed": 10138667,
+  "env_seed": 10638667,
+  "gen_seed": 10138667,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0023",
+  "goal": "place_table",
+  "map_seed": 10062805,
+  "env_seed": 10562805,
+  "gen_seed": 10062805,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0024",
+  "goal": "place_table",
+  "map_seed": 10243046,
+  "env_seed": 10743046,
+  "gen_seed": 10243046,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0025",
+  "goal": "place_table",
+  "map_seed": 10005677,
+  "env_seed": 10505677,
+  "gen_seed": 10005677,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0026",
+  "goal": "place_table",
+  "map_seed": 10347482,
+  "env_seed": 10847482,
+  "gen_seed": 10347482,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0027",
+  "goal": "place_table",
+  "map_seed": 10418496,
+  "env_seed": 10918496,
+  "gen_seed": 10418496,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0028",
+  "goal": "place_table",
+  "map_seed": 10412040,
+  "env_seed": 10912040,
+  "gen_seed": 10412040,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0029",
+  "goal": "place_table",
+  "map_seed": 10291016,
+  "env_seed": 10791016,
+  "gen_seed": 10291016,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0030",
+  "goal": "place_table",
+  "map_seed": 10435950,
+  "env_seed": 10935950,
+  "gen_seed": 10435950,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0031",
+  "goal": "place_table",
+  "map_seed": 10317094,
+  "env_seed": 10817094,
+  "gen_seed": 10317094,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0032",
+  "goal": "place_table",
+  "map_seed": 10308290,
+  "env_seed": 10808290,
+  "gen_seed": 10308290,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0033",
+  "goal": "place_table",
+  "map_seed": 10449621,
+  "env_seed": 10949621,
+  "gen_seed": 10449621,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0034",
+  "goal": "place_table",
+  "map_seed": 10393948,
+  "env_seed": 10893948,
+  "gen_seed": 10393948,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0035",
+  "goal": "place_table",
+  "map_seed": 10196373,
+  "env_seed": 10696373,
+  "gen_seed": 10196373,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0036",
+  "goal": "place_table",
+  "map_seed": 10258657,
+  "env_seed": 10758657,
+  "gen_seed": 10258657,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0037",
+  "goal": "place_table",
+  "map_seed": 10332119,
+  "env_seed": 10832119,
+  "gen_seed": 10332119,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0038",
+  "goal": "place_table",
+  "map_seed": 10355623,
+  "env_seed": 10855623,
+  "gen_seed": 10355623,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0039",
+  "goal": "place_table",
+  "map_seed": 10075075,
+  "env_seed": 10575075,
+  "gen_seed": 10075075,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0040",
+  "goal": "place_table",
+  "map_seed": 10381764,
+  "env_seed": 10881764,
+  "gen_seed": 10381764,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0041",
+  "goal": "place_table",
+  "map_seed": 10460091,
+  "env_seed": 10960091,
+  "gen_seed": 10460091,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0042",
+  "goal": "place_table",
+  "map_seed": 10401735,
+  "env_seed": 10901735,
+  "gen_seed": 10401735,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0043",
+  "goal": "place_table",
+  "map_seed": 10232356,
+  "env_seed": 10732356,
+  "gen_seed": 10232356,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0044",
+  "goal": "place_table",
+  "map_seed": 10088590,
+  "env_seed": 10588590,
+  "gen_seed": 10088590,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0045",
+  "goal": "place_table",
+  "map_seed": 10333666,
+  "env_seed": 10833666,
+  "gen_seed": 10333666,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0046",
+  "goal": "place_table",
+  "map_seed": 10173398,
+  "env_seed": 10673398,
+  "gen_seed": 10173398,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0047",
+  "goal": "place_table",
+  "map_seed": 10370001,
+  "env_seed": 10870001,
+  "gen_seed": 10370001,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0048",
+  "goal": "place_table",
+  "map_seed": 10432916,
+  "env_seed": 10932916,
+  "gen_seed": 10432916,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0049",
+  "goal": "place_table",
+  "map_seed": 10089269,
+  "env_seed": 10589269,
+  "gen_seed": 10089269,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0050",
+  "goal": "place_table",
+  "map_seed": 10482394,
+  "env_seed": 10982394,
+  "gen_seed": 10482394,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0051",
+  "goal": "place_table",
+  "map_seed": 10209996,
+  "env_seed": 10709996,
+  "gen_seed": 10209996,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0052",
+  "goal": "place_table",
+  "map_seed": 10080254,
+  "env_seed": 10580254,
+  "gen_seed": 10080254,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0053",
+  "goal": "place_table",
+  "map_seed": 10010676,
+  "env_seed": 10510676,
+  "gen_seed": 10010676,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0054",
+  "goal": "place_table",
+  "map_seed": 10458024,
+  "env_seed": 10958024,
+  "gen_seed": 10458024,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0055",
+  "goal": "place_table",
+  "map_seed": 10297681,
+  "env_seed": 10797681,
+  "gen_seed": 10297681,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0056",
+  "goal": "place_table",
+  "map_seed": 10262348,
+  "env_seed": 10762348,
+  "gen_seed": 10262348,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0057",
+  "goal": "place_table",
+  "map_seed": 10186211,
+  "env_seed": 10686211,
+  "gen_seed": 10186211,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0058",
+  "goal": "place_table",
+  "map_seed": 10425937,
+  "env_seed": 10925937,
+  "gen_seed": 10425937,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-place_table-0059",
+  "goal": "place_table",
+  "map_seed": 10456553,
+  "env_seed": 10956553,
+  "gen_seed": 10456553,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0000",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10090878,
+  "env_seed": 10590878,
+  "gen_seed": 10090878,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0001",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10084628,
+  "env_seed": 10584628,
+  "gen_seed": 10084628,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0002",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10099458,
+  "env_seed": 10599458,
+  "gen_seed": 10099458,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0003",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10067919,
+  "env_seed": 10567919,
+  "gen_seed": 10067919,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0004",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10048869,
+  "env_seed": 10548869,
+  "gen_seed": 10048869,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0005",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10112831,
+  "env_seed": 10612831,
+  "gen_seed": 10112831,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0006",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10085572,
+  "env_seed": 10585572,
+  "gen_seed": 10085572,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0007",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10211299,
+  "env_seed": 10711299,
+  "gen_seed": 10211299,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0008",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10405757,
+  "env_seed": 10905757,
+  "gen_seed": 10405757,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0009",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10161361,
+  "env_seed": 10661361,
+  "gen_seed": 10161361,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0010",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10293696,
+  "env_seed": 10793696,
+  "gen_seed": 10293696,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0011",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10114436,
+  "env_seed": 10614436,
+  "gen_seed": 10114436,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0012",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10281797,
+  "env_seed": 10781797,
+  "gen_seed": 10281797,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0013",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10402939,
+  "env_seed": 10902939,
+  "gen_seed": 10402939,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0014",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10108229,
+  "env_seed": 10608229,
+  "gen_seed": 10108229,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0015",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10492126,
+  "env_seed": 10992126,
+  "gen_seed": 10492126,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0016",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10110373,
+  "env_seed": 10610373,
+  "gen_seed": 10110373,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0017",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10497344,
+  "env_seed": 10997344,
+  "gen_seed": 10497344,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0018",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10276765,
+  "env_seed": 10776765,
+  "gen_seed": 10276765,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0019",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10409232,
+  "env_seed": 10909232,
+  "gen_seed": 10409232,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0020",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10297945,
+  "env_seed": 10797945,
+  "gen_seed": 10297945,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0021",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10145598,
+  "env_seed": 10645598,
+  "gen_seed": 10145598,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0022",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10131606,
+  "env_seed": 10631606,
+  "gen_seed": 10131606,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0023",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10385548,
+  "env_seed": 10885548,
+  "gen_seed": 10385548,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0024",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10020704,
+  "env_seed": 10520704,
+  "gen_seed": 10020704,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0025",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10128304,
+  "env_seed": 10628304,
+  "gen_seed": 10128304,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0026",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10209214,
+  "env_seed": 10709214,
+  "gen_seed": 10209214,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0027",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10233092,
+  "env_seed": 10733092,
+  "gen_seed": 10233092,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0028",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10286172,
+  "env_seed": 10786172,
+  "gen_seed": 10286172,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0029",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10179989,
+  "env_seed": 10679989,
+  "gen_seed": 10179989,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0030",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10356353,
+  "env_seed": 10856353,
+  "gen_seed": 10356353,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0031",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10240803,
+  "env_seed": 10740803,
+  "gen_seed": 10240803,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0032",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10050926,
+  "env_seed": 10550926,
+  "gen_seed": 10050926,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0033",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10438065,
+  "env_seed": 10938065,
+  "gen_seed": 10438065,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0034",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10329455,
+  "env_seed": 10829455,
+  "gen_seed": 10329455,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0035",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10075091,
+  "env_seed": 10575091,
+  "gen_seed": 10075091,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0036",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10251777,
+  "env_seed": 10751777,
+  "gen_seed": 10251777,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0037",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10144561,
+  "env_seed": 10644561,
+  "gen_seed": 10144561,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0038",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10419681,
+  "env_seed": 10919681,
+  "gen_seed": 10419681,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0039",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10259634,
+  "env_seed": 10759634,
+  "gen_seed": 10259634,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0040",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10340469,
+  "env_seed": 10840469,
+  "gen_seed": 10340469,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0041",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10216706,
+  "env_seed": 10716706,
+  "gen_seed": 10216706,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0042",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10004578,
+  "env_seed": 10504578,
+  "gen_seed": 10004578,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0043",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10162975,
+  "env_seed": 10662975,
+  "gen_seed": 10162975,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0044",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10412047,
+  "env_seed": 10912047,
+  "gen_seed": 10412047,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0045",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10407971,
+  "env_seed": 10907971,
+  "gen_seed": 10407971,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0046",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10340339,
+  "env_seed": 10840339,
+  "gen_seed": 10340339,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0047",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10002705,
+  "env_seed": 10502705,
+  "gen_seed": 10002705,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0048",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10043176,
+  "env_seed": 10543176,
+  "gen_seed": 10043176,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0049",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10356559,
+  "env_seed": 10856559,
+  "gen_seed": 10356559,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0050",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10030054,
+  "env_seed": 10530054,
+  "gen_seed": 10030054,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0051",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10440318,
+  "env_seed": 10940318,
+  "gen_seed": 10440318,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0052",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10001086,
+  "env_seed": 10501086,
+  "gen_seed": 10001086,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0053",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10396849,
+  "env_seed": 10896849,
+  "gen_seed": 10396849,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0054",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10478274,
+  "env_seed": 10978274,
+  "gen_seed": 10478274,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0055",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10205935,
+  "env_seed": 10705935,
+  "gen_seed": 10205935,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0056",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10136988,
+  "env_seed": 10636988,
+  "gen_seed": 10136988,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0057",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10378050,
+  "env_seed": 10878050,
+  "gen_seed": 10378050,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0058",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10289374,
+  "env_seed": 10789374,
+  "gen_seed": 10289374,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_wood_pickaxe-0059",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 10147544,
+  "env_seed": 10647544,
+  "gen_seed": 10147544,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0000",
+  "goal": "collect_stone",
+  "map_seed": 10398448,
+  "env_seed": 10898448,
+  "gen_seed": 10398448,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0001",
+  "goal": "collect_stone",
+  "map_seed": 10178025,
+  "env_seed": 10678025,
+  "gen_seed": 10178025,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0002",
+  "goal": "collect_stone",
+  "map_seed": 10457976,
+  "env_seed": 10957976,
+  "gen_seed": 10457976,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0003",
+  "goal": "collect_stone",
+  "map_seed": 10263810,
+  "env_seed": 10763810,
+  "gen_seed": 10263810,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0004",
+  "goal": "collect_stone",
+  "map_seed": 10451105,
+  "env_seed": 10951105,
+  "gen_seed": 10451105,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0005",
+  "goal": "collect_stone",
+  "map_seed": 10166533,
+  "env_seed": 10666533,
+  "gen_seed": 10166533,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0006",
+  "goal": "collect_stone",
+  "map_seed": 10357055,
+  "env_seed": 10857055,
+  "gen_seed": 10357055,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0007",
+  "goal": "collect_stone",
+  "map_seed": 10187394,
+  "env_seed": 10687394,
+  "gen_seed": 10187394,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0008",
+  "goal": "collect_stone",
+  "map_seed": 10351723,
+  "env_seed": 10851723,
+  "gen_seed": 10351723,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0009",
+  "goal": "collect_stone",
+  "map_seed": 10257608,
+  "env_seed": 10757608,
+  "gen_seed": 10257608,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0010",
+  "goal": "collect_stone",
+  "map_seed": 10437940,
+  "env_seed": 10937940,
+  "gen_seed": 10437940,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0011",
+  "goal": "collect_stone",
+  "map_seed": 10079855,
+  "env_seed": 10579855,
+  "gen_seed": 10079855,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0012",
+  "goal": "collect_stone",
+  "map_seed": 10298176,
+  "env_seed": 10798176,
+  "gen_seed": 10298176,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0013",
+  "goal": "collect_stone",
+  "map_seed": 10310749,
+  "env_seed": 10810749,
+  "gen_seed": 10310749,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0014",
+  "goal": "collect_stone",
+  "map_seed": 10475225,
+  "env_seed": 10975225,
+  "gen_seed": 10475225,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0015",
+  "goal": "collect_stone",
+  "map_seed": 10467946,
+  "env_seed": 10967946,
+  "gen_seed": 10467946,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0016",
+  "goal": "collect_stone",
+  "map_seed": 10340785,
+  "env_seed": 10840785,
+  "gen_seed": 10340785,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0017",
+  "goal": "collect_stone",
+  "map_seed": 10431939,
+  "env_seed": 10931939,
+  "gen_seed": 10431939,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0018",
+  "goal": "collect_stone",
+  "map_seed": 10115160,
+  "env_seed": 10615160,
+  "gen_seed": 10115160,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0019",
+  "goal": "collect_stone",
+  "map_seed": 10374492,
+  "env_seed": 10874492,
+  "gen_seed": 10374492,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0020",
+  "goal": "collect_stone",
+  "map_seed": 10359855,
+  "env_seed": 10859855,
+  "gen_seed": 10359855,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0021",
+  "goal": "collect_stone",
+  "map_seed": 10401683,
+  "env_seed": 10901683,
+  "gen_seed": 10401683,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0022",
+  "goal": "collect_stone",
+  "map_seed": 10045391,
+  "env_seed": 10545391,
+  "gen_seed": 10045391,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0023",
+  "goal": "collect_stone",
+  "map_seed": 10407896,
+  "env_seed": 10907896,
+  "gen_seed": 10407896,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0024",
+  "goal": "collect_stone",
+  "map_seed": 10410964,
+  "env_seed": 10910964,
+  "gen_seed": 10410964,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0025",
+  "goal": "collect_stone",
+  "map_seed": 10464779,
+  "env_seed": 10964779,
+  "gen_seed": 10464779,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0026",
+  "goal": "collect_stone",
+  "map_seed": 10176650,
+  "env_seed": 10676650,
+  "gen_seed": 10176650,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0027",
+  "goal": "collect_stone",
+  "map_seed": 10176509,
+  "env_seed": 10676509,
+  "gen_seed": 10176509,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0028",
+  "goal": "collect_stone",
+  "map_seed": 10241020,
+  "env_seed": 10741020,
+  "gen_seed": 10241020,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0029",
+  "goal": "collect_stone",
+  "map_seed": 10216400,
+  "env_seed": 10716400,
+  "gen_seed": 10216400,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0030",
+  "goal": "collect_stone",
+  "map_seed": 10176636,
+  "env_seed": 10676636,
+  "gen_seed": 10176636,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0031",
+  "goal": "collect_stone",
+  "map_seed": 10104636,
+  "env_seed": 10604636,
+  "gen_seed": 10104636,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0032",
+  "goal": "collect_stone",
+  "map_seed": 10442267,
+  "env_seed": 10942267,
+  "gen_seed": 10442267,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0033",
+  "goal": "collect_stone",
+  "map_seed": 10263691,
+  "env_seed": 10763691,
+  "gen_seed": 10263691,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0034",
+  "goal": "collect_stone",
+  "map_seed": 10270325,
+  "env_seed": 10770325,
+  "gen_seed": 10270325,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0035",
+  "goal": "collect_stone",
+  "map_seed": 10252859,
+  "env_seed": 10752859,
+  "gen_seed": 10252859,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0036",
+  "goal": "collect_stone",
+  "map_seed": 10304690,
+  "env_seed": 10804690,
+  "gen_seed": 10304690,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0037",
+  "goal": "collect_stone",
+  "map_seed": 10184770,
+  "env_seed": 10684770,
+  "gen_seed": 10184770,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0038",
+  "goal": "collect_stone",
+  "map_seed": 10303810,
+  "env_seed": 10803810,
+  "gen_seed": 10303810,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0039",
+  "goal": "collect_stone",
+  "map_seed": 10329056,
+  "env_seed": 10829056,
+  "gen_seed": 10329056,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0040",
+  "goal": "collect_stone",
+  "map_seed": 10056108,
+  "env_seed": 10556108,
+  "gen_seed": 10056108,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0041",
+  "goal": "collect_stone",
+  "map_seed": 10328619,
+  "env_seed": 10828619,
+  "gen_seed": 10328619,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0042",
+  "goal": "collect_stone",
+  "map_seed": 10015297,
+  "env_seed": 10515297,
+  "gen_seed": 10015297,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0043",
+  "goal": "collect_stone",
+  "map_seed": 10395373,
+  "env_seed": 10895373,
+  "gen_seed": 10395373,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0044",
+  "goal": "collect_stone",
+  "map_seed": 10126250,
+  "env_seed": 10626250,
+  "gen_seed": 10126250,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0045",
+  "goal": "collect_stone",
+  "map_seed": 10008269,
+  "env_seed": 10508269,
+  "gen_seed": 10008269,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0046",
+  "goal": "collect_stone",
+  "map_seed": 10210187,
+  "env_seed": 10710187,
+  "gen_seed": 10210187,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0047",
+  "goal": "collect_stone",
+  "map_seed": 10278595,
+  "env_seed": 10778595,
+  "gen_seed": 10278595,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0048",
+  "goal": "collect_stone",
+  "map_seed": 10498200,
+  "env_seed": 10998200,
+  "gen_seed": 10498200,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0049",
+  "goal": "collect_stone",
+  "map_seed": 10261844,
+  "env_seed": 10761844,
+  "gen_seed": 10261844,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0050",
+  "goal": "collect_stone",
+  "map_seed": 10106798,
+  "env_seed": 10606798,
+  "gen_seed": 10106798,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0051",
+  "goal": "collect_stone",
+  "map_seed": 10075062,
+  "env_seed": 10575062,
+  "gen_seed": 10075062,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0052",
+  "goal": "collect_stone",
+  "map_seed": 10312686,
+  "env_seed": 10812686,
+  "gen_seed": 10312686,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0053",
+  "goal": "collect_stone",
+  "map_seed": 10368025,
+  "env_seed": 10868025,
+  "gen_seed": 10368025,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0054",
+  "goal": "collect_stone",
+  "map_seed": 10038607,
+  "env_seed": 10538607,
+  "gen_seed": 10038607,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0055",
+  "goal": "collect_stone",
+  "map_seed": 10084202,
+  "env_seed": 10584202,
+  "gen_seed": 10084202,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0056",
+  "goal": "collect_stone",
+  "map_seed": 10338885,
+  "env_seed": 10838885,
+  "gen_seed": 10338885,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0057",
+  "goal": "collect_stone",
+  "map_seed": 10355417,
+  "env_seed": 10855417,
+  "gen_seed": 10355417,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0058",
+  "goal": "collect_stone",
+  "map_seed": 10040393,
+  "env_seed": 10540393,
+  "gen_seed": 10040393,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_stone-0059",
+  "goal": "collect_stone",
+  "map_seed": 10041478,
+  "env_seed": 10541478,
+  "gen_seed": 10041478,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0000",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10187483,
+  "env_seed": 10687483,
+  "gen_seed": 10187483,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0001",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10218553,
+  "env_seed": 10718553,
+  "gen_seed": 10218553,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0002",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10215918,
+  "env_seed": 10715918,
+  "gen_seed": 10215918,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0003",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10083745,
+  "env_seed": 10583745,
+  "gen_seed": 10083745,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0004",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10434046,
+  "env_seed": 10934046,
+  "gen_seed": 10434046,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0005",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10322915,
+  "env_seed": 10822915,
+  "gen_seed": 10322915,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0006",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10162907,
+  "env_seed": 10662907,
+  "gen_seed": 10162907,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0007",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10480352,
+  "env_seed": 10980352,
+  "gen_seed": 10480352,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0008",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10315738,
+  "env_seed": 10815738,
+  "gen_seed": 10315738,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0009",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10022104,
+  "env_seed": 10522104,
+  "gen_seed": 10022104,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0010",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10040064,
+  "env_seed": 10540064,
+  "gen_seed": 10040064,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0011",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10452198,
+  "env_seed": 10952198,
+  "gen_seed": 10452198,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0012",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10081337,
+  "env_seed": 10581337,
+  "gen_seed": 10081337,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0013",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10474163,
+  "env_seed": 10974163,
+  "gen_seed": 10474163,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0014",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10131949,
+  "env_seed": 10631949,
+  "gen_seed": 10131949,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0015",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10016044,
+  "env_seed": 10516044,
+  "gen_seed": 10016044,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0016",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10116245,
+  "env_seed": 10616245,
+  "gen_seed": 10116245,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0017",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10175211,
+  "env_seed": 10675211,
+  "gen_seed": 10175211,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0018",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10211737,
+  "env_seed": 10711737,
+  "gen_seed": 10211737,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0019",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10169299,
+  "env_seed": 10669299,
+  "gen_seed": 10169299,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0020",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10084431,
+  "env_seed": 10584431,
+  "gen_seed": 10084431,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0021",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10075576,
+  "env_seed": 10575576,
+  "gen_seed": 10075576,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0022",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10187349,
+  "env_seed": 10687349,
+  "gen_seed": 10187349,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0023",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10353943,
+  "env_seed": 10853943,
+  "gen_seed": 10353943,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0024",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10463415,
+  "env_seed": 10963415,
+  "gen_seed": 10463415,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0025",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10398269,
+  "env_seed": 10898269,
+  "gen_seed": 10398269,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0026",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10238512,
+  "env_seed": 10738512,
+  "gen_seed": 10238512,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0027",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10166449,
+  "env_seed": 10666449,
+  "gen_seed": 10166449,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0028",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10037808,
+  "env_seed": 10537808,
+  "gen_seed": 10037808,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0029",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10277759,
+  "env_seed": 10777759,
+  "gen_seed": 10277759,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0030",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10389582,
+  "env_seed": 10889582,
+  "gen_seed": 10389582,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0031",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10463319,
+  "env_seed": 10963319,
+  "gen_seed": 10463319,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0032",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10181136,
+  "env_seed": 10681136,
+  "gen_seed": 10181136,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0033",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10136764,
+  "env_seed": 10636764,
+  "gen_seed": 10136764,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0034",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10028518,
+  "env_seed": 10528518,
+  "gen_seed": 10028518,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0035",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10358131,
+  "env_seed": 10858131,
+  "gen_seed": 10358131,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0036",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10014007,
+  "env_seed": 10514007,
+  "gen_seed": 10014007,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0037",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10330822,
+  "env_seed": 10830822,
+  "gen_seed": 10330822,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0038",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10389526,
+  "env_seed": 10889526,
+  "gen_seed": 10389526,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0039",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10134872,
+  "env_seed": 10634872,
+  "gen_seed": 10134872,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0040",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10408997,
+  "env_seed": 10908997,
+  "gen_seed": 10408997,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0041",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10387585,
+  "env_seed": 10887585,
+  "gen_seed": 10387585,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0042",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10135189,
+  "env_seed": 10635189,
+  "gen_seed": 10135189,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0043",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10458629,
+  "env_seed": 10958629,
+  "gen_seed": 10458629,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0044",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10206836,
+  "env_seed": 10706836,
+  "gen_seed": 10206836,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0045",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10088086,
+  "env_seed": 10588086,
+  "gen_seed": 10088086,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0046",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10089610,
+  "env_seed": 10589610,
+  "gen_seed": 10089610,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0047",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10202951,
+  "env_seed": 10702951,
+  "gen_seed": 10202951,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0048",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10184215,
+  "env_seed": 10684215,
+  "gen_seed": 10184215,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0049",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10118959,
+  "env_seed": 10618959,
+  "gen_seed": 10118959,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0050",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10007046,
+  "env_seed": 10507046,
+  "gen_seed": 10007046,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0051",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10034006,
+  "env_seed": 10534006,
+  "gen_seed": 10034006,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0052",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10186742,
+  "env_seed": 10686742,
+  "gen_seed": 10186742,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0053",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10036156,
+  "env_seed": 10536156,
+  "gen_seed": 10036156,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0054",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10060888,
+  "env_seed": 10560888,
+  "gen_seed": 10060888,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0055",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10444518,
+  "env_seed": 10944518,
+  "gen_seed": 10444518,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0056",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10191292,
+  "env_seed": 10691292,
+  "gen_seed": 10191292,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0057",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10164981,
+  "env_seed": 10664981,
+  "gen_seed": 10164981,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0058",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10076972,
+  "env_seed": 10576972,
+  "gen_seed": 10076972,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-make_stone_pickaxe-0059",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 10129678,
+  "env_seed": 10629678,
+  "gen_seed": 10129678,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0000",
+  "goal": "collect_iron",
+  "map_seed": 10195964,
+  "env_seed": 10695964,
+  "gen_seed": 10195964,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0001",
+  "goal": "collect_iron",
+  "map_seed": 10160264,
+  "env_seed": 10660264,
+  "gen_seed": 10160264,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0002",
+  "goal": "collect_iron",
+  "map_seed": 10455154,
+  "env_seed": 10955154,
+  "gen_seed": 10455154,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0003",
+  "goal": "collect_iron",
+  "map_seed": 10451583,
+  "env_seed": 10951583,
+  "gen_seed": 10451583,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0004",
+  "goal": "collect_iron",
+  "map_seed": 10363412,
+  "env_seed": 10863412,
+  "gen_seed": 10363412,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0005",
+  "goal": "collect_iron",
+  "map_seed": 10101760,
+  "env_seed": 10601760,
+  "gen_seed": 10101760,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0006",
+  "goal": "collect_iron",
+  "map_seed": 10186198,
+  "env_seed": 10686198,
+  "gen_seed": 10186198,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0007",
+  "goal": "collect_iron",
+  "map_seed": 10072571,
+  "env_seed": 10572571,
+  "gen_seed": 10072571,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0008",
+  "goal": "collect_iron",
+  "map_seed": 10055722,
+  "env_seed": 10555722,
+  "gen_seed": 10055722,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0009",
+  "goal": "collect_iron",
+  "map_seed": 10426976,
+  "env_seed": 10926976,
+  "gen_seed": 10426976,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0010",
+  "goal": "collect_iron",
+  "map_seed": 10434129,
+  "env_seed": 10934129,
+  "gen_seed": 10434129,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0011",
+  "goal": "collect_iron",
+  "map_seed": 10381899,
+  "env_seed": 10881899,
+  "gen_seed": 10381899,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0012",
+  "goal": "collect_iron",
+  "map_seed": 10354782,
+  "env_seed": 10854782,
+  "gen_seed": 10354782,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0013",
+  "goal": "collect_iron",
+  "map_seed": 10309049,
+  "env_seed": 10809049,
+  "gen_seed": 10309049,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0014",
+  "goal": "collect_iron",
+  "map_seed": 10359052,
+  "env_seed": 10859052,
+  "gen_seed": 10359052,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0015",
+  "goal": "collect_iron",
+  "map_seed": 10318732,
+  "env_seed": 10818732,
+  "gen_seed": 10318732,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0016",
+  "goal": "collect_iron",
+  "map_seed": 10231812,
+  "env_seed": 10731812,
+  "gen_seed": 10231812,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0017",
+  "goal": "collect_iron",
+  "map_seed": 10253690,
+  "env_seed": 10753690,
+  "gen_seed": 10253690,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0018",
+  "goal": "collect_iron",
+  "map_seed": 10426497,
+  "env_seed": 10926497,
+  "gen_seed": 10426497,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0019",
+  "goal": "collect_iron",
+  "map_seed": 10265110,
+  "env_seed": 10765110,
+  "gen_seed": 10265110,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0020",
+  "goal": "collect_iron",
+  "map_seed": 10232965,
+  "env_seed": 10732965,
+  "gen_seed": 10232965,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0021",
+  "goal": "collect_iron",
+  "map_seed": 10442785,
+  "env_seed": 10942785,
+  "gen_seed": 10442785,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0022",
+  "goal": "collect_iron",
+  "map_seed": 10079157,
+  "env_seed": 10579157,
+  "gen_seed": 10079157,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0023",
+  "goal": "collect_iron",
+  "map_seed": 10224334,
+  "env_seed": 10724334,
+  "gen_seed": 10224334,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0024",
+  "goal": "collect_iron",
+  "map_seed": 10073667,
+  "env_seed": 10573667,
+  "gen_seed": 10073667,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0025",
+  "goal": "collect_iron",
+  "map_seed": 10238982,
+  "env_seed": 10738982,
+  "gen_seed": 10238982,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0026",
+  "goal": "collect_iron",
+  "map_seed": 10336747,
+  "env_seed": 10836747,
+  "gen_seed": 10336747,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0027",
+  "goal": "collect_iron",
+  "map_seed": 10030372,
+  "env_seed": 10530372,
+  "gen_seed": 10030372,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0028",
+  "goal": "collect_iron",
+  "map_seed": 10246179,
+  "env_seed": 10746179,
+  "gen_seed": 10246179,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0029",
+  "goal": "collect_iron",
+  "map_seed": 10042180,
+  "env_seed": 10542180,
+  "gen_seed": 10042180,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0030",
+  "goal": "collect_iron",
+  "map_seed": 10492438,
+  "env_seed": 10992438,
+  "gen_seed": 10492438,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0031",
+  "goal": "collect_iron",
+  "map_seed": 10477915,
+  "env_seed": 10977915,
+  "gen_seed": 10477915,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0032",
+  "goal": "collect_iron",
+  "map_seed": 10199860,
+  "env_seed": 10699860,
+  "gen_seed": 10199860,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0033",
+  "goal": "collect_iron",
+  "map_seed": 10165860,
+  "env_seed": 10665860,
+  "gen_seed": 10165860,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0034",
+  "goal": "collect_iron",
+  "map_seed": 10282969,
+  "env_seed": 10782969,
+  "gen_seed": 10282969,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0035",
+  "goal": "collect_iron",
+  "map_seed": 10490540,
+  "env_seed": 10990540,
+  "gen_seed": 10490540,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0036",
+  "goal": "collect_iron",
+  "map_seed": 10253446,
+  "env_seed": 10753446,
+  "gen_seed": 10253446,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0037",
+  "goal": "collect_iron",
+  "map_seed": 10011962,
+  "env_seed": 10511962,
+  "gen_seed": 10011962,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0038",
+  "goal": "collect_iron",
+  "map_seed": 10157489,
+  "env_seed": 10657489,
+  "gen_seed": 10157489,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0039",
+  "goal": "collect_iron",
+  "map_seed": 10186088,
+  "env_seed": 10686088,
+  "gen_seed": 10186088,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0040",
+  "goal": "collect_iron",
+  "map_seed": 10443604,
+  "env_seed": 10943604,
+  "gen_seed": 10443604,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0041",
+  "goal": "collect_iron",
+  "map_seed": 10303756,
+  "env_seed": 10803756,
+  "gen_seed": 10303756,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0042",
+  "goal": "collect_iron",
+  "map_seed": 10214628,
+  "env_seed": 10714628,
+  "gen_seed": 10214628,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0043",
+  "goal": "collect_iron",
+  "map_seed": 10210330,
+  "env_seed": 10710330,
+  "gen_seed": 10210330,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0044",
+  "goal": "collect_iron",
+  "map_seed": 10134696,
+  "env_seed": 10634696,
+  "gen_seed": 10134696,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0045",
+  "goal": "collect_iron",
+  "map_seed": 10309234,
+  "env_seed": 10809234,
+  "gen_seed": 10309234,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0046",
+  "goal": "collect_iron",
+  "map_seed": 10007708,
+  "env_seed": 10507708,
+  "gen_seed": 10007708,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0047",
+  "goal": "collect_iron",
+  "map_seed": 10320140,
+  "env_seed": 10820140,
+  "gen_seed": 10320140,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0048",
+  "goal": "collect_iron",
+  "map_seed": 10005490,
+  "env_seed": 10505490,
+  "gen_seed": 10005490,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0049",
+  "goal": "collect_iron",
+  "map_seed": 10404097,
+  "env_seed": 10904097,
+  "gen_seed": 10404097,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0050",
+  "goal": "collect_iron",
+  "map_seed": 10310260,
+  "env_seed": 10810260,
+  "gen_seed": 10310260,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0051",
+  "goal": "collect_iron",
+  "map_seed": 10094141,
+  "env_seed": 10594141,
+  "gen_seed": 10094141,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0052",
+  "goal": "collect_iron",
+  "map_seed": 10090979,
+  "env_seed": 10590979,
+  "gen_seed": 10090979,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0053",
+  "goal": "collect_iron",
+  "map_seed": 10174133,
+  "env_seed": 10674133,
+  "gen_seed": 10174133,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0054",
+  "goal": "collect_iron",
+  "map_seed": 10499223,
+  "env_seed": 10999223,
+  "gen_seed": 10499223,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0055",
+  "goal": "collect_iron",
+  "map_seed": 10137045,
+  "env_seed": 10637045,
+  "gen_seed": 10137045,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0056",
+  "goal": "collect_iron",
+  "map_seed": 10382261,
+  "env_seed": 10882261,
+  "gen_seed": 10382261,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0057",
+  "goal": "collect_iron",
+  "map_seed": 10281195,
+  "env_seed": 10781195,
+  "gen_seed": 10281195,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0058",
+  "goal": "collect_iron",
+  "map_seed": 10076159,
+  "env_seed": 10576159,
+  "gen_seed": 10076159,
+  "split": "dev"
+ },
+ {
+  "episode_id": "devL-collect_iron-0059",
+  "goal": "collect_iron",
+  "map_seed": 10398361,
+  "env_seed": 10898361,
+  "gen_seed": 10398361,
+  "split": "dev"
+ }
+]

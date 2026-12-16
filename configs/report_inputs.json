@@ -1,0 +1,40 @@
+{
+ "links": {
+  "Code repository": null,
+  "Hugging Face dataset (private)": null,
+  "Notebooks": "notebooks/"
+ },
+ "protocol_note": "docs/report_text/protocol_note.html",
+ "rl_note": "docs/report_text/rl_note.html",
+ "rl_plan_html": "docs/report_text/rl_plan.html",
+ "analysis_html": "docs/report_text/analysis.html",
+ "pairs": {
+  "r1": "hybrid",
+  "r2": "gpt2",
+  "r3": "hybrid"
+ },
+ "preflight": "runs/preflight/gpu_preflight.json",
+ "zeroshot_stats": "runs/stats/zeroshot.json",
+ "dataset_stats": "runs/stats/dataset.json",
+ "audit_summary": "audit/dataset/summary.json",
+ "pretrain": {
+  "gpt2": "runs/pretrain/gpt2_s0",
+  "hybrid": "runs/pretrain/hybrid_s0",
+  "hnet": "runs/pretrain/hnet_s0"
+ },
+ "eval_pre": {
+  "gpt2": "runs/eval/gpt2_pre",
+  "hybrid": "runs/eval/hybrid_pre",
+  "hnet": "runs/eval/hnet_pre"
+ },
+ "ppo": {
+  "r1": "runs/ppo/r1_hybrid_ppo_s0",
+  "r2": "runs/ppo/r2_gpt2_ppo_s0",
+  "r3": "runs/ppo/r3_hybrid_ppo_ratio_s0"
+ },
+ "eval_post": {
+  "r1": "runs/eval/r1_post",
+  "r2": "runs/eval/r2_post",
+  "r3": "runs/eval/r3_post"
+ }
+}

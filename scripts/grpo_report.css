@@ -1,0 +1,31 @@
+#grpo,#grpo-analysis,#grpo-maps{scroll-margin-top:16px}
+.g-lead{font-size:clamp(16px,1.5vw,19px);max-width:92ch;color:#203a59}
+.g-summary,.g-plots,.g-routes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:18px 0}
+.g-summary>div{background:#f1f7fc;border-left:4px solid #155abc;border-radius:4px 10px 10px 4px;padding:17px 20px}
+.g-summary>div+div{background:#f7f5f2;border-color:#a84d14}
+.g-summary h3{margin:0;color:#455e78;font-size:15px;font-weight:600}
+.g-summary b{display:block;color:#102743;line-height:1.55;font-size:clamp(22px,3vw,34px);font-variant-numeric:tabular-nums}
+.g-summary b span{font-size:.64em;font-weight:500;color:#526478}
+.g-summary p{margin:3px 0 0;font-size:15px}
+.g-legend{display:flex;flex-wrap:wrap;gap:6px 21px;font-size:14px;font-weight:650;margin:16px 0 6px}
+.g-legend span{color:var(--arm)}
+.g-plots{margin:6px 0}
+.g-plots img{margin:6px 0;max-height:none}
+#grpo table,#grpo-analysis table{white-space:nowrap}
+#grpo table td:not(:first-child),#grpo-analysis table td:not(:first-child),#grpo table th:not(:first-child),#grpo-analysis table th:not(:first-child){text-align:right}
+#grpo tbody tr:hover,#grpo-analysis tbody tr:hover{background:#f1f7fc}
+.g-case{border-top:1px solid var(--line);margin:18px 0;padding-top:16px}
+.g-case h4{font-size:18px;color:#153a66;margin:0}
+.g-routes{grid-template-columns:repeat(3,minmax(0,1fr));text-align:center;font-size:14px;color:#445973}
+.g-routes svg{display:block;width:100%;margin:8px 0;border-radius:5px;background:#f7fafd}
+.g-routes strong{color:#15283e}
+.g-tool{margin-top:16px;padding:16px;border:1px solid var(--line);border-radius:10px}
+.g-controls{display:flex;flex-wrap:wrap;gap:8px 16px}
+.g-controls label{font-size:13px;font-weight:600;color:#445973;display:grid;gap:4px;flex:1;min-width:175px}
+.g-controls select{font:inherit;font-size:15px;border:1px solid #b7c8db;color:#123b73;background:#f7fafd;padding:8px 10px;border-radius:6px}
+#g-steps{display:block;width:100%}
+@media(max-width:760px){#g-events td,#g-events th{padding:7px 4px;font-size:12px}}
+.g-win{color:#00765c}.g-loss{color:#a63626}
+.g-note{font-size:14px;color:var(--muted);margin:8px 0}
+@media(max-width:760px){.g-summary,.g-plots,.g-routes{grid-template-columns:1fr}.g-routes>div{max-width:350px;margin:auto;width:100%}.g-tool{padding:10px}#grpo table,#grpo-analysis table{font-size:13px}}
+@media print{.g-case,.g-plots,.g-summary{break-inside:avoid}.g-controls select{border:0}#g-steps{min-width:0}}

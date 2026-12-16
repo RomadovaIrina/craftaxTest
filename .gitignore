@@ -1,0 +1,13 @@
+/.venv*/
+/third_party/
+/data/
+/runs/
+/logs/
+/dist/
+__pycache__/
+*.pyc
+*.pt
+*.tar.gz
+.pytest_cache/
+*.env
+.env*

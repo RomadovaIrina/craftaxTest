@@ -1,0 +1,8002 @@
+[
+ {
+  "episode_id": "dataset-place_table-0000",
+  "goal": "place_table",
+  "map_seed": 20013128,
+  "env_seed": 20513128,
+  "gen_seed": 20013128,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0001",
+  "goal": "place_table",
+  "map_seed": 20228411,
+  "env_seed": 20728411,
+  "gen_seed": 20228411,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0002",
+  "goal": "place_table",
+  "map_seed": 20392008,
+  "env_seed": 20892008,
+  "gen_seed": 20392008,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0003",
+  "goal": "place_table",
+  "map_seed": 20319038,
+  "env_seed": 20819038,
+  "gen_seed": 20319038,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0004",
+  "goal": "place_table",
+  "map_seed": 20094012,
+  "env_seed": 20594012,
+  "gen_seed": 20094012,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0005",
+  "goal": "place_table",
+  "map_seed": 20438176,
+  "env_seed": 20938176,
+  "gen_seed": 20438176,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-place_table-0006",
+  "goal": "place_table",
+  "map_seed": 20164657,
+  "env_seed": 20664657,
+  "gen_seed": 20164657,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-place_table-0007",
+  "goal": "place_table",
+  "map_seed": 20181727,
+  "env_seed": 20681727,
+  "gen_seed": 20181727,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0008",
+  "goal": "place_table",
+  "map_seed": 20078124,
+  "env_seed": 20578124,
+  "gen_seed": 20078124,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0009",
+  "goal": "place_table",
+  "map_seed": 20461418,
+  "env_seed": 20961418,
+  "gen_seed": 20461418,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0010",
+  "goal": "place_table",
+  "map_seed": 20045583,
+  "env_seed": 20545583,
+  "gen_seed": 20045583,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0011",
+  "goal": "place_table",
+  "map_seed": 20389024,
+  "env_seed": 20889024,
+  "gen_seed": 20389024,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0012",
+  "goal": "place_table",
+  "map_seed": 20211641,
+  "env_seed": 20711641,
+  "gen_seed": 20211641,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0013",
+  "goal": "place_table",
+  "map_seed": 20366139,
+  "env_seed": 20866139,
+  "gen_seed": 20366139,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-place_table-0014",
+  "goal": "place_table",
+  "map_seed": 20136772,
+  "env_seed": 20636772,
+  "gen_seed": 20136772,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0015",
+  "goal": "place_table",
+  "map_seed": 20410703,
+  "env_seed": 20910703,
+  "gen_seed": 20410703,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0016",
+  "goal": "place_table",
+  "map_seed": 20404580,
+  "env_seed": 20904580,
+  "gen_seed": 20404580,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0017",
+  "goal": "place_table",
+  "map_seed": 20405062,
+  "env_seed": 20905062,
+  "gen_seed": 20405062,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0018",
+  "goal": "place_table",
+  "map_seed": 20475000,
+  "env_seed": 20975000,
+  "gen_seed": 20475000,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0019",
+  "goal": "place_table",
+  "map_seed": 20368808,
+  "env_seed": 20868808,
+  "gen_seed": 20368808,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0020",
+  "goal": "place_table",
+  "map_seed": 20031286,
+  "env_seed": 20531286,
+  "gen_seed": 20031286,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-place_table-0021",
+  "goal": "place_table",
+  "map_seed": 20472212,
+  "env_seed": 20972212,
+  "gen_seed": 20472212,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0022",
+  "goal": "place_table",
+  "map_seed": 20275376,
+  "env_seed": 20775376,
+  "gen_seed": 20275376,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-place_table-0023",
+  "goal": "place_table",
+  "map_seed": 20385734,
+  "env_seed": 20885734,
+  "gen_seed": 20385734,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0024",
+  "goal": "place_table",
+  "map_seed": 20450600,
+  "env_seed": 20950600,
+  "gen_seed": 20450600,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0025",
+  "goal": "place_table",
+  "map_seed": 20344815,
+  "env_seed": 20844815,
+  "gen_seed": 20344815,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0026",
+  "goal": "place_table",
+  "map_seed": 20365737,
+  "env_seed": 20865737,
+  "gen_seed": 20365737,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0027",
+  "goal": "place_table",
+  "map_seed": 20114542,
+  "env_seed": 20614542,
+  "gen_seed": 20114542,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0028",
+  "goal": "place_table",
+  "map_seed": 20156560,
+  "env_seed": 20656560,
+  "gen_seed": 20156560,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0029",
+  "goal": "place_table",
+  "map_seed": 20472640,
+  "env_seed": 20972640,
+  "gen_seed": 20472640,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0030",
+  "goal": "place_table",
+  "map_seed": 20154237,
+  "env_seed": 20654237,
+  "gen_seed": 20154237,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-place_table-0031",
+  "goal": "place_table",
+  "map_seed": 20334400,
+  "env_seed": 20834400,
+  "gen_seed": 20334400,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-place_table-0032",
+  "goal": "place_table",
+  "map_seed": 20057213,
+  "env_seed": 20557213,
+  "gen_seed": 20057213,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0033",
+  "goal": "place_table",
+  "map_seed": 20209264,
+  "env_seed": 20709264,
+  "gen_seed": 20209264,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-place_table-0034",
+  "goal": "place_table",
+  "map_seed": 20407687,
+  "env_seed": 20907687,
+  "gen_seed": 20407687,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-place_table-0035",
+  "goal": "place_table",
+  "map_seed": 20205195,
+  "env_seed": 20705195,
+  "gen_seed": 20205195,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0036",
+  "goal": "place_table",
+  "map_seed": 20285749,
+  "env_seed": 20785749,
+  "gen_seed": 20285749,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-place_table-0037",
+  "goal": "place_table",
+  "map_seed": 20476473,
+  "env_seed": 20976473,
+  "gen_seed": 20476473,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0038",
+  "goal": "place_table",
+  "map_seed": 20363562,
+  "env_seed": 20863562,
+  "gen_seed": 20363562,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0039",
+  "goal": "place_table",
+  "map_seed": 20239528,
+  "env_seed": 20739528,
+  "gen_seed": 20239528,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0040",
+  "goal": "place_table",
+  "map_seed": 20163222,
+  "env_seed": 20663222,
+  "gen_seed": 20163222,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0041",
+  "goal": "place_table",
+  "map_seed": 20283018,
+  "env_seed": 20783018,
+  "gen_seed": 20283018,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0042",
+  "goal": "place_table",
+  "map_seed": 20438900,
+  "env_seed": 20938900,
+  "gen_seed": 20438900,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0043",
+  "goal": "place_table",
+  "map_seed": 20192138,
+  "env_seed": 20692138,
+  "gen_seed": 20192138,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-place_table-0044",
+  "goal": "place_table",
+  "map_seed": 20401514,
+  "env_seed": 20901514,
+  "gen_seed": 20401514,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0045",
+  "goal": "place_table",
+  "map_seed": 20170221,
+  "env_seed": 20670221,
+  "gen_seed": 20170221,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0046",
+  "goal": "place_table",
+  "map_seed": 20499283,
+  "env_seed": 20999283,
+  "gen_seed": 20499283,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0047",
+  "goal": "place_table",
+  "map_seed": 20266378,
+  "env_seed": 20766378,
+  "gen_seed": 20266378,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0048",
+  "goal": "place_table",
+  "map_seed": 20342773,
+  "env_seed": 20842773,
+  "gen_seed": 20342773,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-place_table-0049",
+  "goal": "place_table",
+  "map_seed": 20318566,
+  "env_seed": 20818566,
+  "gen_seed": 20318566,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-place_table-0050",
+  "goal": "place_table",
+  "map_seed": 20153776,
+  "env_seed": 20653776,
+  "gen_seed": 20153776,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0051",
+  "goal": "place_table",
+  "map_seed": 20050858,
+  "env_seed": 20550858,
+  "gen_seed": 20050858,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0052",
+  "goal": "place_table",
+  "map_seed": 20443815,
+  "env_seed": 20943815,
+  "gen_seed": 20443815,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0053",
+  "goal": "place_table",
+  "map_seed": 20458835,
+  "env_seed": 20958835,
+  "gen_seed": 20458835,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0054",
+  "goal": "place_table",
+  "map_seed": 20091250,
+  "env_seed": 20591250,
+  "gen_seed": 20091250,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-place_table-0055",
+  "goal": "place_table",
+  "map_seed": 20200923,
+  "env_seed": 20700923,
+  "gen_seed": 20200923,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0056",
+  "goal": "place_table",
+  "map_seed": 20096232,
+  "env_seed": 20596232,
+  "gen_seed": 20096232,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0057",
+  "goal": "place_table",
+  "map_seed": 20371294,
+  "env_seed": 20871294,
+  "gen_seed": 20371294,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0058",
+  "goal": "place_table",
+  "map_seed": 20378991,
+  "env_seed": 20878991,
+  "gen_seed": 20378991,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-place_table-0059",
+  "goal": "place_table",
+  "map_seed": 20035736,
+  "env_seed": 20535736,
+  "gen_seed": 20035736,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0060",
+  "goal": "place_table",
+  "map_seed": 20278341,
+  "env_seed": 20778341,
+  "gen_seed": 20278341,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0061",
+  "goal": "place_table",
+  "map_seed": 20104998,
+  "env_seed": 20604998,
+  "gen_seed": 20104998,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0062",
+  "goal": "place_table",
+  "map_seed": 20268837,
+  "env_seed": 20768837,
+  "gen_seed": 20268837,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0063",
+  "goal": "place_table",
+  "map_seed": 20223659,
+  "env_seed": 20723659,
+  "gen_seed": 20223659,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0064",
+  "goal": "place_table",
+  "map_seed": 20348039,
+  "env_seed": 20848039,
+  "gen_seed": 20348039,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0065",
+  "goal": "place_table",
+  "map_seed": 20432729,
+  "env_seed": 20932729,
+  "gen_seed": 20432729,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0066",
+  "goal": "place_table",
+  "map_seed": 20431325,
+  "env_seed": 20931325,
+  "gen_seed": 20431325,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0067",
+  "goal": "place_table",
+  "map_seed": 20221606,
+  "env_seed": 20721606,
+  "gen_seed": 20221606,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0068",
+  "goal": "place_table",
+  "map_seed": 20122271,
+  "env_seed": 20622271,
+  "gen_seed": 20122271,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-place_table-0069",
+  "goal": "place_table",
+  "map_seed": 20432506,
+  "env_seed": 20932506,
+  "gen_seed": 20432506,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0070",
+  "goal": "place_table",
+  "map_seed": 20193663,
+  "env_seed": 20693663,
+  "gen_seed": 20193663,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0071",
+  "goal": "place_table",
+  "map_seed": 20468815,
+  "env_seed": 20968815,
+  "gen_seed": 20468815,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0072",
+  "goal": "place_table",
+  "map_seed": 20107879,
+  "env_seed": 20607879,
+  "gen_seed": 20107879,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0073",
+  "goal": "place_table",
+  "map_seed": 20498102,
+  "env_seed": 20998102,
+  "gen_seed": 20498102,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0074",
+  "goal": "place_table",
+  "map_seed": 20495599,
+  "env_seed": 20995599,
+  "gen_seed": 20495599,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0075",
+  "goal": "place_table",
+  "map_seed": 20188358,
+  "env_seed": 20688358,
+  "gen_seed": 20188358,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0076",
+  "goal": "place_table",
+  "map_seed": 20052645,
+  "env_seed": 20552645,
+  "gen_seed": 20052645,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-place_table-0077",
+  "goal": "place_table",
+  "map_seed": 20467580,
+  "env_seed": 20967580,
+  "gen_seed": 20467580,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0078",
+  "goal": "place_table",
+  "map_seed": 20033779,
+  "env_seed": 20533779,
+  "gen_seed": 20033779,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0079",
+  "goal": "place_table",
+  "map_seed": 20234266,
+  "env_seed": 20734266,
+  "gen_seed": 20234266,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0080",
+  "goal": "place_table",
+  "map_seed": 20087264,
+  "env_seed": 20587264,
+  "gen_seed": 20087264,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0081",
+  "goal": "place_table",
+  "map_seed": 20050269,
+  "env_seed": 20550269,
+  "gen_seed": 20050269,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0082",
+  "goal": "place_table",
+  "map_seed": 20362397,
+  "env_seed": 20862397,
+  "gen_seed": 20362397,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0083",
+  "goal": "place_table",
+  "map_seed": 20143840,
+  "env_seed": 20643840,
+  "gen_seed": 20143840,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0084",
+  "goal": "place_table",
+  "map_seed": 20466522,
+  "env_seed": 20966522,
+  "gen_seed": 20466522,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0085",
+  "goal": "place_table",
+  "map_seed": 20228878,
+  "env_seed": 20728878,
+  "gen_seed": 20228878,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-place_table-0086",
+  "goal": "place_table",
+  "map_seed": 20227899,
+  "env_seed": 20727899,
+  "gen_seed": 20227899,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0087",
+  "goal": "place_table",
+  "map_seed": 20396977,
+  "env_seed": 20896977,
+  "gen_seed": 20396977,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0088",
+  "goal": "place_table",
+  "map_seed": 20006592,
+  "env_seed": 20506592,
+  "gen_seed": 20006592,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0089",
+  "goal": "place_table",
+  "map_seed": 20430172,
+  "env_seed": 20930172,
+  "gen_seed": 20430172,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0090",
+  "goal": "place_table",
+  "map_seed": 20007067,
+  "env_seed": 20507067,
+  "gen_seed": 20007067,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0091",
+  "goal": "place_table",
+  "map_seed": 20202233,
+  "env_seed": 20702233,
+  "gen_seed": 20202233,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0092",
+  "goal": "place_table",
+  "map_seed": 20462536,
+  "env_seed": 20962536,
+  "gen_seed": 20462536,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0093",
+  "goal": "place_table",
+  "map_seed": 20001184,
+  "env_seed": 20501184,
+  "gen_seed": 20001184,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0094",
+  "goal": "place_table",
+  "map_seed": 20060511,
+  "env_seed": 20560511,
+  "gen_seed": 20060511,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0095",
+  "goal": "place_table",
+  "map_seed": 20251116,
+  "env_seed": 20751116,
+  "gen_seed": 20251116,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0096",
+  "goal": "place_table",
+  "map_seed": 20066144,
+  "env_seed": 20566144,
+  "gen_seed": 20066144,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0097",
+  "goal": "place_table",
+  "map_seed": 20390803,
+  "env_seed": 20890803,
+  "gen_seed": 20390803,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-place_table-0098",
+  "goal": "place_table",
+  "map_seed": 20166429,
+  "env_seed": 20666429,
+  "gen_seed": 20166429,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0099",
+  "goal": "place_table",
+  "map_seed": 20263516,
+  "env_seed": 20763516,
+  "gen_seed": 20263516,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0100",
+  "goal": "place_table",
+  "map_seed": 20107447,
+  "env_seed": 20607447,
+  "gen_seed": 20107447,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-place_table-0101",
+  "goal": "place_table",
+  "map_seed": 20437012,
+  "env_seed": 20937012,
+  "gen_seed": 20437012,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0102",
+  "goal": "place_table",
+  "map_seed": 20225043,
+  "env_seed": 20725043,
+  "gen_seed": 20225043,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0103",
+  "goal": "place_table",
+  "map_seed": 20344510,
+  "env_seed": 20844510,
+  "gen_seed": 20344510,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0104",
+  "goal": "place_table",
+  "map_seed": 20233465,
+  "env_seed": 20733465,
+  "gen_seed": 20233465,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0105",
+  "goal": "place_table",
+  "map_seed": 20187146,
+  "env_seed": 20687146,
+  "gen_seed": 20187146,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0106",
+  "goal": "place_table",
+  "map_seed": 20359723,
+  "env_seed": 20859723,
+  "gen_seed": 20359723,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0107",
+  "goal": "place_table",
+  "map_seed": 20211428,
+  "env_seed": 20711428,
+  "gen_seed": 20211428,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0108",
+  "goal": "place_table",
+  "map_seed": 20229378,
+  "env_seed": 20729378,
+  "gen_seed": 20229378,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0109",
+  "goal": "place_table",
+  "map_seed": 20229115,
+  "env_seed": 20729115,
+  "gen_seed": 20229115,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-place_table-0110",
+  "goal": "place_table",
+  "map_seed": 20082074,
+  "env_seed": 20582074,
+  "gen_seed": 20082074,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0111",
+  "goal": "place_table",
+  "map_seed": 20305140,
+  "env_seed": 20805140,
+  "gen_seed": 20305140,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0112",
+  "goal": "place_table",
+  "map_seed": 20444959,
+  "env_seed": 20944959,
+  "gen_seed": 20444959,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0113",
+  "goal": "place_table",
+  "map_seed": 20321221,
+  "env_seed": 20821221,
+  "gen_seed": 20321221,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0114",
+  "goal": "place_table",
+  "map_seed": 20130846,
+  "env_seed": 20630846,
+  "gen_seed": 20130846,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0115",
+  "goal": "place_table",
+  "map_seed": 20279986,
+  "env_seed": 20779986,
+  "gen_seed": 20279986,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0116",
+  "goal": "place_table",
+  "map_seed": 20483773,
+  "env_seed": 20983773,
+  "gen_seed": 20483773,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0117",
+  "goal": "place_table",
+  "map_seed": 20035325,
+  "env_seed": 20535325,
+  "gen_seed": 20035325,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-place_table-0118",
+  "goal": "place_table",
+  "map_seed": 20294267,
+  "env_seed": 20794267,
+  "gen_seed": 20294267,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0119",
+  "goal": "place_table",
+  "map_seed": 20249157,
+  "env_seed": 20749157,
+  "gen_seed": 20249157,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0120",
+  "goal": "place_table",
+  "map_seed": 20260311,
+  "env_seed": 20760311,
+  "gen_seed": 20260311,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-place_table-0121",
+  "goal": "place_table",
+  "map_seed": 20089638,
+  "env_seed": 20589638,
+  "gen_seed": 20089638,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0122",
+  "goal": "place_table",
+  "map_seed": 20259791,
+  "env_seed": 20759791,
+  "gen_seed": 20259791,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0123",
+  "goal": "place_table",
+  "map_seed": 20327373,
+  "env_seed": 20827373,
+  "gen_seed": 20327373,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0124",
+  "goal": "place_table",
+  "map_seed": 20421179,
+  "env_seed": 20921179,
+  "gen_seed": 20421179,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-place_table-0125",
+  "goal": "place_table",
+  "map_seed": 20285285,
+  "env_seed": 20785285,
+  "gen_seed": 20285285,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0126",
+  "goal": "place_table",
+  "map_seed": 20139849,
+  "env_seed": 20639849,
+  "gen_seed": 20139849,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0127",
+  "goal": "place_table",
+  "map_seed": 20224129,
+  "env_seed": 20724129,
+  "gen_seed": 20224129,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0128",
+  "goal": "place_table",
+  "map_seed": 20329042,
+  "env_seed": 20829042,
+  "gen_seed": 20329042,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0129",
+  "goal": "place_table",
+  "map_seed": 20148425,
+  "env_seed": 20648425,
+  "gen_seed": 20148425,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0130",
+  "goal": "place_table",
+  "map_seed": 20249081,
+  "env_seed": 20749081,
+  "gen_seed": 20249081,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0131",
+  "goal": "place_table",
+  "map_seed": 20352003,
+  "env_seed": 20852003,
+  "gen_seed": 20352003,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0132",
+  "goal": "place_table",
+  "map_seed": 20247323,
+  "env_seed": 20747323,
+  "gen_seed": 20247323,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0133",
+  "goal": "place_table",
+  "map_seed": 20354477,
+  "env_seed": 20854477,
+  "gen_seed": 20354477,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0134",
+  "goal": "place_table",
+  "map_seed": 20390793,
+  "env_seed": 20890793,
+  "gen_seed": 20390793,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-place_table-0135",
+  "goal": "place_table",
+  "map_seed": 20114463,
+  "env_seed": 20614463,
+  "gen_seed": 20114463,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0136",
+  "goal": "place_table",
+  "map_seed": 20386954,
+  "env_seed": 20886954,
+  "gen_seed": 20386954,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0137",
+  "goal": "place_table",
+  "map_seed": 20464614,
+  "env_seed": 20964614,
+  "gen_seed": 20464614,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0138",
+  "goal": "place_table",
+  "map_seed": 20453255,
+  "env_seed": 20953255,
+  "gen_seed": 20453255,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0139",
+  "goal": "place_table",
+  "map_seed": 20130205,
+  "env_seed": 20630205,
+  "gen_seed": 20130205,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-place_table-0140",
+  "goal": "place_table",
+  "map_seed": 20466886,
+  "env_seed": 20966886,
+  "gen_seed": 20466886,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0141",
+  "goal": "place_table",
+  "map_seed": 20442474,
+  "env_seed": 20942474,
+  "gen_seed": 20442474,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0142",
+  "goal": "place_table",
+  "map_seed": 20114019,
+  "env_seed": 20614019,
+  "gen_seed": 20114019,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0143",
+  "goal": "place_table",
+  "map_seed": 20498507,
+  "env_seed": 20998507,
+  "gen_seed": 20498507,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0144",
+  "goal": "place_table",
+  "map_seed": 20325526,
+  "env_seed": 20825526,
+  "gen_seed": 20325526,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0145",
+  "goal": "place_table",
+  "map_seed": 20056738,
+  "env_seed": 20556738,
+  "gen_seed": 20056738,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0146",
+  "goal": "place_table",
+  "map_seed": 20431215,
+  "env_seed": 20931215,
+  "gen_seed": 20431215,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0147",
+  "goal": "place_table",
+  "map_seed": 20349787,
+  "env_seed": 20849787,
+  "gen_seed": 20349787,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0148",
+  "goal": "place_table",
+  "map_seed": 20362437,
+  "env_seed": 20862437,
+  "gen_seed": 20362437,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0149",
+  "goal": "place_table",
+  "map_seed": 20025870,
+  "env_seed": 20525870,
+  "gen_seed": 20025870,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0150",
+  "goal": "place_table",
+  "map_seed": 20297779,
+  "env_seed": 20797779,
+  "gen_seed": 20297779,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0151",
+  "goal": "place_table",
+  "map_seed": 20378638,
+  "env_seed": 20878638,
+  "gen_seed": 20378638,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0152",
+  "goal": "place_table",
+  "map_seed": 20074953,
+  "env_seed": 20574953,
+  "gen_seed": 20074953,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0153",
+  "goal": "place_table",
+  "map_seed": 20186090,
+  "env_seed": 20686090,
+  "gen_seed": 20186090,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-place_table-0154",
+  "goal": "place_table",
+  "map_seed": 20311407,
+  "env_seed": 20811407,
+  "gen_seed": 20311407,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-place_table-0155",
+  "goal": "place_table",
+  "map_seed": 20360321,
+  "env_seed": 20860321,
+  "gen_seed": 20360321,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-place_table-0156",
+  "goal": "place_table",
+  "map_seed": 20374124,
+  "env_seed": 20874124,
+  "gen_seed": 20374124,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0157",
+  "goal": "place_table",
+  "map_seed": 20078596,
+  "env_seed": 20578596,
+  "gen_seed": 20078596,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0158",
+  "goal": "place_table",
+  "map_seed": 20130427,
+  "env_seed": 20630427,
+  "gen_seed": 20130427,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0159",
+  "goal": "place_table",
+  "map_seed": 20460323,
+  "env_seed": 20960323,
+  "gen_seed": 20460323,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0160",
+  "goal": "place_table",
+  "map_seed": 20175392,
+  "env_seed": 20675392,
+  "gen_seed": 20175392,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0161",
+  "goal": "place_table",
+  "map_seed": 20055395,
+  "env_seed": 20555395,
+  "gen_seed": 20055395,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0162",
+  "goal": "place_table",
+  "map_seed": 20216738,
+  "env_seed": 20716738,
+  "gen_seed": 20216738,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0163",
+  "goal": "place_table",
+  "map_seed": 20188764,
+  "env_seed": 20688764,
+  "gen_seed": 20188764,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0164",
+  "goal": "place_table",
+  "map_seed": 20189785,
+  "env_seed": 20689785,
+  "gen_seed": 20189785,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-place_table-0165",
+  "goal": "place_table",
+  "map_seed": 20336607,
+  "env_seed": 20836607,
+  "gen_seed": 20336607,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0166",
+  "goal": "place_table",
+  "map_seed": 20043760,
+  "env_seed": 20543760,
+  "gen_seed": 20043760,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0167",
+  "goal": "place_table",
+  "map_seed": 20366039,
+  "env_seed": 20866039,
+  "gen_seed": 20366039,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0168",
+  "goal": "place_table",
+  "map_seed": 20494788,
+  "env_seed": 20994788,
+  "gen_seed": 20494788,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0169",
+  "goal": "place_table",
+  "map_seed": 20158062,
+  "env_seed": 20658062,
+  "gen_seed": 20158062,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-place_table-0170",
+  "goal": "place_table",
+  "map_seed": 20377480,
+  "env_seed": 20877480,
+  "gen_seed": 20377480,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-place_table-0171",
+  "goal": "place_table",
+  "map_seed": 20271456,
+  "env_seed": 20771456,
+  "gen_seed": 20271456,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0172",
+  "goal": "place_table",
+  "map_seed": 20178595,
+  "env_seed": 20678595,
+  "gen_seed": 20178595,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-place_table-0173",
+  "goal": "place_table",
+  "map_seed": 20237468,
+  "env_seed": 20737468,
+  "gen_seed": 20237468,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0174",
+  "goal": "place_table",
+  "map_seed": 20281951,
+  "env_seed": 20781951,
+  "gen_seed": 20281951,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0175",
+  "goal": "place_table",
+  "map_seed": 20220844,
+  "env_seed": 20720844,
+  "gen_seed": 20220844,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0176",
+  "goal": "place_table",
+  "map_seed": 20030147,
+  "env_seed": 20530147,
+  "gen_seed": 20030147,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0177",
+  "goal": "place_table",
+  "map_seed": 20157387,
+  "env_seed": 20657387,
+  "gen_seed": 20157387,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-place_table-0178",
+  "goal": "place_table",
+  "map_seed": 20367891,
+  "env_seed": 20867891,
+  "gen_seed": 20367891,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0179",
+  "goal": "place_table",
+  "map_seed": 20387445,
+  "env_seed": 20887445,
+  "gen_seed": 20387445,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0180",
+  "goal": "place_table",
+  "map_seed": 20347616,
+  "env_seed": 20847616,
+  "gen_seed": 20347616,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0181",
+  "goal": "place_table",
+  "map_seed": 20256557,
+  "env_seed": 20756557,
+  "gen_seed": 20256557,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0182",
+  "goal": "place_table",
+  "map_seed": 20232406,
+  "env_seed": 20732406,
+  "gen_seed": 20232406,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-place_table-0183",
+  "goal": "place_table",
+  "map_seed": 20229289,
+  "env_seed": 20729289,
+  "gen_seed": 20229289,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-place_table-0184",
+  "goal": "place_table",
+  "map_seed": 20358019,
+  "env_seed": 20858019,
+  "gen_seed": 20358019,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0185",
+  "goal": "place_table",
+  "map_seed": 20030449,
+  "env_seed": 20530449,
+  "gen_seed": 20030449,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0186",
+  "goal": "place_table",
+  "map_seed": 20243880,
+  "env_seed": 20743880,
+  "gen_seed": 20243880,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-place_table-0187",
+  "goal": "place_table",
+  "map_seed": 20206471,
+  "env_seed": 20706471,
+  "gen_seed": 20206471,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0188",
+  "goal": "place_table",
+  "map_seed": 20368159,
+  "env_seed": 20868159,
+  "gen_seed": 20368159,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0189",
+  "goal": "place_table",
+  "map_seed": 20392014,
+  "env_seed": 20892014,
+  "gen_seed": 20392014,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0190",
+  "goal": "place_table",
+  "map_seed": 20058458,
+  "env_seed": 20558458,
+  "gen_seed": 20058458,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-place_table-0191",
+  "goal": "place_table",
+  "map_seed": 20080577,
+  "env_seed": 20580577,
+  "gen_seed": 20080577,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0192",
+  "goal": "place_table",
+  "map_seed": 20353106,
+  "env_seed": 20853106,
+  "gen_seed": 20353106,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0193",
+  "goal": "place_table",
+  "map_seed": 20431606,
+  "env_seed": 20931606,
+  "gen_seed": 20431606,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0194",
+  "goal": "place_table",
+  "map_seed": 20144611,
+  "env_seed": 20644611,
+  "gen_seed": 20144611,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-place_table-0195",
+  "goal": "place_table",
+  "map_seed": 20133343,
+  "env_seed": 20633343,
+  "gen_seed": 20133343,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0196",
+  "goal": "place_table",
+  "map_seed": 20403330,
+  "env_seed": 20903330,
+  "gen_seed": 20403330,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0197",
+  "goal": "place_table",
+  "map_seed": 20379684,
+  "env_seed": 20879684,
+  "gen_seed": 20379684,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-place_table-0198",
+  "goal": "place_table",
+  "map_seed": 20177560,
+  "env_seed": 20677560,
+  "gen_seed": 20177560,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-place_table-0199",
+  "goal": "place_table",
+  "map_seed": 20265873,
+  "env_seed": 20765873,
+  "gen_seed": 20265873,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0000",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20027728,
+  "env_seed": 20527728,
+  "gen_seed": 20027728,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0001",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20384701,
+  "env_seed": 20884701,
+  "gen_seed": 20384701,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0002",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20361552,
+  "env_seed": 20861552,
+  "gen_seed": 20361552,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0003",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20317449,
+  "env_seed": 20817449,
+  "gen_seed": 20317449,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0004",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20270391,
+  "env_seed": 20770391,
+  "gen_seed": 20270391,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0005",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20286424,
+  "env_seed": 20786424,
+  "gen_seed": 20286424,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0006",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20196061,
+  "env_seed": 20696061,
+  "gen_seed": 20196061,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0007",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20049521,
+  "env_seed": 20549521,
+  "gen_seed": 20049521,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0008",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20244887,
+  "env_seed": 20744887,
+  "gen_seed": 20244887,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0009",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20452527,
+  "env_seed": 20952527,
+  "gen_seed": 20452527,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0010",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20261020,
+  "env_seed": 20761020,
+  "gen_seed": 20261020,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0011",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20387921,
+  "env_seed": 20887921,
+  "gen_seed": 20387921,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0012",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20330403,
+  "env_seed": 20830403,
+  "gen_seed": 20330403,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0013",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20134155,
+  "env_seed": 20634155,
+  "gen_seed": 20134155,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0014",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20318412,
+  "env_seed": 20818412,
+  "gen_seed": 20318412,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0015",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20090162,
+  "env_seed": 20590162,
+  "gen_seed": 20090162,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0016",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20076628,
+  "env_seed": 20576628,
+  "gen_seed": 20076628,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0017",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20456668,
+  "env_seed": 20956668,
+  "gen_seed": 20456668,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0018",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20065893,
+  "env_seed": 20565893,
+  "gen_seed": 20065893,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0019",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20333564,
+  "env_seed": 20833564,
+  "gen_seed": 20333564,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0020",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20451151,
+  "env_seed": 20951151,
+  "gen_seed": 20451151,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0021",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20307944,
+  "env_seed": 20807944,
+  "gen_seed": 20307944,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0022",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20405844,
+  "env_seed": 20905844,
+  "gen_seed": 20405844,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0023",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20236383,
+  "env_seed": 20736383,
+  "gen_seed": 20236383,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0024",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20113031,
+  "env_seed": 20613031,
+  "gen_seed": 20113031,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0025",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20015863,
+  "env_seed": 20515863,
+  "gen_seed": 20015863,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0026",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20202790,
+  "env_seed": 20702790,
+  "gen_seed": 20202790,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0027",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20325761,
+  "env_seed": 20825761,
+  "gen_seed": 20325761,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0028",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20011529,
+  "env_seed": 20511529,
+  "gen_seed": 20011529,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0029",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20189915,
+  "env_seed": 20689915,
+  "gen_seed": 20189915,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0030",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20350537,
+  "env_seed": 20850537,
+  "gen_seed": 20350537,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0031",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20308539,
+  "env_seed": 20808539,
+  "gen_seed": 20308539,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0032",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20250816,
+  "env_seed": 20750816,
+  "gen_seed": 20250816,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0033",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20330789,
+  "env_seed": 20830789,
+  "gen_seed": 20330789,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0034",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20295039,
+  "env_seed": 20795039,
+  "gen_seed": 20295039,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0035",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20103079,
+  "env_seed": 20603079,
+  "gen_seed": 20103079,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0036",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20217658,
+  "env_seed": 20717658,
+  "gen_seed": 20217658,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0037",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20193763,
+  "env_seed": 20693763,
+  "gen_seed": 20193763,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0038",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20389831,
+  "env_seed": 20889831,
+  "gen_seed": 20389831,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0039",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20137741,
+  "env_seed": 20637741,
+  "gen_seed": 20137741,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0040",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20368847,
+  "env_seed": 20868847,
+  "gen_seed": 20368847,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0041",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20462000,
+  "env_seed": 20962000,
+  "gen_seed": 20462000,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0042",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20036026,
+  "env_seed": 20536026,
+  "gen_seed": 20036026,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0043",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20320323,
+  "env_seed": 20820323,
+  "gen_seed": 20320323,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0044",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20058693,
+  "env_seed": 20558693,
+  "gen_seed": 20058693,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0045",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20405282,
+  "env_seed": 20905282,
+  "gen_seed": 20405282,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0046",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20336798,
+  "env_seed": 20836798,
+  "gen_seed": 20336798,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0047",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20268787,
+  "env_seed": 20768787,
+  "gen_seed": 20268787,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0048",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20112312,
+  "env_seed": 20612312,
+  "gen_seed": 20112312,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0049",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20083636,
+  "env_seed": 20583636,
+  "gen_seed": 20083636,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0050",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20466475,
+  "env_seed": 20966475,
+  "gen_seed": 20466475,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0051",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20264571,
+  "env_seed": 20764571,
+  "gen_seed": 20264571,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0052",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20066676,
+  "env_seed": 20566676,
+  "gen_seed": 20066676,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0053",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20032071,
+  "env_seed": 20532071,
+  "gen_seed": 20032071,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0054",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20239931,
+  "env_seed": 20739931,
+  "gen_seed": 20239931,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0055",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20417968,
+  "env_seed": 20917968,
+  "gen_seed": 20417968,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0056",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20376966,
+  "env_seed": 20876966,
+  "gen_seed": 20376966,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0057",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20000390,
+  "env_seed": 20500390,
+  "gen_seed": 20000390,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0058",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20419838,
+  "env_seed": 20919838,
+  "gen_seed": 20419838,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0059",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20029927,
+  "env_seed": 20529927,
+  "gen_seed": 20029927,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0060",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20476759,
+  "env_seed": 20976759,
+  "gen_seed": 20476759,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0061",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20467895,
+  "env_seed": 20967895,
+  "gen_seed": 20467895,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0062",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20467679,
+  "env_seed": 20967679,
+  "gen_seed": 20467679,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0063",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20282620,
+  "env_seed": 20782620,
+  "gen_seed": 20282620,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0064",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20484754,
+  "env_seed": 20984754,
+  "gen_seed": 20484754,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0065",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20015404,
+  "env_seed": 20515404,
+  "gen_seed": 20015404,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0066",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20442278,
+  "env_seed": 20942278,
+  "gen_seed": 20442278,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0067",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20277034,
+  "env_seed": 20777034,
+  "gen_seed": 20277034,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0068",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20254803,
+  "env_seed": 20754803,
+  "gen_seed": 20254803,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0069",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20223758,
+  "env_seed": 20723758,
+  "gen_seed": 20223758,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0070",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20128353,
+  "env_seed": 20628353,
+  "gen_seed": 20128353,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0071",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20155899,
+  "env_seed": 20655899,
+  "gen_seed": 20155899,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0072",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20151221,
+  "env_seed": 20651221,
+  "gen_seed": 20151221,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0073",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20087436,
+  "env_seed": 20587436,
+  "gen_seed": 20087436,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0074",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20262438,
+  "env_seed": 20762438,
+  "gen_seed": 20262438,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0075",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20364018,
+  "env_seed": 20864018,
+  "gen_seed": 20364018,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0076",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20486951,
+  "env_seed": 20986951,
+  "gen_seed": 20486951,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0077",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20166506,
+  "env_seed": 20666506,
+  "gen_seed": 20166506,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0078",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20194998,
+  "env_seed": 20694998,
+  "gen_seed": 20194998,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0079",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20423752,
+  "env_seed": 20923752,
+  "gen_seed": 20423752,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0080",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20182725,
+  "env_seed": 20682725,
+  "gen_seed": 20182725,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0081",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20070358,
+  "env_seed": 20570358,
+  "gen_seed": 20070358,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0082",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20175461,
+  "env_seed": 20675461,
+  "gen_seed": 20175461,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0083",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20332416,
+  "env_seed": 20832416,
+  "gen_seed": 20332416,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0084",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20445979,
+  "env_seed": 20945979,
+  "gen_seed": 20445979,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0085",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20389576,
+  "env_seed": 20889576,
+  "gen_seed": 20389576,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0086",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20001193,
+  "env_seed": 20501193,
+  "gen_seed": 20001193,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0087",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20278984,
+  "env_seed": 20778984,
+  "gen_seed": 20278984,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0088",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20341222,
+  "env_seed": 20841222,
+  "gen_seed": 20341222,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0089",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20452555,
+  "env_seed": 20952555,
+  "gen_seed": 20452555,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0090",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20237081,
+  "env_seed": 20737081,
+  "gen_seed": 20237081,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0091",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20497616,
+  "env_seed": 20997616,
+  "gen_seed": 20497616,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0092",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20003129,
+  "env_seed": 20503129,
+  "gen_seed": 20003129,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0093",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20047080,
+  "env_seed": 20547080,
+  "gen_seed": 20047080,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0094",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20331862,
+  "env_seed": 20831862,
+  "gen_seed": 20331862,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0095",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20078728,
+  "env_seed": 20578728,
+  "gen_seed": 20078728,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0096",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20038036,
+  "env_seed": 20538036,
+  "gen_seed": 20038036,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0097",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20297116,
+  "env_seed": 20797116,
+  "gen_seed": 20297116,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0098",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20429822,
+  "env_seed": 20929822,
+  "gen_seed": 20429822,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0099",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20401780,
+  "env_seed": 20901780,
+  "gen_seed": 20401780,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0100",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20105875,
+  "env_seed": 20605875,
+  "gen_seed": 20105875,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0101",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20406193,
+  "env_seed": 20906193,
+  "gen_seed": 20406193,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0102",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20061087,
+  "env_seed": 20561087,
+  "gen_seed": 20061087,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0103",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20451399,
+  "env_seed": 20951399,
+  "gen_seed": 20451399,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0104",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20423243,
+  "env_seed": 20923243,
+  "gen_seed": 20423243,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0105",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20216680,
+  "env_seed": 20716680,
+  "gen_seed": 20216680,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0106",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20225037,
+  "env_seed": 20725037,
+  "gen_seed": 20225037,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0107",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20468281,
+  "env_seed": 20968281,
+  "gen_seed": 20468281,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0108",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20329625,
+  "env_seed": 20829625,
+  "gen_seed": 20329625,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0109",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20124945,
+  "env_seed": 20624945,
+  "gen_seed": 20124945,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0110",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20130235,
+  "env_seed": 20630235,
+  "gen_seed": 20130235,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0111",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20091139,
+  "env_seed": 20591139,
+  "gen_seed": 20091139,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0112",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20331652,
+  "env_seed": 20831652,
+  "gen_seed": 20331652,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0113",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20148926,
+  "env_seed": 20648926,
+  "gen_seed": 20148926,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0114",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20356740,
+  "env_seed": 20856740,
+  "gen_seed": 20356740,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0115",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20271749,
+  "env_seed": 20771749,
+  "gen_seed": 20271749,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0116",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20246740,
+  "env_seed": 20746740,
+  "gen_seed": 20246740,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0117",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20252907,
+  "env_seed": 20752907,
+  "gen_seed": 20252907,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0118",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20306154,
+  "env_seed": 20806154,
+  "gen_seed": 20306154,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0119",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20018911,
+  "env_seed": 20518911,
+  "gen_seed": 20018911,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0120",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20068547,
+  "env_seed": 20568547,
+  "gen_seed": 20068547,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0121",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20402851,
+  "env_seed": 20902851,
+  "gen_seed": 20402851,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0122",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20233943,
+  "env_seed": 20733943,
+  "gen_seed": 20233943,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0123",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20380969,
+  "env_seed": 20880969,
+  "gen_seed": 20380969,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0124",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20269368,
+  "env_seed": 20769368,
+  "gen_seed": 20269368,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0125",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20483875,
+  "env_seed": 20983875,
+  "gen_seed": 20483875,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0126",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20239859,
+  "env_seed": 20739859,
+  "gen_seed": 20239859,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0127",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20339645,
+  "env_seed": 20839645,
+  "gen_seed": 20339645,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0128",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20224249,
+  "env_seed": 20724249,
+  "gen_seed": 20224249,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0129",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20128882,
+  "env_seed": 20628882,
+  "gen_seed": 20128882,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0130",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20353043,
+  "env_seed": 20853043,
+  "gen_seed": 20353043,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0131",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20215243,
+  "env_seed": 20715243,
+  "gen_seed": 20215243,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0132",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20464131,
+  "env_seed": 20964131,
+  "gen_seed": 20464131,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0133",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20177488,
+  "env_seed": 20677488,
+  "gen_seed": 20177488,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0134",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20405838,
+  "env_seed": 20905838,
+  "gen_seed": 20405838,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0135",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20434236,
+  "env_seed": 20934236,
+  "gen_seed": 20434236,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0136",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20081234,
+  "env_seed": 20581234,
+  "gen_seed": 20081234,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0137",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20073308,
+  "env_seed": 20573308,
+  "gen_seed": 20073308,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0138",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20253051,
+  "env_seed": 20753051,
+  "gen_seed": 20253051,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0139",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20396065,
+  "env_seed": 20896065,
+  "gen_seed": 20396065,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0140",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20165578,
+  "env_seed": 20665578,
+  "gen_seed": 20165578,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0141",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20275846,
+  "env_seed": 20775846,
+  "gen_seed": 20275846,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0142",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20310329,
+  "env_seed": 20810329,
+  "gen_seed": 20310329,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0143",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20177397,
+  "env_seed": 20677397,
+  "gen_seed": 20177397,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0144",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20401153,
+  "env_seed": 20901153,
+  "gen_seed": 20401153,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0145",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20186074,
+  "env_seed": 20686074,
+  "gen_seed": 20186074,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0146",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20335346,
+  "env_seed": 20835346,
+  "gen_seed": 20335346,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0147",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20426301,
+  "env_seed": 20926301,
+  "gen_seed": 20426301,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0148",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20132131,
+  "env_seed": 20632131,
+  "gen_seed": 20132131,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0149",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20251293,
+  "env_seed": 20751293,
+  "gen_seed": 20251293,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0150",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20343034,
+  "env_seed": 20843034,
+  "gen_seed": 20343034,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0151",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20215466,
+  "env_seed": 20715466,
+  "gen_seed": 20215466,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0152",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20170298,
+  "env_seed": 20670298,
+  "gen_seed": 20170298,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0153",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20109180,
+  "env_seed": 20609180,
+  "gen_seed": 20109180,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0154",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20373496,
+  "env_seed": 20873496,
+  "gen_seed": 20373496,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0155",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20111089,
+  "env_seed": 20611089,
+  "gen_seed": 20111089,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0156",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20054112,
+  "env_seed": 20554112,
+  "gen_seed": 20054112,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0157",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20140292,
+  "env_seed": 20640292,
+  "gen_seed": 20140292,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0158",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20056466,
+  "env_seed": 20556466,
+  "gen_seed": 20056466,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0159",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20277628,
+  "env_seed": 20777628,
+  "gen_seed": 20277628,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0160",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20198950,
+  "env_seed": 20698950,
+  "gen_seed": 20198950,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0161",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20146522,
+  "env_seed": 20646522,
+  "gen_seed": 20146522,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0162",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20390657,
+  "env_seed": 20890657,
+  "gen_seed": 20390657,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0163",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20442507,
+  "env_seed": 20942507,
+  "gen_seed": 20442507,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0164",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20065516,
+  "env_seed": 20565516,
+  "gen_seed": 20065516,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0165",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20361069,
+  "env_seed": 20861069,
+  "gen_seed": 20361069,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0166",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20480674,
+  "env_seed": 20980674,
+  "gen_seed": 20480674,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0167",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20493701,
+  "env_seed": 20993701,
+  "gen_seed": 20493701,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0168",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20143458,
+  "env_seed": 20643458,
+  "gen_seed": 20143458,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0169",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20378928,
+  "env_seed": 20878928,
+  "gen_seed": 20378928,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0170",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20073024,
+  "env_seed": 20573024,
+  "gen_seed": 20073024,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0171",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20038062,
+  "env_seed": 20538062,
+  "gen_seed": 20038062,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0172",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20084434,
+  "env_seed": 20584434,
+  "gen_seed": 20084434,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0173",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20032366,
+  "env_seed": 20532366,
+  "gen_seed": 20032366,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0174",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20083522,
+  "env_seed": 20583522,
+  "gen_seed": 20083522,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0175",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20232500,
+  "env_seed": 20732500,
+  "gen_seed": 20232500,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0176",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20107496,
+  "env_seed": 20607496,
+  "gen_seed": 20107496,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0177",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20170441,
+  "env_seed": 20670441,
+  "gen_seed": 20170441,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0178",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20142402,
+  "env_seed": 20642402,
+  "gen_seed": 20142402,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0179",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20055834,
+  "env_seed": 20555834,
+  "gen_seed": 20055834,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0180",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20371532,
+  "env_seed": 20871532,
+  "gen_seed": 20371532,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0181",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20464165,
+  "env_seed": 20964165,
+  "gen_seed": 20464165,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0182",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20093830,
+  "env_seed": 20593830,
+  "gen_seed": 20093830,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0183",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20301784,
+  "env_seed": 20801784,
+  "gen_seed": 20301784,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0184",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20208129,
+  "env_seed": 20708129,
+  "gen_seed": 20208129,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0185",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20056664,
+  "env_seed": 20556664,
+  "gen_seed": 20056664,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0186",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20043263,
+  "env_seed": 20543263,
+  "gen_seed": 20043263,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0187",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20450949,
+  "env_seed": 20950949,
+  "gen_seed": 20450949,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0188",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20199672,
+  "env_seed": 20699672,
+  "gen_seed": 20199672,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0189",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20470602,
+  "env_seed": 20970602,
+  "gen_seed": 20470602,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0190",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20027197,
+  "env_seed": 20527197,
+  "gen_seed": 20027197,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0191",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20358734,
+  "env_seed": 20858734,
+  "gen_seed": 20358734,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0192",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20245153,
+  "env_seed": 20745153,
+  "gen_seed": 20245153,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0193",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20182531,
+  "env_seed": 20682531,
+  "gen_seed": 20182531,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0194",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20165615,
+  "env_seed": 20665615,
+  "gen_seed": 20165615,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0195",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20167706,
+  "env_seed": 20667706,
+  "gen_seed": 20167706,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0196",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20144489,
+  "env_seed": 20644489,
+  "gen_seed": 20144489,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0197",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20137219,
+  "env_seed": 20637219,
+  "gen_seed": 20137219,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0198",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20005154,
+  "env_seed": 20505154,
+  "gen_seed": 20005154,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_wood_pickaxe-0199",
+  "goal": "make_wood_pickaxe",
+  "map_seed": 20116557,
+  "env_seed": 20616557,
+  "gen_seed": 20116557,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0000",
+  "goal": "collect_stone",
+  "map_seed": 20184928,
+  "env_seed": 20684928,
+  "gen_seed": 20184928,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0001",
+  "goal": "collect_stone",
+  "map_seed": 20092494,
+  "env_seed": 20592494,
+  "gen_seed": 20092494,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0002",
+  "goal": "collect_stone",
+  "map_seed": 20361181,
+  "env_seed": 20861181,
+  "gen_seed": 20361181,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0003",
+  "goal": "collect_stone",
+  "map_seed": 20264119,
+  "env_seed": 20764119,
+  "gen_seed": 20264119,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0004",
+  "goal": "collect_stone",
+  "map_seed": 20033242,
+  "env_seed": 20533242,
+  "gen_seed": 20033242,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0005",
+  "goal": "collect_stone",
+  "map_seed": 20062106,
+  "env_seed": 20562106,
+  "gen_seed": 20062106,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0006",
+  "goal": "collect_stone",
+  "map_seed": 20084393,
+  "env_seed": 20584393,
+  "gen_seed": 20084393,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0007",
+  "goal": "collect_stone",
+  "map_seed": 20443512,
+  "env_seed": 20943512,
+  "gen_seed": 20443512,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0008",
+  "goal": "collect_stone",
+  "map_seed": 20234007,
+  "env_seed": 20734007,
+  "gen_seed": 20234007,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0009",
+  "goal": "collect_stone",
+  "map_seed": 20426624,
+  "env_seed": 20926624,
+  "gen_seed": 20426624,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0010",
+  "goal": "collect_stone",
+  "map_seed": 20364148,
+  "env_seed": 20864148,
+  "gen_seed": 20364148,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0011",
+  "goal": "collect_stone",
+  "map_seed": 20245353,
+  "env_seed": 20745353,
+  "gen_seed": 20245353,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0012",
+  "goal": "collect_stone",
+  "map_seed": 20111129,
+  "env_seed": 20611129,
+  "gen_seed": 20111129,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0013",
+  "goal": "collect_stone",
+  "map_seed": 20224083,
+  "env_seed": 20724083,
+  "gen_seed": 20224083,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0014",
+  "goal": "collect_stone",
+  "map_seed": 20303370,
+  "env_seed": 20803370,
+  "gen_seed": 20303370,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0015",
+  "goal": "collect_stone",
+  "map_seed": 20140324,
+  "env_seed": 20640324,
+  "gen_seed": 20140324,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0016",
+  "goal": "collect_stone",
+  "map_seed": 20238214,
+  "env_seed": 20738214,
+  "gen_seed": 20238214,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0017",
+  "goal": "collect_stone",
+  "map_seed": 20063755,
+  "env_seed": 20563755,
+  "gen_seed": 20063755,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0018",
+  "goal": "collect_stone",
+  "map_seed": 20106117,
+  "env_seed": 20606117,
+  "gen_seed": 20106117,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0019",
+  "goal": "collect_stone",
+  "map_seed": 20178148,
+  "env_seed": 20678148,
+  "gen_seed": 20178148,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0020",
+  "goal": "collect_stone",
+  "map_seed": 20223727,
+  "env_seed": 20723727,
+  "gen_seed": 20223727,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0021",
+  "goal": "collect_stone",
+  "map_seed": 20021095,
+  "env_seed": 20521095,
+  "gen_seed": 20021095,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0022",
+  "goal": "collect_stone",
+  "map_seed": 20498574,
+  "env_seed": 20998574,
+  "gen_seed": 20498574,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0023",
+  "goal": "collect_stone",
+  "map_seed": 20100785,
+  "env_seed": 20600785,
+  "gen_seed": 20100785,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0024",
+  "goal": "collect_stone",
+  "map_seed": 20129498,
+  "env_seed": 20629498,
+  "gen_seed": 20129498,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0025",
+  "goal": "collect_stone",
+  "map_seed": 20049329,
+  "env_seed": 20549329,
+  "gen_seed": 20049329,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0026",
+  "goal": "collect_stone",
+  "map_seed": 20103802,
+  "env_seed": 20603802,
+  "gen_seed": 20103802,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0027",
+  "goal": "collect_stone",
+  "map_seed": 20465061,
+  "env_seed": 20965061,
+  "gen_seed": 20465061,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0028",
+  "goal": "collect_stone",
+  "map_seed": 20305756,
+  "env_seed": 20805756,
+  "gen_seed": 20305756,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0029",
+  "goal": "collect_stone",
+  "map_seed": 20493989,
+  "env_seed": 20993989,
+  "gen_seed": 20493989,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0030",
+  "goal": "collect_stone",
+  "map_seed": 20200153,
+  "env_seed": 20700153,
+  "gen_seed": 20200153,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0031",
+  "goal": "collect_stone",
+  "map_seed": 20452707,
+  "env_seed": 20952707,
+  "gen_seed": 20452707,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0032",
+  "goal": "collect_stone",
+  "map_seed": 20303068,
+  "env_seed": 20803068,
+  "gen_seed": 20303068,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0033",
+  "goal": "collect_stone",
+  "map_seed": 20071133,
+  "env_seed": 20571133,
+  "gen_seed": 20071133,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0034",
+  "goal": "collect_stone",
+  "map_seed": 20031422,
+  "env_seed": 20531422,
+  "gen_seed": 20031422,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0035",
+  "goal": "collect_stone",
+  "map_seed": 20264709,
+  "env_seed": 20764709,
+  "gen_seed": 20264709,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0036",
+  "goal": "collect_stone",
+  "map_seed": 20081175,
+  "env_seed": 20581175,
+  "gen_seed": 20081175,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0037",
+  "goal": "collect_stone",
+  "map_seed": 20467981,
+  "env_seed": 20967981,
+  "gen_seed": 20467981,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0038",
+  "goal": "collect_stone",
+  "map_seed": 20168063,
+  "env_seed": 20668063,
+  "gen_seed": 20168063,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0039",
+  "goal": "collect_stone",
+  "map_seed": 20284383,
+  "env_seed": 20784383,
+  "gen_seed": 20284383,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0040",
+  "goal": "collect_stone",
+  "map_seed": 20267149,
+  "env_seed": 20767149,
+  "gen_seed": 20267149,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0041",
+  "goal": "collect_stone",
+  "map_seed": 20092441,
+  "env_seed": 20592441,
+  "gen_seed": 20092441,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0042",
+  "goal": "collect_stone",
+  "map_seed": 20084293,
+  "env_seed": 20584293,
+  "gen_seed": 20084293,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0043",
+  "goal": "collect_stone",
+  "map_seed": 20442327,
+  "env_seed": 20942327,
+  "gen_seed": 20442327,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0044",
+  "goal": "collect_stone",
+  "map_seed": 20152020,
+  "env_seed": 20652020,
+  "gen_seed": 20152020,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0045",
+  "goal": "collect_stone",
+  "map_seed": 20099574,
+  "env_seed": 20599574,
+  "gen_seed": 20099574,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0046",
+  "goal": "collect_stone",
+  "map_seed": 20127551,
+  "env_seed": 20627551,
+  "gen_seed": 20127551,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0047",
+  "goal": "collect_stone",
+  "map_seed": 20331856,
+  "env_seed": 20831856,
+  "gen_seed": 20331856,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0048",
+  "goal": "collect_stone",
+  "map_seed": 20288525,
+  "env_seed": 20788525,
+  "gen_seed": 20288525,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0049",
+  "goal": "collect_stone",
+  "map_seed": 20438136,
+  "env_seed": 20938136,
+  "gen_seed": 20438136,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0050",
+  "goal": "collect_stone",
+  "map_seed": 20385383,
+  "env_seed": 20885383,
+  "gen_seed": 20385383,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0051",
+  "goal": "collect_stone",
+  "map_seed": 20416349,
+  "env_seed": 20916349,
+  "gen_seed": 20416349,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0052",
+  "goal": "collect_stone",
+  "map_seed": 20067347,
+  "env_seed": 20567347,
+  "gen_seed": 20067347,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0053",
+  "goal": "collect_stone",
+  "map_seed": 20089055,
+  "env_seed": 20589055,
+  "gen_seed": 20089055,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0054",
+  "goal": "collect_stone",
+  "map_seed": 20309950,
+  "env_seed": 20809950,
+  "gen_seed": 20309950,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0055",
+  "goal": "collect_stone",
+  "map_seed": 20044737,
+  "env_seed": 20544737,
+  "gen_seed": 20044737,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0056",
+  "goal": "collect_stone",
+  "map_seed": 20164711,
+  "env_seed": 20664711,
+  "gen_seed": 20164711,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0057",
+  "goal": "collect_stone",
+  "map_seed": 20368118,
+  "env_seed": 20868118,
+  "gen_seed": 20368118,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0058",
+  "goal": "collect_stone",
+  "map_seed": 20356815,
+  "env_seed": 20856815,
+  "gen_seed": 20356815,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0059",
+  "goal": "collect_stone",
+  "map_seed": 20144214,
+  "env_seed": 20644214,
+  "gen_seed": 20144214,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0060",
+  "goal": "collect_stone",
+  "map_seed": 20292355,
+  "env_seed": 20792355,
+  "gen_seed": 20292355,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0061",
+  "goal": "collect_stone",
+  "map_seed": 20227825,
+  "env_seed": 20727825,
+  "gen_seed": 20227825,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0062",
+  "goal": "collect_stone",
+  "map_seed": 20493398,
+  "env_seed": 20993398,
+  "gen_seed": 20493398,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0063",
+  "goal": "collect_stone",
+  "map_seed": 20283062,
+  "env_seed": 20783062,
+  "gen_seed": 20283062,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0064",
+  "goal": "collect_stone",
+  "map_seed": 20265215,
+  "env_seed": 20765215,
+  "gen_seed": 20265215,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0065",
+  "goal": "collect_stone",
+  "map_seed": 20206206,
+  "env_seed": 20706206,
+  "gen_seed": 20206206,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0066",
+  "goal": "collect_stone",
+  "map_seed": 20478431,
+  "env_seed": 20978431,
+  "gen_seed": 20478431,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0067",
+  "goal": "collect_stone",
+  "map_seed": 20098232,
+  "env_seed": 20598232,
+  "gen_seed": 20098232,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0068",
+  "goal": "collect_stone",
+  "map_seed": 20323765,
+  "env_seed": 20823765,
+  "gen_seed": 20323765,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0069",
+  "goal": "collect_stone",
+  "map_seed": 20272402,
+  "env_seed": 20772402,
+  "gen_seed": 20272402,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0070",
+  "goal": "collect_stone",
+  "map_seed": 20037465,
+  "env_seed": 20537465,
+  "gen_seed": 20037465,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0071",
+  "goal": "collect_stone",
+  "map_seed": 20467278,
+  "env_seed": 20967278,
+  "gen_seed": 20467278,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0072",
+  "goal": "collect_stone",
+  "map_seed": 20111245,
+  "env_seed": 20611245,
+  "gen_seed": 20111245,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0073",
+  "goal": "collect_stone",
+  "map_seed": 20163969,
+  "env_seed": 20663969,
+  "gen_seed": 20163969,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0074",
+  "goal": "collect_stone",
+  "map_seed": 20321706,
+  "env_seed": 20821706,
+  "gen_seed": 20321706,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0075",
+  "goal": "collect_stone",
+  "map_seed": 20208298,
+  "env_seed": 20708298,
+  "gen_seed": 20208298,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0076",
+  "goal": "collect_stone",
+  "map_seed": 20078864,
+  "env_seed": 20578864,
+  "gen_seed": 20078864,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0077",
+  "goal": "collect_stone",
+  "map_seed": 20317978,
+  "env_seed": 20817978,
+  "gen_seed": 20317978,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0078",
+  "goal": "collect_stone",
+  "map_seed": 20017598,
+  "env_seed": 20517598,
+  "gen_seed": 20017598,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0079",
+  "goal": "collect_stone",
+  "map_seed": 20279561,
+  "env_seed": 20779561,
+  "gen_seed": 20279561,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0080",
+  "goal": "collect_stone",
+  "map_seed": 20085163,
+  "env_seed": 20585163,
+  "gen_seed": 20085163,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0081",
+  "goal": "collect_stone",
+  "map_seed": 20009153,
+  "env_seed": 20509153,
+  "gen_seed": 20009153,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0082",
+  "goal": "collect_stone",
+  "map_seed": 20296312,
+  "env_seed": 20796312,
+  "gen_seed": 20296312,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0083",
+  "goal": "collect_stone",
+  "map_seed": 20237623,
+  "env_seed": 20737623,
+  "gen_seed": 20237623,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0084",
+  "goal": "collect_stone",
+  "map_seed": 20230023,
+  "env_seed": 20730023,
+  "gen_seed": 20230023,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0085",
+  "goal": "collect_stone",
+  "map_seed": 20358673,
+  "env_seed": 20858673,
+  "gen_seed": 20358673,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0086",
+  "goal": "collect_stone",
+  "map_seed": 20185207,
+  "env_seed": 20685207,
+  "gen_seed": 20185207,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0087",
+  "goal": "collect_stone",
+  "map_seed": 20480007,
+  "env_seed": 20980007,
+  "gen_seed": 20480007,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0088",
+  "goal": "collect_stone",
+  "map_seed": 20050701,
+  "env_seed": 20550701,
+  "gen_seed": 20050701,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0089",
+  "goal": "collect_stone",
+  "map_seed": 20022376,
+  "env_seed": 20522376,
+  "gen_seed": 20022376,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0090",
+  "goal": "collect_stone",
+  "map_seed": 20134757,
+  "env_seed": 20634757,
+  "gen_seed": 20134757,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0091",
+  "goal": "collect_stone",
+  "map_seed": 20428765,
+  "env_seed": 20928765,
+  "gen_seed": 20428765,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0092",
+  "goal": "collect_stone",
+  "map_seed": 20457818,
+  "env_seed": 20957818,
+  "gen_seed": 20457818,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0093",
+  "goal": "collect_stone",
+  "map_seed": 20241656,
+  "env_seed": 20741656,
+  "gen_seed": 20241656,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0094",
+  "goal": "collect_stone",
+  "map_seed": 20148679,
+  "env_seed": 20648679,
+  "gen_seed": 20148679,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0095",
+  "goal": "collect_stone",
+  "map_seed": 20138564,
+  "env_seed": 20638564,
+  "gen_seed": 20138564,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0096",
+  "goal": "collect_stone",
+  "map_seed": 20483593,
+  "env_seed": 20983593,
+  "gen_seed": 20483593,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0097",
+  "goal": "collect_stone",
+  "map_seed": 20218322,
+  "env_seed": 20718322,
+  "gen_seed": 20218322,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0098",
+  "goal": "collect_stone",
+  "map_seed": 20342292,
+  "env_seed": 20842292,
+  "gen_seed": 20342292,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0099",
+  "goal": "collect_stone",
+  "map_seed": 20120448,
+  "env_seed": 20620448,
+  "gen_seed": 20120448,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0100",
+  "goal": "collect_stone",
+  "map_seed": 20144300,
+  "env_seed": 20644300,
+  "gen_seed": 20144300,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0101",
+  "goal": "collect_stone",
+  "map_seed": 20122320,
+  "env_seed": 20622320,
+  "gen_seed": 20122320,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0102",
+  "goal": "collect_stone",
+  "map_seed": 20399903,
+  "env_seed": 20899903,
+  "gen_seed": 20399903,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0103",
+  "goal": "collect_stone",
+  "map_seed": 20026689,
+  "env_seed": 20526689,
+  "gen_seed": 20026689,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0104",
+  "goal": "collect_stone",
+  "map_seed": 20356911,
+  "env_seed": 20856911,
+  "gen_seed": 20356911,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0105",
+  "goal": "collect_stone",
+  "map_seed": 20044349,
+  "env_seed": 20544349,
+  "gen_seed": 20044349,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0106",
+  "goal": "collect_stone",
+  "map_seed": 20130507,
+  "env_seed": 20630507,
+  "gen_seed": 20130507,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0107",
+  "goal": "collect_stone",
+  "map_seed": 20304435,
+  "env_seed": 20804435,
+  "gen_seed": 20304435,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0108",
+  "goal": "collect_stone",
+  "map_seed": 20017294,
+  "env_seed": 20517294,
+  "gen_seed": 20017294,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0109",
+  "goal": "collect_stone",
+  "map_seed": 20363673,
+  "env_seed": 20863673,
+  "gen_seed": 20363673,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0110",
+  "goal": "collect_stone",
+  "map_seed": 20121735,
+  "env_seed": 20621735,
+  "gen_seed": 20121735,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0111",
+  "goal": "collect_stone",
+  "map_seed": 20498083,
+  "env_seed": 20998083,
+  "gen_seed": 20498083,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0112",
+  "goal": "collect_stone",
+  "map_seed": 20404688,
+  "env_seed": 20904688,
+  "gen_seed": 20404688,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0113",
+  "goal": "collect_stone",
+  "map_seed": 20088081,
+  "env_seed": 20588081,
+  "gen_seed": 20088081,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0114",
+  "goal": "collect_stone",
+  "map_seed": 20193195,
+  "env_seed": 20693195,
+  "gen_seed": 20193195,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0115",
+  "goal": "collect_stone",
+  "map_seed": 20102127,
+  "env_seed": 20602127,
+  "gen_seed": 20102127,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0116",
+  "goal": "collect_stone",
+  "map_seed": 20288655,
+  "env_seed": 20788655,
+  "gen_seed": 20288655,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0117",
+  "goal": "collect_stone",
+  "map_seed": 20036730,
+  "env_seed": 20536730,
+  "gen_seed": 20036730,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0118",
+  "goal": "collect_stone",
+  "map_seed": 20114671,
+  "env_seed": 20614671,
+  "gen_seed": 20114671,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0119",
+  "goal": "collect_stone",
+  "map_seed": 20364336,
+  "env_seed": 20864336,
+  "gen_seed": 20364336,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0120",
+  "goal": "collect_stone",
+  "map_seed": 20222715,
+  "env_seed": 20722715,
+  "gen_seed": 20222715,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0121",
+  "goal": "collect_stone",
+  "map_seed": 20064412,
+  "env_seed": 20564412,
+  "gen_seed": 20064412,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0122",
+  "goal": "collect_stone",
+  "map_seed": 20185755,
+  "env_seed": 20685755,
+  "gen_seed": 20185755,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0123",
+  "goal": "collect_stone",
+  "map_seed": 20241149,
+  "env_seed": 20741149,
+  "gen_seed": 20241149,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0124",
+  "goal": "collect_stone",
+  "map_seed": 20351426,
+  "env_seed": 20851426,
+  "gen_seed": 20351426,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0125",
+  "goal": "collect_stone",
+  "map_seed": 20458044,
+  "env_seed": 20958044,
+  "gen_seed": 20458044,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0126",
+  "goal": "collect_stone",
+  "map_seed": 20386773,
+  "env_seed": 20886773,
+  "gen_seed": 20386773,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0127",
+  "goal": "collect_stone",
+  "map_seed": 20392824,
+  "env_seed": 20892824,
+  "gen_seed": 20392824,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0128",
+  "goal": "collect_stone",
+  "map_seed": 20093097,
+  "env_seed": 20593097,
+  "gen_seed": 20093097,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0129",
+  "goal": "collect_stone",
+  "map_seed": 20281197,
+  "env_seed": 20781197,
+  "gen_seed": 20281197,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0130",
+  "goal": "collect_stone",
+  "map_seed": 20355158,
+  "env_seed": 20855158,
+  "gen_seed": 20355158,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0131",
+  "goal": "collect_stone",
+  "map_seed": 20267292,
+  "env_seed": 20767292,
+  "gen_seed": 20267292,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0132",
+  "goal": "collect_stone",
+  "map_seed": 20004765,
+  "env_seed": 20504765,
+  "gen_seed": 20004765,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0133",
+  "goal": "collect_stone",
+  "map_seed": 20073093,
+  "env_seed": 20573093,
+  "gen_seed": 20073093,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0134",
+  "goal": "collect_stone",
+  "map_seed": 20098798,
+  "env_seed": 20598798,
+  "gen_seed": 20098798,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0135",
+  "goal": "collect_stone",
+  "map_seed": 20084464,
+  "env_seed": 20584464,
+  "gen_seed": 20084464,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0136",
+  "goal": "collect_stone",
+  "map_seed": 20234162,
+  "env_seed": 20734162,
+  "gen_seed": 20234162,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0137",
+  "goal": "collect_stone",
+  "map_seed": 20338536,
+  "env_seed": 20838536,
+  "gen_seed": 20338536,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0138",
+  "goal": "collect_stone",
+  "map_seed": 20197424,
+  "env_seed": 20697424,
+  "gen_seed": 20197424,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0139",
+  "goal": "collect_stone",
+  "map_seed": 20326282,
+  "env_seed": 20826282,
+  "gen_seed": 20326282,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0140",
+  "goal": "collect_stone",
+  "map_seed": 20168249,
+  "env_seed": 20668249,
+  "gen_seed": 20168249,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0141",
+  "goal": "collect_stone",
+  "map_seed": 20432458,
+  "env_seed": 20932458,
+  "gen_seed": 20432458,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0142",
+  "goal": "collect_stone",
+  "map_seed": 20409372,
+  "env_seed": 20909372,
+  "gen_seed": 20409372,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0143",
+  "goal": "collect_stone",
+  "map_seed": 20099063,
+  "env_seed": 20599063,
+  "gen_seed": 20099063,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0144",
+  "goal": "collect_stone",
+  "map_seed": 20263148,
+  "env_seed": 20763148,
+  "gen_seed": 20263148,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0145",
+  "goal": "collect_stone",
+  "map_seed": 20302246,
+  "env_seed": 20802246,
+  "gen_seed": 20302246,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0146",
+  "goal": "collect_stone",
+  "map_seed": 20128939,
+  "env_seed": 20628939,
+  "gen_seed": 20128939,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0147",
+  "goal": "collect_stone",
+  "map_seed": 20008069,
+  "env_seed": 20508069,
+  "gen_seed": 20008069,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0148",
+  "goal": "collect_stone",
+  "map_seed": 20041974,
+  "env_seed": 20541974,
+  "gen_seed": 20041974,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0149",
+  "goal": "collect_stone",
+  "map_seed": 20495502,
+  "env_seed": 20995502,
+  "gen_seed": 20495502,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0150",
+  "goal": "collect_stone",
+  "map_seed": 20065570,
+  "env_seed": 20565570,
+  "gen_seed": 20065570,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0151",
+  "goal": "collect_stone",
+  "map_seed": 20079970,
+  "env_seed": 20579970,
+  "gen_seed": 20079970,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0152",
+  "goal": "collect_stone",
+  "map_seed": 20168488,
+  "env_seed": 20668488,
+  "gen_seed": 20168488,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0153",
+  "goal": "collect_stone",
+  "map_seed": 20192455,
+  "env_seed": 20692455,
+  "gen_seed": 20192455,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0154",
+  "goal": "collect_stone",
+  "map_seed": 20386927,
+  "env_seed": 20886927,
+  "gen_seed": 20386927,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0155",
+  "goal": "collect_stone",
+  "map_seed": 20449650,
+  "env_seed": 20949650,
+  "gen_seed": 20449650,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0156",
+  "goal": "collect_stone",
+  "map_seed": 20255626,
+  "env_seed": 20755626,
+  "gen_seed": 20255626,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0157",
+  "goal": "collect_stone",
+  "map_seed": 20423053,
+  "env_seed": 20923053,
+  "gen_seed": 20423053,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0158",
+  "goal": "collect_stone",
+  "map_seed": 20358911,
+  "env_seed": 20858911,
+  "gen_seed": 20358911,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0159",
+  "goal": "collect_stone",
+  "map_seed": 20022145,
+  "env_seed": 20522145,
+  "gen_seed": 20022145,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0160",
+  "goal": "collect_stone",
+  "map_seed": 20325007,
+  "env_seed": 20825007,
+  "gen_seed": 20325007,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0161",
+  "goal": "collect_stone",
+  "map_seed": 20175890,
+  "env_seed": 20675890,
+  "gen_seed": 20175890,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0162",
+  "goal": "collect_stone",
+  "map_seed": 20235750,
+  "env_seed": 20735750,
+  "gen_seed": 20235750,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0163",
+  "goal": "collect_stone",
+  "map_seed": 20468652,
+  "env_seed": 20968652,
+  "gen_seed": 20468652,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0164",
+  "goal": "collect_stone",
+  "map_seed": 20273652,
+  "env_seed": 20773652,
+  "gen_seed": 20273652,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0165",
+  "goal": "collect_stone",
+  "map_seed": 20154440,
+  "env_seed": 20654440,
+  "gen_seed": 20154440,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0166",
+  "goal": "collect_stone",
+  "map_seed": 20427554,
+  "env_seed": 20927554,
+  "gen_seed": 20427554,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0167",
+  "goal": "collect_stone",
+  "map_seed": 20201918,
+  "env_seed": 20701918,
+  "gen_seed": 20201918,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0168",
+  "goal": "collect_stone",
+  "map_seed": 20425803,
+  "env_seed": 20925803,
+  "gen_seed": 20425803,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0169",
+  "goal": "collect_stone",
+  "map_seed": 20063324,
+  "env_seed": 20563324,
+  "gen_seed": 20063324,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0170",
+  "goal": "collect_stone",
+  "map_seed": 20340598,
+  "env_seed": 20840598,
+  "gen_seed": 20340598,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0171",
+  "goal": "collect_stone",
+  "map_seed": 20425264,
+  "env_seed": 20925264,
+  "gen_seed": 20425264,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0172",
+  "goal": "collect_stone",
+  "map_seed": 20188196,
+  "env_seed": 20688196,
+  "gen_seed": 20188196,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0173",
+  "goal": "collect_stone",
+  "map_seed": 20333552,
+  "env_seed": 20833552,
+  "gen_seed": 20333552,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0174",
+  "goal": "collect_stone",
+  "map_seed": 20127988,
+  "env_seed": 20627988,
+  "gen_seed": 20127988,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0175",
+  "goal": "collect_stone",
+  "map_seed": 20185952,
+  "env_seed": 20685952,
+  "gen_seed": 20185952,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0176",
+  "goal": "collect_stone",
+  "map_seed": 20125117,
+  "env_seed": 20625117,
+  "gen_seed": 20125117,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0177",
+  "goal": "collect_stone",
+  "map_seed": 20031345,
+  "env_seed": 20531345,
+  "gen_seed": 20031345,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0178",
+  "goal": "collect_stone",
+  "map_seed": 20168351,
+  "env_seed": 20668351,
+  "gen_seed": 20168351,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0179",
+  "goal": "collect_stone",
+  "map_seed": 20260870,
+  "env_seed": 20760870,
+  "gen_seed": 20260870,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0180",
+  "goal": "collect_stone",
+  "map_seed": 20333576,
+  "env_seed": 20833576,
+  "gen_seed": 20333576,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0181",
+  "goal": "collect_stone",
+  "map_seed": 20474343,
+  "env_seed": 20974343,
+  "gen_seed": 20474343,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0182",
+  "goal": "collect_stone",
+  "map_seed": 20317871,
+  "env_seed": 20817871,
+  "gen_seed": 20317871,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0183",
+  "goal": "collect_stone",
+  "map_seed": 20061600,
+  "env_seed": 20561600,
+  "gen_seed": 20061600,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0184",
+  "goal": "collect_stone",
+  "map_seed": 20089859,
+  "env_seed": 20589859,
+  "gen_seed": 20089859,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0185",
+  "goal": "collect_stone",
+  "map_seed": 20113660,
+  "env_seed": 20613660,
+  "gen_seed": 20113660,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0186",
+  "goal": "collect_stone",
+  "map_seed": 20485956,
+  "env_seed": 20985956,
+  "gen_seed": 20485956,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0187",
+  "goal": "collect_stone",
+  "map_seed": 20413508,
+  "env_seed": 20913508,
+  "gen_seed": 20413508,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0188",
+  "goal": "collect_stone",
+  "map_seed": 20336382,
+  "env_seed": 20836382,
+  "gen_seed": 20336382,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0189",
+  "goal": "collect_stone",
+  "map_seed": 20415401,
+  "env_seed": 20915401,
+  "gen_seed": 20415401,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0190",
+  "goal": "collect_stone",
+  "map_seed": 20420683,
+  "env_seed": 20920683,
+  "gen_seed": 20420683,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0191",
+  "goal": "collect_stone",
+  "map_seed": 20445668,
+  "env_seed": 20945668,
+  "gen_seed": 20445668,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0192",
+  "goal": "collect_stone",
+  "map_seed": 20191208,
+  "env_seed": 20691208,
+  "gen_seed": 20191208,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0193",
+  "goal": "collect_stone",
+  "map_seed": 20290755,
+  "env_seed": 20790755,
+  "gen_seed": 20290755,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0194",
+  "goal": "collect_stone",
+  "map_seed": 20463273,
+  "env_seed": 20963273,
+  "gen_seed": 20463273,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0195",
+  "goal": "collect_stone",
+  "map_seed": 20094916,
+  "env_seed": 20594916,
+  "gen_seed": 20094916,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0196",
+  "goal": "collect_stone",
+  "map_seed": 20362873,
+  "env_seed": 20862873,
+  "gen_seed": 20362873,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0197",
+  "goal": "collect_stone",
+  "map_seed": 20316271,
+  "env_seed": 20816271,
+  "gen_seed": 20316271,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0198",
+  "goal": "collect_stone",
+  "map_seed": 20032680,
+  "env_seed": 20532680,
+  "gen_seed": 20032680,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_stone-0199",
+  "goal": "collect_stone",
+  "map_seed": 20082962,
+  "env_seed": 20582962,
+  "gen_seed": 20082962,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0000",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20173710,
+  "env_seed": 20673710,
+  "gen_seed": 20173710,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0001",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20207661,
+  "env_seed": 20707661,
+  "gen_seed": 20207661,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0002",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20058241,
+  "env_seed": 20558241,
+  "gen_seed": 20058241,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0003",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20092004,
+  "env_seed": 20592004,
+  "gen_seed": 20092004,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0004",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20095405,
+  "env_seed": 20595405,
+  "gen_seed": 20095405,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0005",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20260724,
+  "env_seed": 20760724,
+  "gen_seed": 20260724,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0006",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20165873,
+  "env_seed": 20665873,
+  "gen_seed": 20165873,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0007",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20474677,
+  "env_seed": 20974677,
+  "gen_seed": 20474677,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0008",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20384333,
+  "env_seed": 20884333,
+  "gen_seed": 20384333,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0009",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20490920,
+  "env_seed": 20990920,
+  "gen_seed": 20490920,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0010",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20430565,
+  "env_seed": 20930565,
+  "gen_seed": 20430565,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0011",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20330674,
+  "env_seed": 20830674,
+  "gen_seed": 20330674,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0012",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20380931,
+  "env_seed": 20880931,
+  "gen_seed": 20380931,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0013",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20347594,
+  "env_seed": 20847594,
+  "gen_seed": 20347594,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0014",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20132231,
+  "env_seed": 20632231,
+  "gen_seed": 20132231,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0015",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20290899,
+  "env_seed": 20790899,
+  "gen_seed": 20290899,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0016",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20281679,
+  "env_seed": 20781679,
+  "gen_seed": 20281679,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0017",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20136027,
+  "env_seed": 20636027,
+  "gen_seed": 20136027,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0018",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20339596,
+  "env_seed": 20839596,
+  "gen_seed": 20339596,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0019",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20073393,
+  "env_seed": 20573393,
+  "gen_seed": 20073393,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0020",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20061177,
+  "env_seed": 20561177,
+  "gen_seed": 20061177,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0021",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20137030,
+  "env_seed": 20637030,
+  "gen_seed": 20137030,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0022",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20012433,
+  "env_seed": 20512433,
+  "gen_seed": 20012433,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0023",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20400563,
+  "env_seed": 20900563,
+  "gen_seed": 20400563,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0024",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20015698,
+  "env_seed": 20515698,
+  "gen_seed": 20015698,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0025",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20003540,
+  "env_seed": 20503540,
+  "gen_seed": 20003540,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0026",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20211681,
+  "env_seed": 20711681,
+  "gen_seed": 20211681,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0027",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20453531,
+  "env_seed": 20953531,
+  "gen_seed": 20453531,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0028",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20047916,
+  "env_seed": 20547916,
+  "gen_seed": 20047916,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0029",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20101178,
+  "env_seed": 20601178,
+  "gen_seed": 20101178,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0030",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20418569,
+  "env_seed": 20918569,
+  "gen_seed": 20418569,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0031",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20051600,
+  "env_seed": 20551600,
+  "gen_seed": 20051600,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0032",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20221926,
+  "env_seed": 20721926,
+  "gen_seed": 20221926,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0033",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20040499,
+  "env_seed": 20540499,
+  "gen_seed": 20040499,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0034",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20299422,
+  "env_seed": 20799422,
+  "gen_seed": 20299422,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0035",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20487105,
+  "env_seed": 20987105,
+  "gen_seed": 20487105,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0036",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20205535,
+  "env_seed": 20705535,
+  "gen_seed": 20205535,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0037",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20253477,
+  "env_seed": 20753477,
+  "gen_seed": 20253477,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0038",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20160970,
+  "env_seed": 20660970,
+  "gen_seed": 20160970,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0039",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20478045,
+  "env_seed": 20978045,
+  "gen_seed": 20478045,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0040",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20138479,
+  "env_seed": 20638479,
+  "gen_seed": 20138479,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0041",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20113624,
+  "env_seed": 20613624,
+  "gen_seed": 20113624,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0042",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20107867,
+  "env_seed": 20607867,
+  "gen_seed": 20107867,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0043",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20016089,
+  "env_seed": 20516089,
+  "gen_seed": 20016089,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0044",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20149854,
+  "env_seed": 20649854,
+  "gen_seed": 20149854,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0045",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20229395,
+  "env_seed": 20729395,
+  "gen_seed": 20229395,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0046",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20007045,
+  "env_seed": 20507045,
+  "gen_seed": 20007045,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0047",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20319796,
+  "env_seed": 20819796,
+  "gen_seed": 20319796,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0048",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20381454,
+  "env_seed": 20881454,
+  "gen_seed": 20381454,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0049",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20155820,
+  "env_seed": 20655820,
+  "gen_seed": 20155820,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0050",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20372029,
+  "env_seed": 20872029,
+  "gen_seed": 20372029,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0051",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20421570,
+  "env_seed": 20921570,
+  "gen_seed": 20421570,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0052",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20333600,
+  "env_seed": 20833600,
+  "gen_seed": 20333600,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0053",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20137547,
+  "env_seed": 20637547,
+  "gen_seed": 20137547,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0054",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20217463,
+  "env_seed": 20717463,
+  "gen_seed": 20217463,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0055",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20482783,
+  "env_seed": 20982783,
+  "gen_seed": 20482783,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0056",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20473752,
+  "env_seed": 20973752,
+  "gen_seed": 20473752,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0057",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20216237,
+  "env_seed": 20716237,
+  "gen_seed": 20216237,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0058",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20259558,
+  "env_seed": 20759558,
+  "gen_seed": 20259558,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0059",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20454031,
+  "env_seed": 20954031,
+  "gen_seed": 20454031,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0060",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20241538,
+  "env_seed": 20741538,
+  "gen_seed": 20241538,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0061",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20484589,
+  "env_seed": 20984589,
+  "gen_seed": 20484589,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0062",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20415146,
+  "env_seed": 20915146,
+  "gen_seed": 20415146,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0063",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20195359,
+  "env_seed": 20695359,
+  "gen_seed": 20195359,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0064",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20446168,
+  "env_seed": 20946168,
+  "gen_seed": 20446168,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0065",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20493177,
+  "env_seed": 20993177,
+  "gen_seed": 20493177,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0066",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20144245,
+  "env_seed": 20644245,
+  "gen_seed": 20144245,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0067",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20289052,
+  "env_seed": 20789052,
+  "gen_seed": 20289052,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0068",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20281555,
+  "env_seed": 20781555,
+  "gen_seed": 20281555,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0069",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20254569,
+  "env_seed": 20754569,
+  "gen_seed": 20254569,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0070",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20447290,
+  "env_seed": 20947290,
+  "gen_seed": 20447290,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0071",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20206184,
+  "env_seed": 20706184,
+  "gen_seed": 20206184,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0072",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20324256,
+  "env_seed": 20824256,
+  "gen_seed": 20324256,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0073",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20370775,
+  "env_seed": 20870775,
+  "gen_seed": 20370775,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0074",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20135377,
+  "env_seed": 20635377,
+  "gen_seed": 20135377,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0075",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20108647,
+  "env_seed": 20608647,
+  "gen_seed": 20108647,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0076",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20093989,
+  "env_seed": 20593989,
+  "gen_seed": 20093989,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0077",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20469971,
+  "env_seed": 20969971,
+  "gen_seed": 20469971,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0078",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20483521,
+  "env_seed": 20983521,
+  "gen_seed": 20483521,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0079",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20066511,
+  "env_seed": 20566511,
+  "gen_seed": 20066511,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0080",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20300144,
+  "env_seed": 20800144,
+  "gen_seed": 20300144,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0081",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20127765,
+  "env_seed": 20627765,
+  "gen_seed": 20127765,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0082",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20353000,
+  "env_seed": 20853000,
+  "gen_seed": 20353000,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0083",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20168298,
+  "env_seed": 20668298,
+  "gen_seed": 20168298,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0084",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20350027,
+  "env_seed": 20850027,
+  "gen_seed": 20350027,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0085",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20143762,
+  "env_seed": 20643762,
+  "gen_seed": 20143762,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0086",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20242649,
+  "env_seed": 20742649,
+  "gen_seed": 20242649,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0087",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20097929,
+  "env_seed": 20597929,
+  "gen_seed": 20097929,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0088",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20106433,
+  "env_seed": 20606433,
+  "gen_seed": 20106433,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0089",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20456270,
+  "env_seed": 20956270,
+  "gen_seed": 20456270,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0090",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20338395,
+  "env_seed": 20838395,
+  "gen_seed": 20338395,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0091",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20489352,
+  "env_seed": 20989352,
+  "gen_seed": 20489352,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0092",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20418470,
+  "env_seed": 20918470,
+  "gen_seed": 20418470,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0093",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20136424,
+  "env_seed": 20636424,
+  "gen_seed": 20136424,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0094",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20355104,
+  "env_seed": 20855104,
+  "gen_seed": 20355104,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0095",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20193173,
+  "env_seed": 20693173,
+  "gen_seed": 20193173,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0096",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20449821,
+  "env_seed": 20949821,
+  "gen_seed": 20449821,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0097",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20163632,
+  "env_seed": 20663632,
+  "gen_seed": 20163632,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0098",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20317331,
+  "env_seed": 20817331,
+  "gen_seed": 20317331,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0099",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20357496,
+  "env_seed": 20857496,
+  "gen_seed": 20357496,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0100",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20309079,
+  "env_seed": 20809079,
+  "gen_seed": 20309079,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0101",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20399996,
+  "env_seed": 20899996,
+  "gen_seed": 20399996,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0102",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20197807,
+  "env_seed": 20697807,
+  "gen_seed": 20197807,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0103",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20098125,
+  "env_seed": 20598125,
+  "gen_seed": 20098125,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0104",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20243487,
+  "env_seed": 20743487,
+  "gen_seed": 20243487,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0105",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20234833,
+  "env_seed": 20734833,
+  "gen_seed": 20234833,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0106",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20374086,
+  "env_seed": 20874086,
+  "gen_seed": 20374086,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0107",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20278220,
+  "env_seed": 20778220,
+  "gen_seed": 20278220,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0108",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20136358,
+  "env_seed": 20636358,
+  "gen_seed": 20136358,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0109",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20347860,
+  "env_seed": 20847860,
+  "gen_seed": 20347860,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0110",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20095905,
+  "env_seed": 20595905,
+  "gen_seed": 20095905,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0111",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20097106,
+  "env_seed": 20597106,
+  "gen_seed": 20097106,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0112",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20383556,
+  "env_seed": 20883556,
+  "gen_seed": 20383556,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0113",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20329380,
+  "env_seed": 20829380,
+  "gen_seed": 20329380,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0114",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20475774,
+  "env_seed": 20975774,
+  "gen_seed": 20475774,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0115",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20203243,
+  "env_seed": 20703243,
+  "gen_seed": 20203243,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0116",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20310126,
+  "env_seed": 20810126,
+  "gen_seed": 20310126,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0117",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20315537,
+  "env_seed": 20815537,
+  "gen_seed": 20315537,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0118",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20076507,
+  "env_seed": 20576507,
+  "gen_seed": 20076507,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0119",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20087333,
+  "env_seed": 20587333,
+  "gen_seed": 20087333,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0120",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20499544,
+  "env_seed": 20999544,
+  "gen_seed": 20499544,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0121",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20174487,
+  "env_seed": 20674487,
+  "gen_seed": 20174487,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0122",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20400444,
+  "env_seed": 20900444,
+  "gen_seed": 20400444,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0123",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20312019,
+  "env_seed": 20812019,
+  "gen_seed": 20312019,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0124",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20350506,
+  "env_seed": 20850506,
+  "gen_seed": 20350506,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0125",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20429261,
+  "env_seed": 20929261,
+  "gen_seed": 20429261,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0126",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20448316,
+  "env_seed": 20948316,
+  "gen_seed": 20448316,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0127",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20171738,
+  "env_seed": 20671738,
+  "gen_seed": 20171738,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0128",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20266826,
+  "env_seed": 20766826,
+  "gen_seed": 20266826,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0129",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20261376,
+  "env_seed": 20761376,
+  "gen_seed": 20261376,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0130",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20214334,
+  "env_seed": 20714334,
+  "gen_seed": 20214334,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0131",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20267382,
+  "env_seed": 20767382,
+  "gen_seed": 20267382,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0132",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20302346,
+  "env_seed": 20802346,
+  "gen_seed": 20302346,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0133",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20307656,
+  "env_seed": 20807656,
+  "gen_seed": 20307656,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0134",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20440452,
+  "env_seed": 20940452,
+  "gen_seed": 20440452,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0135",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20235828,
+  "env_seed": 20735828,
+  "gen_seed": 20235828,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0136",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20231635,
+  "env_seed": 20731635,
+  "gen_seed": 20231635,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0137",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20443590,
+  "env_seed": 20943590,
+  "gen_seed": 20443590,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0138",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20353460,
+  "env_seed": 20853460,
+  "gen_seed": 20353460,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0139",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20163790,
+  "env_seed": 20663790,
+  "gen_seed": 20163790,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0140",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20078481,
+  "env_seed": 20578481,
+  "gen_seed": 20078481,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0141",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20122256,
+  "env_seed": 20622256,
+  "gen_seed": 20122256,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0142",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20063716,
+  "env_seed": 20563716,
+  "gen_seed": 20063716,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0143",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20365284,
+  "env_seed": 20865284,
+  "gen_seed": 20365284,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0144",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20336985,
+  "env_seed": 20836985,
+  "gen_seed": 20336985,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0145",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20259346,
+  "env_seed": 20759346,
+  "gen_seed": 20259346,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0146",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20408571,
+  "env_seed": 20908571,
+  "gen_seed": 20408571,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0147",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20040823,
+  "env_seed": 20540823,
+  "gen_seed": 20040823,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0148",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20312287,
+  "env_seed": 20812287,
+  "gen_seed": 20312287,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0149",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20075705,
+  "env_seed": 20575705,
+  "gen_seed": 20075705,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0150",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20145596,
+  "env_seed": 20645596,
+  "gen_seed": 20145596,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0151",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20244324,
+  "env_seed": 20744324,
+  "gen_seed": 20244324,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0152",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20210651,
+  "env_seed": 20710651,
+  "gen_seed": 20210651,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0153",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20485309,
+  "env_seed": 20985309,
+  "gen_seed": 20485309,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0154",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20252284,
+  "env_seed": 20752284,
+  "gen_seed": 20252284,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0155",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20415133,
+  "env_seed": 20915133,
+  "gen_seed": 20415133,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0156",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20129376,
+  "env_seed": 20629376,
+  "gen_seed": 20129376,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0157",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20001283,
+  "env_seed": 20501283,
+  "gen_seed": 20001283,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0158",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20208047,
+  "env_seed": 20708047,
+  "gen_seed": 20208047,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0159",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20434051,
+  "env_seed": 20934051,
+  "gen_seed": 20434051,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0160",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20211708,
+  "env_seed": 20711708,
+  "gen_seed": 20211708,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0161",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20348044,
+  "env_seed": 20848044,
+  "gen_seed": 20348044,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0162",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20427670,
+  "env_seed": 20927670,
+  "gen_seed": 20427670,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0163",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20404184,
+  "env_seed": 20904184,
+  "gen_seed": 20404184,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0164",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20041647,
+  "env_seed": 20541647,
+  "gen_seed": 20041647,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0165",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20041790,
+  "env_seed": 20541790,
+  "gen_seed": 20041790,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0166",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20091438,
+  "env_seed": 20591438,
+  "gen_seed": 20091438,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0167",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20184310,
+  "env_seed": 20684310,
+  "gen_seed": 20184310,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0168",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20066915,
+  "env_seed": 20566915,
+  "gen_seed": 20066915,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0169",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20039462,
+  "env_seed": 20539462,
+  "gen_seed": 20039462,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0170",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20064872,
+  "env_seed": 20564872,
+  "gen_seed": 20064872,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0171",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20400918,
+  "env_seed": 20900918,
+  "gen_seed": 20400918,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0172",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20441109,
+  "env_seed": 20941109,
+  "gen_seed": 20441109,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0173",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20464836,
+  "env_seed": 20964836,
+  "gen_seed": 20464836,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0174",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20141865,
+  "env_seed": 20641865,
+  "gen_seed": 20141865,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0175",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20317288,
+  "env_seed": 20817288,
+  "gen_seed": 20317288,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0176",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20338755,
+  "env_seed": 20838755,
+  "gen_seed": 20338755,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0177",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20099602,
+  "env_seed": 20599602,
+  "gen_seed": 20099602,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0178",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20192583,
+  "env_seed": 20692583,
+  "gen_seed": 20192583,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0179",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20307095,
+  "env_seed": 20807095,
+  "gen_seed": 20307095,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0180",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20137783,
+  "env_seed": 20637783,
+  "gen_seed": 20137783,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0181",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20020321,
+  "env_seed": 20520321,
+  "gen_seed": 20020321,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0182",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20252845,
+  "env_seed": 20752845,
+  "gen_seed": 20252845,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0183",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20313249,
+  "env_seed": 20813249,
+  "gen_seed": 20313249,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0184",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20138506,
+  "env_seed": 20638506,
+  "gen_seed": 20138506,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0185",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20234939,
+  "env_seed": 20734939,
+  "gen_seed": 20234939,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0186",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20498021,
+  "env_seed": 20998021,
+  "gen_seed": 20498021,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0187",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20222654,
+  "env_seed": 20722654,
+  "gen_seed": 20222654,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0188",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20270317,
+  "env_seed": 20770317,
+  "gen_seed": 20270317,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0189",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20330639,
+  "env_seed": 20830639,
+  "gen_seed": 20330639,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0190",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20190675,
+  "env_seed": 20690675,
+  "gen_seed": 20190675,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0191",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20294571,
+  "env_seed": 20794571,
+  "gen_seed": 20294571,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0192",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20290994,
+  "env_seed": 20790994,
+  "gen_seed": 20290994,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0193",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20238628,
+  "env_seed": 20738628,
+  "gen_seed": 20238628,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0194",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20212486,
+  "env_seed": 20712486,
+  "gen_seed": 20212486,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0195",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20490301,
+  "env_seed": 20990301,
+  "gen_seed": 20490301,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0196",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20095584,
+  "env_seed": 20595584,
+  "gen_seed": 20095584,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0197",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20188884,
+  "env_seed": 20688884,
+  "gen_seed": 20188884,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0198",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20473762,
+  "env_seed": 20973762,
+  "gen_seed": 20473762,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-make_stone_pickaxe-0199",
+  "goal": "make_stone_pickaxe",
+  "map_seed": 20343693,
+  "env_seed": 20843693,
+  "gen_seed": 20343693,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0000",
+  "goal": "collect_iron",
+  "map_seed": 20024068,
+  "env_seed": 20524068,
+  "gen_seed": 20024068,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0001",
+  "goal": "collect_iron",
+  "map_seed": 20232629,
+  "env_seed": 20732629,
+  "gen_seed": 20232629,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0002",
+  "goal": "collect_iron",
+  "map_seed": 20407974,
+  "env_seed": 20907974,
+  "gen_seed": 20407974,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0003",
+  "goal": "collect_iron",
+  "map_seed": 20072730,
+  "env_seed": 20572730,
+  "gen_seed": 20072730,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0004",
+  "goal": "collect_iron",
+  "map_seed": 20357249,
+  "env_seed": 20857249,
+  "gen_seed": 20357249,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0005",
+  "goal": "collect_iron",
+  "map_seed": 20473092,
+  "env_seed": 20973092,
+  "gen_seed": 20473092,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0006",
+  "goal": "collect_iron",
+  "map_seed": 20172494,
+  "env_seed": 20672494,
+  "gen_seed": 20172494,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0007",
+  "goal": "collect_iron",
+  "map_seed": 20018667,
+  "env_seed": 20518667,
+  "gen_seed": 20018667,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0008",
+  "goal": "collect_iron",
+  "map_seed": 20130664,
+  "env_seed": 20630664,
+  "gen_seed": 20130664,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0009",
+  "goal": "collect_iron",
+  "map_seed": 20499724,
+  "env_seed": 20999724,
+  "gen_seed": 20499724,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0010",
+  "goal": "collect_iron",
+  "map_seed": 20155373,
+  "env_seed": 20655373,
+  "gen_seed": 20155373,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0011",
+  "goal": "collect_iron",
+  "map_seed": 20315162,
+  "env_seed": 20815162,
+  "gen_seed": 20315162,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0012",
+  "goal": "collect_iron",
+  "map_seed": 20396485,
+  "env_seed": 20896485,
+  "gen_seed": 20396485,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0013",
+  "goal": "collect_iron",
+  "map_seed": 20237804,
+  "env_seed": 20737804,
+  "gen_seed": 20237804,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0014",
+  "goal": "collect_iron",
+  "map_seed": 20270812,
+  "env_seed": 20770812,
+  "gen_seed": 20270812,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0015",
+  "goal": "collect_iron",
+  "map_seed": 20373138,
+  "env_seed": 20873138,
+  "gen_seed": 20373138,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0016",
+  "goal": "collect_iron",
+  "map_seed": 20040124,
+  "env_seed": 20540124,
+  "gen_seed": 20040124,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0017",
+  "goal": "collect_iron",
+  "map_seed": 20366303,
+  "env_seed": 20866303,
+  "gen_seed": 20366303,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0018",
+  "goal": "collect_iron",
+  "map_seed": 20265734,
+  "env_seed": 20765734,
+  "gen_seed": 20265734,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0019",
+  "goal": "collect_iron",
+  "map_seed": 20160197,
+  "env_seed": 20660197,
+  "gen_seed": 20160197,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0020",
+  "goal": "collect_iron",
+  "map_seed": 20397090,
+  "env_seed": 20897090,
+  "gen_seed": 20397090,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0021",
+  "goal": "collect_iron",
+  "map_seed": 20272716,
+  "env_seed": 20772716,
+  "gen_seed": 20272716,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0022",
+  "goal": "collect_iron",
+  "map_seed": 20477179,
+  "env_seed": 20977179,
+  "gen_seed": 20477179,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0023",
+  "goal": "collect_iron",
+  "map_seed": 20087863,
+  "env_seed": 20587863,
+  "gen_seed": 20087863,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0024",
+  "goal": "collect_iron",
+  "map_seed": 20054368,
+  "env_seed": 20554368,
+  "gen_seed": 20054368,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0025",
+  "goal": "collect_iron",
+  "map_seed": 20261751,
+  "env_seed": 20761751,
+  "gen_seed": 20261751,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0026",
+  "goal": "collect_iron",
+  "map_seed": 20494396,
+  "env_seed": 20994396,
+  "gen_seed": 20494396,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0027",
+  "goal": "collect_iron",
+  "map_seed": 20192555,
+  "env_seed": 20692555,
+  "gen_seed": 20192555,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0028",
+  "goal": "collect_iron",
+  "map_seed": 20264014,
+  "env_seed": 20764014,
+  "gen_seed": 20264014,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0029",
+  "goal": "collect_iron",
+  "map_seed": 20278641,
+  "env_seed": 20778641,
+  "gen_seed": 20278641,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0030",
+  "goal": "collect_iron",
+  "map_seed": 20117526,
+  "env_seed": 20617526,
+  "gen_seed": 20117526,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0031",
+  "goal": "collect_iron",
+  "map_seed": 20320345,
+  "env_seed": 20820345,
+  "gen_seed": 20320345,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0032",
+  "goal": "collect_iron",
+  "map_seed": 20357747,
+  "env_seed": 20857747,
+  "gen_seed": 20357747,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0033",
+  "goal": "collect_iron",
+  "map_seed": 20440307,
+  "env_seed": 20940307,
+  "gen_seed": 20440307,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0034",
+  "goal": "collect_iron",
+  "map_seed": 20483006,
+  "env_seed": 20983006,
+  "gen_seed": 20483006,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0035",
+  "goal": "collect_iron",
+  "map_seed": 20045321,
+  "env_seed": 20545321,
+  "gen_seed": 20045321,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0036",
+  "goal": "collect_iron",
+  "map_seed": 20057664,
+  "env_seed": 20557664,
+  "gen_seed": 20057664,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0037",
+  "goal": "collect_iron",
+  "map_seed": 20296980,
+  "env_seed": 20796980,
+  "gen_seed": 20296980,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0038",
+  "goal": "collect_iron",
+  "map_seed": 20377471,
+  "env_seed": 20877471,
+  "gen_seed": 20377471,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0039",
+  "goal": "collect_iron",
+  "map_seed": 20218277,
+  "env_seed": 20718277,
+  "gen_seed": 20218277,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0040",
+  "goal": "collect_iron",
+  "map_seed": 20038324,
+  "env_seed": 20538324,
+  "gen_seed": 20038324,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0041",
+  "goal": "collect_iron",
+  "map_seed": 20184855,
+  "env_seed": 20684855,
+  "gen_seed": 20184855,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0042",
+  "goal": "collect_iron",
+  "map_seed": 20008919,
+  "env_seed": 20508919,
+  "gen_seed": 20008919,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0043",
+  "goal": "collect_iron",
+  "map_seed": 20255436,
+  "env_seed": 20755436,
+  "gen_seed": 20255436,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0044",
+  "goal": "collect_iron",
+  "map_seed": 20037513,
+  "env_seed": 20537513,
+  "gen_seed": 20037513,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0045",
+  "goal": "collect_iron",
+  "map_seed": 20023108,
+  "env_seed": 20523108,
+  "gen_seed": 20023108,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0046",
+  "goal": "collect_iron",
+  "map_seed": 20214054,
+  "env_seed": 20714054,
+  "gen_seed": 20214054,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0047",
+  "goal": "collect_iron",
+  "map_seed": 20484110,
+  "env_seed": 20984110,
+  "gen_seed": 20484110,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0048",
+  "goal": "collect_iron",
+  "map_seed": 20350269,
+  "env_seed": 20850269,
+  "gen_seed": 20350269,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0049",
+  "goal": "collect_iron",
+  "map_seed": 20352063,
+  "env_seed": 20852063,
+  "gen_seed": 20352063,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0050",
+  "goal": "collect_iron",
+  "map_seed": 20101844,
+  "env_seed": 20601844,
+  "gen_seed": 20101844,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0051",
+  "goal": "collect_iron",
+  "map_seed": 20001912,
+  "env_seed": 20501912,
+  "gen_seed": 20001912,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0052",
+  "goal": "collect_iron",
+  "map_seed": 20100047,
+  "env_seed": 20600047,
+  "gen_seed": 20100047,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0053",
+  "goal": "collect_iron",
+  "map_seed": 20363683,
+  "env_seed": 20863683,
+  "gen_seed": 20363683,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0054",
+  "goal": "collect_iron",
+  "map_seed": 20229386,
+  "env_seed": 20729386,
+  "gen_seed": 20229386,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0055",
+  "goal": "collect_iron",
+  "map_seed": 20122869,
+  "env_seed": 20622869,
+  "gen_seed": 20122869,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0056",
+  "goal": "collect_iron",
+  "map_seed": 20039167,
+  "env_seed": 20539167,
+  "gen_seed": 20039167,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0057",
+  "goal": "collect_iron",
+  "map_seed": 20184529,
+  "env_seed": 20684529,
+  "gen_seed": 20184529,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0058",
+  "goal": "collect_iron",
+  "map_seed": 20416698,
+  "env_seed": 20916698,
+  "gen_seed": 20416698,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0059",
+  "goal": "collect_iron",
+  "map_seed": 20433541,
+  "env_seed": 20933541,
+  "gen_seed": 20433541,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0060",
+  "goal": "collect_iron",
+  "map_seed": 20208897,
+  "env_seed": 20708897,
+  "gen_seed": 20208897,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0061",
+  "goal": "collect_iron",
+  "map_seed": 20220001,
+  "env_seed": 20720001,
+  "gen_seed": 20220001,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0062",
+  "goal": "collect_iron",
+  "map_seed": 20332880,
+  "env_seed": 20832880,
+  "gen_seed": 20332880,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0063",
+  "goal": "collect_iron",
+  "map_seed": 20041569,
+  "env_seed": 20541569,
+  "gen_seed": 20041569,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0064",
+  "goal": "collect_iron",
+  "map_seed": 20084167,
+  "env_seed": 20584167,
+  "gen_seed": 20084167,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0065",
+  "goal": "collect_iron",
+  "map_seed": 20352951,
+  "env_seed": 20852951,
+  "gen_seed": 20352951,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0066",
+  "goal": "collect_iron",
+  "map_seed": 20003794,
+  "env_seed": 20503794,
+  "gen_seed": 20003794,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0067",
+  "goal": "collect_iron",
+  "map_seed": 20074668,
+  "env_seed": 20574668,
+  "gen_seed": 20074668,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0068",
+  "goal": "collect_iron",
+  "map_seed": 20250418,
+  "env_seed": 20750418,
+  "gen_seed": 20250418,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0069",
+  "goal": "collect_iron",
+  "map_seed": 20371623,
+  "env_seed": 20871623,
+  "gen_seed": 20371623,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0070",
+  "goal": "collect_iron",
+  "map_seed": 20304778,
+  "env_seed": 20804778,
+  "gen_seed": 20304778,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0071",
+  "goal": "collect_iron",
+  "map_seed": 20496067,
+  "env_seed": 20996067,
+  "gen_seed": 20496067,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0072",
+  "goal": "collect_iron",
+  "map_seed": 20405548,
+  "env_seed": 20905548,
+  "gen_seed": 20405548,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0073",
+  "goal": "collect_iron",
+  "map_seed": 20453278,
+  "env_seed": 20953278,
+  "gen_seed": 20453278,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0074",
+  "goal": "collect_iron",
+  "map_seed": 20078736,
+  "env_seed": 20578736,
+  "gen_seed": 20078736,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0075",
+  "goal": "collect_iron",
+  "map_seed": 20102397,
+  "env_seed": 20602397,
+  "gen_seed": 20102397,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0076",
+  "goal": "collect_iron",
+  "map_seed": 20334297,
+  "env_seed": 20834297,
+  "gen_seed": 20334297,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0077",
+  "goal": "collect_iron",
+  "map_seed": 20198368,
+  "env_seed": 20698368,
+  "gen_seed": 20198368,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0078",
+  "goal": "collect_iron",
+  "map_seed": 20314233,
+  "env_seed": 20814233,
+  "gen_seed": 20314233,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0079",
+  "goal": "collect_iron",
+  "map_seed": 20417971,
+  "env_seed": 20917971,
+  "gen_seed": 20417971,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0080",
+  "goal": "collect_iron",
+  "map_seed": 20082430,
+  "env_seed": 20582430,
+  "gen_seed": 20082430,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0081",
+  "goal": "collect_iron",
+  "map_seed": 20083631,
+  "env_seed": 20583631,
+  "gen_seed": 20083631,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0082",
+  "goal": "collect_iron",
+  "map_seed": 20219347,
+  "env_seed": 20719347,
+  "gen_seed": 20219347,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0083",
+  "goal": "collect_iron",
+  "map_seed": 20372834,
+  "env_seed": 20872834,
+  "gen_seed": 20372834,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0084",
+  "goal": "collect_iron",
+  "map_seed": 20165910,
+  "env_seed": 20665910,
+  "gen_seed": 20165910,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0085",
+  "goal": "collect_iron",
+  "map_seed": 20488942,
+  "env_seed": 20988942,
+  "gen_seed": 20488942,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0086",
+  "goal": "collect_iron",
+  "map_seed": 20477598,
+  "env_seed": 20977598,
+  "gen_seed": 20477598,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0087",
+  "goal": "collect_iron",
+  "map_seed": 20311069,
+  "env_seed": 20811069,
+  "gen_seed": 20311069,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0088",
+  "goal": "collect_iron",
+  "map_seed": 20231460,
+  "env_seed": 20731460,
+  "gen_seed": 20231460,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0089",
+  "goal": "collect_iron",
+  "map_seed": 20176712,
+  "env_seed": 20676712,
+  "gen_seed": 20176712,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0090",
+  "goal": "collect_iron",
+  "map_seed": 20100949,
+  "env_seed": 20600949,
+  "gen_seed": 20100949,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0091",
+  "goal": "collect_iron",
+  "map_seed": 20399297,
+  "env_seed": 20899297,
+  "gen_seed": 20399297,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0092",
+  "goal": "collect_iron",
+  "map_seed": 20468989,
+  "env_seed": 20968989,
+  "gen_seed": 20468989,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0093",
+  "goal": "collect_iron",
+  "map_seed": 20300100,
+  "env_seed": 20800100,
+  "gen_seed": 20300100,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0094",
+  "goal": "collect_iron",
+  "map_seed": 20000242,
+  "env_seed": 20500242,
+  "gen_seed": 20000242,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0095",
+  "goal": "collect_iron",
+  "map_seed": 20091637,
+  "env_seed": 20591637,
+  "gen_seed": 20091637,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0096",
+  "goal": "collect_iron",
+  "map_seed": 20138077,
+  "env_seed": 20638077,
+  "gen_seed": 20138077,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0097",
+  "goal": "collect_iron",
+  "map_seed": 20117224,
+  "env_seed": 20617224,
+  "gen_seed": 20117224,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0098",
+  "goal": "collect_iron",
+  "map_seed": 20160131,
+  "env_seed": 20660131,
+  "gen_seed": 20160131,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0099",
+  "goal": "collect_iron",
+  "map_seed": 20189825,
+  "env_seed": 20689825,
+  "gen_seed": 20189825,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0100",
+  "goal": "collect_iron",
+  "map_seed": 20373367,
+  "env_seed": 20873367,
+  "gen_seed": 20373367,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0101",
+  "goal": "collect_iron",
+  "map_seed": 20016339,
+  "env_seed": 20516339,
+  "gen_seed": 20016339,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0102",
+  "goal": "collect_iron",
+  "map_seed": 20081695,
+  "env_seed": 20581695,
+  "gen_seed": 20081695,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0103",
+  "goal": "collect_iron",
+  "map_seed": 20159453,
+  "env_seed": 20659453,
+  "gen_seed": 20159453,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0104",
+  "goal": "collect_iron",
+  "map_seed": 20114633,
+  "env_seed": 20614633,
+  "gen_seed": 20114633,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0105",
+  "goal": "collect_iron",
+  "map_seed": 20450978,
+  "env_seed": 20950978,
+  "gen_seed": 20450978,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0106",
+  "goal": "collect_iron",
+  "map_seed": 20438980,
+  "env_seed": 20938980,
+  "gen_seed": 20438980,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0107",
+  "goal": "collect_iron",
+  "map_seed": 20131780,
+  "env_seed": 20631780,
+  "gen_seed": 20131780,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0108",
+  "goal": "collect_iron",
+  "map_seed": 20337167,
+  "env_seed": 20837167,
+  "gen_seed": 20337167,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0109",
+  "goal": "collect_iron",
+  "map_seed": 20037940,
+  "env_seed": 20537940,
+  "gen_seed": 20037940,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0110",
+  "goal": "collect_iron",
+  "map_seed": 20086068,
+  "env_seed": 20586068,
+  "gen_seed": 20086068,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0111",
+  "goal": "collect_iron",
+  "map_seed": 20226409,
+  "env_seed": 20726409,
+  "gen_seed": 20226409,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0112",
+  "goal": "collect_iron",
+  "map_seed": 20151022,
+  "env_seed": 20651022,
+  "gen_seed": 20151022,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0113",
+  "goal": "collect_iron",
+  "map_seed": 20465126,
+  "env_seed": 20965126,
+  "gen_seed": 20465126,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0114",
+  "goal": "collect_iron",
+  "map_seed": 20044471,
+  "env_seed": 20544471,
+  "gen_seed": 20044471,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0115",
+  "goal": "collect_iron",
+  "map_seed": 20070949,
+  "env_seed": 20570949,
+  "gen_seed": 20070949,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0116",
+  "goal": "collect_iron",
+  "map_seed": 20420388,
+  "env_seed": 20920388,
+  "gen_seed": 20420388,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0117",
+  "goal": "collect_iron",
+  "map_seed": 20414129,
+  "env_seed": 20914129,
+  "gen_seed": 20414129,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0118",
+  "goal": "collect_iron",
+  "map_seed": 20178300,
+  "env_seed": 20678300,
+  "gen_seed": 20178300,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0119",
+  "goal": "collect_iron",
+  "map_seed": 20498732,
+  "env_seed": 20998732,
+  "gen_seed": 20498732,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0120",
+  "goal": "collect_iron",
+  "map_seed": 20224787,
+  "env_seed": 20724787,
+  "gen_seed": 20224787,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0121",
+  "goal": "collect_iron",
+  "map_seed": 20269927,
+  "env_seed": 20769927,
+  "gen_seed": 20269927,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0122",
+  "goal": "collect_iron",
+  "map_seed": 20271280,
+  "env_seed": 20771280,
+  "gen_seed": 20271280,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0123",
+  "goal": "collect_iron",
+  "map_seed": 20198331,
+  "env_seed": 20698331,
+  "gen_seed": 20198331,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0124",
+  "goal": "collect_iron",
+  "map_seed": 20433764,
+  "env_seed": 20933764,
+  "gen_seed": 20433764,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0125",
+  "goal": "collect_iron",
+  "map_seed": 20047948,
+  "env_seed": 20547948,
+  "gen_seed": 20047948,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0126",
+  "goal": "collect_iron",
+  "map_seed": 20233125,
+  "env_seed": 20733125,
+  "gen_seed": 20233125,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0127",
+  "goal": "collect_iron",
+  "map_seed": 20281940,
+  "env_seed": 20781940,
+  "gen_seed": 20281940,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0128",
+  "goal": "collect_iron",
+  "map_seed": 20335901,
+  "env_seed": 20835901,
+  "gen_seed": 20335901,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0129",
+  "goal": "collect_iron",
+  "map_seed": 20462696,
+  "env_seed": 20962696,
+  "gen_seed": 20462696,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0130",
+  "goal": "collect_iron",
+  "map_seed": 20254425,
+  "env_seed": 20754425,
+  "gen_seed": 20254425,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0131",
+  "goal": "collect_iron",
+  "map_seed": 20077431,
+  "env_seed": 20577431,
+  "gen_seed": 20077431,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0132",
+  "goal": "collect_iron",
+  "map_seed": 20132473,
+  "env_seed": 20632473,
+  "gen_seed": 20132473,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0133",
+  "goal": "collect_iron",
+  "map_seed": 20391715,
+  "env_seed": 20891715,
+  "gen_seed": 20391715,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0134",
+  "goal": "collect_iron",
+  "map_seed": 20093414,
+  "env_seed": 20593414,
+  "gen_seed": 20093414,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0135",
+  "goal": "collect_iron",
+  "map_seed": 20331600,
+  "env_seed": 20831600,
+  "gen_seed": 20331600,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0136",
+  "goal": "collect_iron",
+  "map_seed": 20112891,
+  "env_seed": 20612891,
+  "gen_seed": 20112891,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0137",
+  "goal": "collect_iron",
+  "map_seed": 20397178,
+  "env_seed": 20897178,
+  "gen_seed": 20397178,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0138",
+  "goal": "collect_iron",
+  "map_seed": 20008580,
+  "env_seed": 20508580,
+  "gen_seed": 20008580,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0139",
+  "goal": "collect_iron",
+  "map_seed": 20467068,
+  "env_seed": 20967068,
+  "gen_seed": 20467068,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0140",
+  "goal": "collect_iron",
+  "map_seed": 20458953,
+  "env_seed": 20958953,
+  "gen_seed": 20458953,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0141",
+  "goal": "collect_iron",
+  "map_seed": 20095178,
+  "env_seed": 20595178,
+  "gen_seed": 20095178,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0142",
+  "goal": "collect_iron",
+  "map_seed": 20250781,
+  "env_seed": 20750781,
+  "gen_seed": 20250781,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0143",
+  "goal": "collect_iron",
+  "map_seed": 20074027,
+  "env_seed": 20574027,
+  "gen_seed": 20074027,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0144",
+  "goal": "collect_iron",
+  "map_seed": 20159163,
+  "env_seed": 20659163,
+  "gen_seed": 20159163,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0145",
+  "goal": "collect_iron",
+  "map_seed": 20363546,
+  "env_seed": 20863546,
+  "gen_seed": 20363546,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0146",
+  "goal": "collect_iron",
+  "map_seed": 20479954,
+  "env_seed": 20979954,
+  "gen_seed": 20479954,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0147",
+  "goal": "collect_iron",
+  "map_seed": 20095655,
+  "env_seed": 20595655,
+  "gen_seed": 20095655,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0148",
+  "goal": "collect_iron",
+  "map_seed": 20433811,
+  "env_seed": 20933811,
+  "gen_seed": 20433811,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0149",
+  "goal": "collect_iron",
+  "map_seed": 20149797,
+  "env_seed": 20649797,
+  "gen_seed": 20149797,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0150",
+  "goal": "collect_iron",
+  "map_seed": 20291538,
+  "env_seed": 20791538,
+  "gen_seed": 20291538,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0151",
+  "goal": "collect_iron",
+  "map_seed": 20287625,
+  "env_seed": 20787625,
+  "gen_seed": 20287625,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0152",
+  "goal": "collect_iron",
+  "map_seed": 20485092,
+  "env_seed": 20985092,
+  "gen_seed": 20485092,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0153",
+  "goal": "collect_iron",
+  "map_seed": 20085485,
+  "env_seed": 20585485,
+  "gen_seed": 20085485,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0154",
+  "goal": "collect_iron",
+  "map_seed": 20120937,
+  "env_seed": 20620937,
+  "gen_seed": 20120937,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0155",
+  "goal": "collect_iron",
+  "map_seed": 20130211,
+  "env_seed": 20630211,
+  "gen_seed": 20130211,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0156",
+  "goal": "collect_iron",
+  "map_seed": 20412100,
+  "env_seed": 20912100,
+  "gen_seed": 20412100,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0157",
+  "goal": "collect_iron",
+  "map_seed": 20186837,
+  "env_seed": 20686837,
+  "gen_seed": 20186837,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0158",
+  "goal": "collect_iron",
+  "map_seed": 20381582,
+  "env_seed": 20881582,
+  "gen_seed": 20381582,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0159",
+  "goal": "collect_iron",
+  "map_seed": 20072858,
+  "env_seed": 20572858,
+  "gen_seed": 20072858,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0160",
+  "goal": "collect_iron",
+  "map_seed": 20163575,
+  "env_seed": 20663575,
+  "gen_seed": 20163575,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0161",
+  "goal": "collect_iron",
+  "map_seed": 20182964,
+  "env_seed": 20682964,
+  "gen_seed": 20182964,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0162",
+  "goal": "collect_iron",
+  "map_seed": 20212280,
+  "env_seed": 20712280,
+  "gen_seed": 20212280,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0163",
+  "goal": "collect_iron",
+  "map_seed": 20026438,
+  "env_seed": 20526438,
+  "gen_seed": 20026438,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0164",
+  "goal": "collect_iron",
+  "map_seed": 20233996,
+  "env_seed": 20733996,
+  "gen_seed": 20233996,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0165",
+  "goal": "collect_iron",
+  "map_seed": 20170249,
+  "env_seed": 20670249,
+  "gen_seed": 20170249,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0166",
+  "goal": "collect_iron",
+  "map_seed": 20215789,
+  "env_seed": 20715789,
+  "gen_seed": 20215789,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0167",
+  "goal": "collect_iron",
+  "map_seed": 20283698,
+  "env_seed": 20783698,
+  "gen_seed": 20283698,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0168",
+  "goal": "collect_iron",
+  "map_seed": 20306667,
+  "env_seed": 20806667,
+  "gen_seed": 20306667,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0169",
+  "goal": "collect_iron",
+  "map_seed": 20336287,
+  "env_seed": 20836287,
+  "gen_seed": 20336287,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0170",
+  "goal": "collect_iron",
+  "map_seed": 20365269,
+  "env_seed": 20865269,
+  "gen_seed": 20365269,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0171",
+  "goal": "collect_iron",
+  "map_seed": 20053300,
+  "env_seed": 20553300,
+  "gen_seed": 20053300,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0172",
+  "goal": "collect_iron",
+  "map_seed": 20178628,
+  "env_seed": 20678628,
+  "gen_seed": 20178628,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0173",
+  "goal": "collect_iron",
+  "map_seed": 20207702,
+  "env_seed": 20707702,
+  "gen_seed": 20207702,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0174",
+  "goal": "collect_iron",
+  "map_seed": 20475483,
+  "env_seed": 20975483,
+  "gen_seed": 20475483,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0175",
+  "goal": "collect_iron",
+  "map_seed": 20240612,
+  "env_seed": 20740612,
+  "gen_seed": 20240612,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0176",
+  "goal": "collect_iron",
+  "map_seed": 20032975,
+  "env_seed": 20532975,
+  "gen_seed": 20032975,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0177",
+  "goal": "collect_iron",
+  "map_seed": 20285154,
+  "env_seed": 20785154,
+  "gen_seed": 20285154,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0178",
+  "goal": "collect_iron",
+  "map_seed": 20112963,
+  "env_seed": 20612963,
+  "gen_seed": 20112963,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0179",
+  "goal": "collect_iron",
+  "map_seed": 20071088,
+  "env_seed": 20571088,
+  "gen_seed": 20071088,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0180",
+  "goal": "collect_iron",
+  "map_seed": 20472427,
+  "env_seed": 20972427,
+  "gen_seed": 20472427,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0181",
+  "goal": "collect_iron",
+  "map_seed": 20163961,
+  "env_seed": 20663961,
+  "gen_seed": 20163961,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0182",
+  "goal": "collect_iron",
+  "map_seed": 20320497,
+  "env_seed": 20820497,
+  "gen_seed": 20320497,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0183",
+  "goal": "collect_iron",
+  "map_seed": 20038849,
+  "env_seed": 20538849,
+  "gen_seed": 20038849,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0184",
+  "goal": "collect_iron",
+  "map_seed": 20294443,
+  "env_seed": 20794443,
+  "gen_seed": 20294443,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0185",
+  "goal": "collect_iron",
+  "map_seed": 20432502,
+  "env_seed": 20932502,
+  "gen_seed": 20432502,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0186",
+  "goal": "collect_iron",
+  "map_seed": 20469573,
+  "env_seed": 20969573,
+  "gen_seed": 20469573,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0187",
+  "goal": "collect_iron",
+  "map_seed": 20035497,
+  "env_seed": 20535497,
+  "gen_seed": 20035497,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0188",
+  "goal": "collect_iron",
+  "map_seed": 20188971,
+  "env_seed": 20688971,
+  "gen_seed": 20188971,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0189",
+  "goal": "collect_iron",
+  "map_seed": 20346397,
+  "env_seed": 20846397,
+  "gen_seed": 20346397,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0190",
+  "goal": "collect_iron",
+  "map_seed": 20434786,
+  "env_seed": 20934786,
+  "gen_seed": 20434786,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0191",
+  "goal": "collect_iron",
+  "map_seed": 20164748,
+  "env_seed": 20664748,
+  "gen_seed": 20164748,
+  "split": "test"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0192",
+  "goal": "collect_iron",
+  "map_seed": 20265373,
+  "env_seed": 20765373,
+  "gen_seed": 20265373,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0193",
+  "goal": "collect_iron",
+  "map_seed": 20492120,
+  "env_seed": 20992120,
+  "gen_seed": 20492120,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0194",
+  "goal": "collect_iron",
+  "map_seed": 20423365,
+  "env_seed": 20923365,
+  "gen_seed": 20423365,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0195",
+  "goal": "collect_iron",
+  "map_seed": 20285027,
+  "env_seed": 20785027,
+  "gen_seed": 20285027,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0196",
+  "goal": "collect_iron",
+  "map_seed": 20282582,
+  "env_seed": 20782582,
+  "gen_seed": 20282582,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0197",
+  "goal": "collect_iron",
+  "map_seed": 20371627,
+  "env_seed": 20871627,
+  "gen_seed": 20371627,
+  "split": "train"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0198",
+  "goal": "collect_iron",
+  "map_seed": 20394980,
+  "env_seed": 20894980,
+  "gen_seed": 20394980,
+  "split": "val"
+ },
+ {
+  "episode_id": "dataset-collect_iron-0199",
+  "goal": "collect_iron",
+  "map_seed": 20042728,
+  "env_seed": 20542728,
+  "gen_seed": 20042728,
+  "split": "test"
+ }
+]

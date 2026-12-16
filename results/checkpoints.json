@@ -1,0 +1,104 @@
+{
+  "pretrain/gpt2/best.pt": {
+    "state_hash": "c1ab88ad9b5cef10",
+    "sha256": "59b4758ba66198003907a7c68c493e1a525db235d5d58b0ef299a51af053d494",
+    "arch": "gpt2",
+    "evaluation": "gpt2_sft"
+  },
+  "pretrain/hybrid/best.pt": {
+    "state_hash": "fb1017ac29cc5d07",
+    "sha256": "38c2f6acaca925a5ca65f768a70eb20f84284fe7286ac13624967410787183d2",
+    "arch": "hybrid",
+    "evaluation": "hybrid_sft"
+  },
+  "pretrain/hnet/best.pt": {
+    "state_hash": "2e0ae569d196cce1",
+    "sha256": "d5dd679a1ac0345631e9d4067b53c87bff9b05abf2dc1be22ed010ec4c33c82f",
+    "arch": "hnet",
+    "evaluation": "hnet_sft"
+  },
+  "ppo/r1/last.pt": {
+    "state_hash": "426e90655f6b810b",
+    "sha256": "9709a0663eb58bc44f9e8330df5d525f9515e521ca7ce83236a7764e62e5731a",
+    "arch": "hybrid",
+    "evaluation": "r1_last"
+  },
+  "ppo/r1/best.pt": {
+    "state_hash": "e16a6a193e506eb5",
+    "sha256": "3ce118f9f5029577d4a35dc7043e1d983f265408af9f155779304ff06f7bf696",
+    "arch": "hybrid",
+    "evaluation": null
+  },
+  "ppo/r3/last.pt": {
+    "state_hash": "b463fcb3f9f4cab7",
+    "sha256": "2764d191ff65a3c4b8fe95dfa4c00e56f018a33f6e698109313c5fc0d0de472f",
+    "arch": "hybrid",
+    "evaluation": "r3_last"
+  },
+  "ppo/r3/best.pt": {
+    "state_hash": "de9c4ee47c5d9fbd",
+    "sha256": "539db7d98eeb245fbbb43c622fe93ac4c60c35c33c7f2f6a6ac22849753e551a",
+    "arch": "hybrid",
+    "evaluation": null
+  },
+  "grpo/slow_s0/last.pt": {
+    "state_hash": "44b334af9719ba68",
+    "sha256": "07d53257a6c252b1aef13a23716f14658e0d5f0130e2e03bfca2a9be01df36ce",
+    "arch": "gpt2",
+    "evaluation": null
+  },
+  "grpo/slow_s1/last.pt": {
+    "state_hash": "c972d7e300836297",
+    "sha256": "b2f1b4cc1f24e437a130856b9350ddac5fd02a72fe910b5ffb94583f380fb9bf",
+    "arch": "gpt2",
+    "evaluation": null
+  },
+  "replication/ppo/r2_gpt2_clat_control_s0/best.pt": {
+    "state_hash": "647b984c4a9025d8",
+    "sha256": "8312051b23b58a00f5e8a0f2e5b84b8295fc24b9e6bfc64742f3e0cd89fe9e69",
+    "arch": "gpt2",
+    "evaluation": null
+  },
+  "replication/ppo/r2_gpt2_clat_control_s0/last.pt": {
+    "state_hash": "7183d66ce82999aa",
+    "sha256": "7a3d6d1040181e1bd64c68d3690a8b5a7aff487582dbdcc93c869fb128517e34",
+    "arch": "gpt2",
+    "evaluation": null
+  },
+  "replication/ppo/r2_gpt2_cleanrl_minibatch_s0/best.pt": {
+    "state_hash": "4c4365c13e66ab8d",
+    "sha256": "52bbc09d4001328090f212fd66619639b6748d1c65e2f27157f4248588fa70f0",
+    "arch": "gpt2",
+    "evaluation": null
+  },
+  "replication/ppo/r2_gpt2_cleanrl_minibatch_s0/last.pt": {
+    "state_hash": "e7b63a1b3979fee1",
+    "sha256": "934db940107a4b06545815da569b17c181b58e8b1bc629a76e44729a8c8bc12d",
+    "arch": "gpt2",
+    "evaluation": null
+  },
+  "replication/ppo/r2_gpt2_clat_control_s1/best.pt": {
+    "state_hash": "4fac6a04e22d01e0",
+    "sha256": "2da92d93b21f51aa1be769e74d8e06dc12974ab82e1286a9c5f346a696d86c08",
+    "arch": "gpt2",
+    "evaluation": null
+  },
+  "replication/ppo/r2_gpt2_clat_control_s1/last.pt": {
+    "state_hash": "e744443ae34bbd89",
+    "sha256": "9e273fb0deb33846a33f13aaf8c6347e7b3fd43d5156fca516a6327e3b1a2fdf",
+    "arch": "gpt2",
+    "evaluation": null
+  },
+  "replication/ppo/r2_gpt2_cleanrl_minibatch_s1/best.pt": {
+    "state_hash": "b91f199fbbeb6b9d",
+    "sha256": "bc5bcb0314ee1ebb3a82e8562bc1c139bc7f29fdc6f3f35aed10bb52c338f9d4",
+    "arch": "gpt2",
+    "evaluation": null
+  },
+  "replication/ppo/r2_gpt2_cleanrl_minibatch_s1/last.pt": {
+    "state_hash": "406eed9f5857dcc9",
+    "sha256": "97e925909cb427f19a2fa8843e885fab98a12a900177b93cd3d20c00ee2c41a7",
+    "arch": "gpt2",
+    "evaluation": null
+  }
+}

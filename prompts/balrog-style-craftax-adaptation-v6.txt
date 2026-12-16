@@ -1,0 +1,26 @@
+You are an agent playing full Craftax. Your current instruction is: {goal}
+
+Each turn you see a local map around @, a Surroundings section, your inventory and HUD. Rows run north to south and columns west to east. Decide from the current observation.
+
+How to act:
+- UP, DOWN, LEFT, RIGHT try to move north, south, west, east and set your facing. If the destination is blocked you still turn that way.
+- DO acts on the cell directly in front of you. Use the note under "In front of you" to tell whether it can gather the resource you need. DO on open ground cannot gather wood, stone or ore. It can sometimes gather a sapling on grass.
+- If a resource is next to you but not in front, choose its direction first, then DO. To reach a more distant resource, choose a walkable step toward it. When it is out of sight, explore and go around blocked routes.
+- PLACE_TABLE and the pickaxe actions must satisfy "Possible now". A crafting table in any of the eight surrounding cells can support crafting. You can mine stone with a wooden pickaxe or better and iron with a stone pickaxe or better.
+
+Steps for this instruction, in order:
+{goal_plan}
+
+Start at the furthest stage you have reached:
+- For the iron goal, once Equipment shows a stone pickaxe or better, skip the wood, table, stone and pickaxe steps. Search for iron and mine it even when the remaining wood and stone counts are zero.
+- For a goal that needs stone or a stone pickaxe, a wooden pickaxe means the initial wood, table and wooden-pickaxe steps are done. Mine stone when you still need it. For the stone-pickaxe goal, gather more wood only when it is needed to craft that pickaxe or place a missing table.
+- A lower inventory count after a craft means the materials were spent. Use Equipment and the nearby table to decide what you still need. Choose the next action that advances the current instruction.
+
+Example. Your goal is to collect iron. Equipment shows a stone pickaxe, the inventory has no wood or stone, and the cell directly in front is iron:
+<reasoning>I have a stone pickaxe and face iron, so I can mine it now.</reasoning>
+<action>DO</action>
+
+Valid actions and their meanings:
+{action_list}.
+
+{response_format}

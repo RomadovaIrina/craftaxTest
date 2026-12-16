@@ -1,0 +1,89 @@
+{
+ "links": {
+  "Code repository": null,
+  "Hugging Face dataset (private)": null,
+  "Notebooks": "notebooks/",
+  "R1/R2 and pretraining logs": "runs/server_100_118/final_v4/results_final_with_last.tar.gz",
+  "PPO v2 logs (development runs)": "runs/server_100_118/run_2026-12-09/results_ppo_v2_with_s1.tar.gz",
+  "Inference-only development evaluations": "runs/server_100_118/run_2026-12-09/results_followup.tar.gz"
+ },
+ "protocol_note": "docs/report_text/protocol_note.html",
+ "rl_note": "docs/report_text/rl_note.html",
+ "rl_plan_html": "docs/report_text/rl_plan.html",
+ "analysis_html": "docs/report_text/analysis.html",
+ "spatial_switch": "runs/spatial_switch/summary.json",
+ "early_switch": "runs/early_switch/summary.json",
+ "strict_iron": "runs/strict_iron/summary.json",
+ "pairs": {
+  "r3_last": "hybrid",
+  "r3": "hybrid",
+  "r1_last": "hybrid",
+  "r2_last": "gpt2",
+  "r1": "hybrid",
+  "r2": "gpt2"
+ },
+ "cross_pairs": [
+  [
+   "gpt2",
+   "hybrid",
+   "eval_pre"
+  ],
+  [
+   "gpt2_last",
+   "hybrid_last",
+   "eval_pre"
+  ],
+  [
+   "r2_last",
+   "r1_last",
+   "eval_post"
+  ],
+  [
+   "r2",
+   "r1",
+   "eval_post"
+  ]
+ ],
+ "ratio_pairs": [["r1_last", "r3_last"], ["r1", "r3"]],
+ "preflight": "runs/server_100_118/gpu_preflight2.json",
+ "zeroshot_stats": "runs/server_100_118/final_v4/stats/zeroshot.json",
+ "dataset_stats": "runs/server_100_118/final_v4/stats/dataset.json",
+ "audit_summary": "runs/server_100_118/final_v4/audit/summary.json",
+ "pretrain": {
+  "gpt2": "runs/server_100_118/final_v4/unpacked_results_final_with_last/runs/final/pretrain/gpt2_s0",
+  "hybrid": "runs/server_100_118/final_v4/unpacked_results_final_with_last/runs/final/pretrain/hybrid_s0",
+  "hnet": "runs/server_100_118/completion/unpacked/pretrain/hnet_s0"
+ },
+ "eval_pre": {
+  "gpt2": "runs/server_100_118/final_v4/unpacked_results_final_with_last/runs/final/eval/gpt2_pre_best",
+  "hybrid": "runs/server_100_118/final_v4/unpacked_results_final_with_last/runs/final/eval/hybrid_pre_best",
+  "hnet": "runs/server_100_118/completion/unpacked/eval/hnet_pre_best",
+  "gpt2_last": "runs/server_100_118/final_v4/unpacked_results_final_with_last/runs/final/eval/gpt2_pre_last",
+  "hybrid_last": "runs/server_100_118/final_v4/unpacked_results_final_with_last/runs/final/eval/hybrid_pre_last",
+  "hnet_last": "runs/server_100_118/completion/unpacked/eval/hnet_pre_last"
+ },
+ "ppo": {
+  "r1": "runs/server_100_118/final_v4/unpacked_results_final_with_last/runs/final/ppo/r1_hybrid_ppo_s0",
+  "r2": "runs/server_100_118/final_v4/unpacked_results_final_with_last/runs/final/ppo/r2_gpt2_ppo_s0",
+  "r3": "runs/server_100_118/completion/unpacked/ppo/r3_hybrid_ppo_ratio_s0"
+ },
+ "eval_post": {
+  "r1_last": "runs/server_100_118/final_v4/unpacked_results_final_with_last/runs/final/eval/r1_post_last",
+  "r2_last": "runs/server_100_118/final_v4/unpacked_results_final_with_last/runs/final/eval/r2_post_last",
+  "r3_last": "runs/server_100_118/completion/unpacked/eval/r3_post_last",
+  "r1": "runs/server_100_118/final_v4/unpacked_results_final_with_last/runs/final/eval/r1_post",
+  "r2": "runs/server_100_118/final_v4/unpacked_results_final_with_last/runs/final/eval/r2_post",
+  "r3": "runs/server_100_118/completion/unpacked/eval/r3_post"
+ },
+ "followup": {
+  "Control (43 scored actions)": "runs/server_100_118/run_2026-12-09/unpacked/followup/fu_ctrl_large",
+  "Temperature 0.25": "runs/server_100_118/run_2026-12-09/unpacked/followup/fu_tau_025_large",
+  "Temperature 0.5": "runs/server_100_118/run_2026-12-09/unpacked/followup/fu_tau_05_large",
+  "Temperature 1.5": "runs/server_100_118/run_2026-12-09/unpacked/followup/fu_tau_15_large",
+  "Temperature 2.0": "runs/server_100_118/run_2026-12-09/unpacked/followup/fu_tau_20_large",
+  "Frontier search": "runs/server_100_118/run_2026-12-09/unpacked/followup/fu_front_plain_large",
+  "Stone-weighted frontier search": "runs/server_100_118/run_2026-12-09/unpacked/followup/fu_front_stone_large",
+  "State-dependent temperature": "runs/server_100_118/run_2026-12-09/unpacked/followup/fu_state_tau_large",
+  "Survival reflex (drinking and eating)": "runs/server_100_118/run_2026-12-09/unpacked/followup/fu_surv_large"
+ }
+}

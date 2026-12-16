@@ -1,0 +1,8 @@
+{
+  "_note": "SYNTHETIC integration data from the scripted stub. Never a demonstration dataset.",
+  "manifest": "manifests/dev.json",
+  "out_root": "data/synthetic/stub_dev",
+  "teacher": {"type": "stub", "invalid_every": 9},
+  "protocol": {"max_steps": 40, "end_on_goal": true, "history_len": 0,
+               "prompt_version": "balrog-style-craftax-adaptation-v1"}
+}

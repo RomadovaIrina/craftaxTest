@@ -1,0 +1,11 @@
+{
+  "_note": "TEMPLATE for the optional LLM judge of the explanation audit (scripts/audit.py judge). Labels it produces are machine labels and are reported as such, next to (not instead of) hand labels. Use a different model from the teacher if possible. The API key is read from the env var named in api_key_env.",
+  "teacher": {
+    "type": "openai_compat",
+    "base_url": "FILL_ME",
+    "model": "FILL_ME",
+    "api_key_env": "JUDGE_API_KEY",
+    "temperature": 0.0,
+    "max_tokens": 300
+  }
+}

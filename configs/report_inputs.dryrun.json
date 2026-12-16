@@ -1,0 +1,35 @@
+{
+ "links": {
+  "Code repository": null,
+  "Hugging Face dataset (private)": null,
+  "Notebooks": "notebooks/"
+ },
+ "protocol_note": "docs/report_text/protocol_note.html",
+ "rl_note": "docs/report_text/rl_note.html",
+ "rl_plan_html": "docs/report_text/rl_plan.html",
+ "analysis_html": "docs/report_text/analysis.html",
+ "pairs": {
+  "r1": "hybrid",
+  "r2": "gpt2",
+  "r3": "hybrid"
+ },
+ "zeroshot_stats": null,
+ "dataset_stats": "runs/dryrun/stats/stub_dataset.json",
+ "audit_summary": "runs/dryrun/audit/summary.json",
+ "pretrain": {
+  "gpt2": "runs/dryrun/pretrain/gpt2_SMOKE_s0",
+  "hybrid": "runs/dryrun/pretrain/hybrid_SMOKE_s0",
+  "hnet": "runs/dryrun/pretrain/hnet_SMOKE_s0"
+ },
+ "eval_pre": {
+  "hybrid": "runs/dryrun/eval/hybrid_pre"
+ },
+ "ppo": {
+  "r1": "runs/dryrun/ppo/r1_hybrid_ppo_SMOKE_s0",
+  "r2": "runs/dryrun/ppo/r2_gpt2_ppo_SMOKE_s0",
+  "r3": "runs/dryrun/ppo/r3_hybrid_ppo_ratio_SMOKE_s0"
+ },
+ "eval_post": {
+  "r3": "runs/dryrun/eval/r3_post"
+ }
+}

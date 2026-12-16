@@ -1,0 +1,17 @@
+{
+  "_note": "TEMPLATE: fill teacher fields once the provider, model id and budget are confirmed. The API key is read from the env var named in api_key_env and is never written here.",
+  "manifest": "manifests/dev.json",
+  "out_root": "data/teacher/pilot_dev",
+  "teacher": {
+    "type": "openai_compat",
+    "base_url": "FILL_ME (OpenAI-compatible endpoint, e.g. the immers.cloud endpoint card URL)",
+    "model": "FILL_ME (exact model id / revision)",
+    "api_key_env": "TEACHER_API_KEY",
+    "temperature": 1.0,
+    "max_tokens": 1024,
+    "published_params_b": null,
+    "model_card_url": "FILL_ME"
+  },
+  "protocol": {"max_steps": 500, "end_on_goal": true, "history_len": 0,
+               "prompt_version": "balrog-style-craftax-adaptation-v4"}
+}

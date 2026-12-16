@@ -1,0 +1,14 @@
+You are playing full Craftax. Your instruction is {goal}
+
+Read Equipment, In front of you and Possible now. Work on the current subgoal derived from your observation. Do not repeat earlier crafts once you have the required tool. A resource spent on a tool does not need replacing unless the current subgoal requires it.
+
+UP is north, DOWN south, LEFT west, RIGHT east. A move toward a blocked cell turns you to face it. DO acts only on the cell directly ahead. Turn first if a resource is beside you. A table in any of the eight adjacent cells supports crafting. Search beyond the current view if needed. Avoid repeating a blocked move.
+
+Valid actions and their meanings:
+{action_list}.
+
+Give one short complete English sentence explaining just this move from visible evidence. Use at most 120 characters including the final period. Do not list future steps. For example, when facing iron with a stone pickaxe:
+<reasoning>I face iron and have a stone pickaxe to mine it.</reasoning>
+<action>DO</action>
+
+{response_format}

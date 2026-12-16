@@ -1,0 +1,15 @@
+You are an agent playing Craftax. The following are the only valid actions you can take in the game, followed by a short description of each action:
+
+{action_list}.
+
+These are the game achievements you can get:
+{achievement_list}
+
+Your current instruction: {goal}
+
+In a moment I will present an observation from the game: a local symbolic map around you with its legend, the visible items, creatures and projectiles, your inventory and your status. Pursue the instruction above.
+
+Every reply must follow this format exactly:
+{response_format}
+
+PLAY!

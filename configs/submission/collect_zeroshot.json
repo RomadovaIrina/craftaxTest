@@ -1,0 +1,26 @@
+{
+  "_note": "openai/gpt-oss-20b MXFP4 41e8a94d15d62070b36cf4553a0250717ecf46b8; llama.cpp b12977; teacher prompt balrog-style-craftax-adaptation-v7.",
+  "manifest": "manifests/final_eval.json",
+  "out_root": "data/teacher/zeroshot",
+  "teacher": {
+    "type": "openai_compat",
+    "base_url": "http://127.0.0.1:8015/v1",
+    "model": "openai/gpt-oss-20b",
+    "temperature": 0.3,
+    "max_tokens": 384,
+    "published_params_b": 20.9,
+    "model_card_url": "https://huggingface.co/ggml-org/gpt-oss-20b-GGUF/tree/41e8a94d15d62070b36cf4553a0250717ecf46b8",
+    "timeout": 60,
+    "max_retries": 4,
+    "extra_body": {
+      "grammar": "root ::= \"<reasoning>\" [A-Za-z] [A-Za-z0-9 ,.';:/!?()\\-]{0,239} \"</reasoning>\\n<action>\" action \"</action>\"\naction ::= \"NOOP\" | \"LEFT\" | \"RIGHT\" | \"UP\" | \"DOWN\" | \"DO\" | \"SLEEP\" | \"PLACE_STONE\" | \"PLACE_TABLE\" | \"PLACE_FURNACE\" | \"PLACE_PLANT\" | \"MAKE_WOOD_PICKAXE\" | \"MAKE_STONE_PICKAXE\" | \"MAKE_IRON_PICKAXE\" | \"MAKE_WOOD_SWORD\" | \"MAKE_STONE_SWORD\" | \"MAKE_IRON_SWORD\" | \"REST\" | \"DESCEND\" | \"ASCEND\" | \"MAKE_DIAMOND_PICKAXE\" | \"MAKE_DIAMOND_SWORD\" | \"MAKE_IRON_ARMOUR\" | \"MAKE_DIAMOND_ARMOUR\" | \"SHOOT_ARROW\" | \"MAKE_ARROW\" | \"CAST_FIREBALL\" | \"CAST_ICEBALL\" | \"PLACE_TORCH\" | \"DRINK_POTION_RED\" | \"DRINK_POTION_GREEN\" | \"DRINK_POTION_BLUE\" | \"DRINK_POTION_PINK\" | \"DRINK_POTION_CYAN\" | \"DRINK_POTION_YELLOW\" | \"READ_BOOK\" | \"ENCHANT_SWORD\" | \"ENCHANT_ARMOUR\" | \"MAKE_TORCH\" | \"LEVEL_UP_DEXTERITY\" | \"LEVEL_UP_STRENGTH\" | \"LEVEL_UP_INTELLIGENCE\" | \"ENCHANT_BOW\""
+    }
+  },
+  "protocol": {
+    "max_steps": 500,
+    "end_on_goal": true,
+    "history_len": 0,
+    "prompt_version": "balrog-style-craftax-adaptation-v7"
+  },
+  "core30_only": true
+}

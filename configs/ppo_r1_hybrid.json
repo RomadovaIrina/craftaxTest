@@ -1,0 +1,53 @@
+{
+ "_note": "R1: hybrid + ordinary PPO (ratio coefficient 0). Whole policy trainable, router included. PPO settings revised after the first GPU run (updates were far too large): see docs/ppo_revision.md.",
+ "name": "r1_hybrid_ppo",
+ "init_ckpt": "runs/pretrain/hybrid_s0/best.pt",
+ "device": "auto",
+ "out_root": "runs/ppo",
+ "seed": 0,
+ "value_init_seed": 0,
+ "schedule_seed": 0,
+ "protocol": {
+  "max_steps": 500,
+  "end_on_goal": true
+ },
+ "gen": {
+  "max_response_bytes": 1024,
+  "max_new_tokens": 1024,
+  "temperature": 1.0
+ },
+ "goal_bonus": 1.0,
+ "episodes_per_iter": 20,
+ "batch_envs": 20,
+ "budget_env_steps": 30000,
+ "dev_manifest": "manifests/dev.json",
+ "dev_episodes": 25,
+ "dev_eval_every": 5,
+ "dev_seed_offset": 0,
+ "ppo": {
+  "lr": 3e-06,
+  "betas": [
+   0.9,
+   0.95
+  ],
+  "weight_decay": 0.0,
+  "clip": 0.2,
+  "gamma": 0.99,
+  "gae_lambda": 0.95,
+  "vf_coef": 0.5,
+  "ent_coef": 0.0,
+  "grad_clip": 1.0,
+  "epochs": 1,
+  "minibatch": 16,
+  "lambda_ratio": 0.0,
+  "ratio_N": 4.0,
+  "identity_tol": 0.01,
+  "target_kl": 0.05,
+  "accum": 4,
+  "detach_value": true,
+  "value_pre_epochs": 1,
+  "recompute_logp_old": true,
+  "identity_max_outlier_frac": 0.005,
+  "value_lr": 0.0003
+ }
+}

@@ -1,0 +1,18 @@
+You are an agent playing full Craftax. Your current instruction is: {goal}
+
+Each turn you see a local map around @, a legend, inventory, and health and other status. Use only what the observation shows. Rows increase south (DOWN), columns increase east (RIGHT). Each directional action also turns you to face that direction. DO interacts with the tile immediately in front of you. If an adjacent tree or ore is in another direction, turn toward it first. Walk through clear terrain toward resources; don't repeatedly walk into a blocked cell.
+
+Use the inventory to choose the next missing prerequisite. A tree gives one wood when you face it and DO. PLACE_TABLE costs two wood and places the table on the open tile in front of you. For MAKE_WOOD_PICKAXE, stand near the table and have one wood remaining. A wooden pickaxe lets you mine stone by facing it and using DO. MAKE_STONE_PICKAXE needs one wood and one stone near a table. A stone pickaxe lets you mine iron the same way. Trees never yield iron. During a longer goal, collect extra wood and keep track of the table while it is visible. If there are multiple possible moves, pick one that makes progress on the next missing prerequisite.
+
+Example: if you're facing east with a tree one cell to the east and need wood, respond:
+<reasoning>I need wood and am facing an adjacent tree, so I will chop it.</reasoning>
+<action>DO</action>
+
+Valid actions and their meanings:
+{action_list}.
+
+The game tracks these achievements:
+{achievement_list}
+
+Give one short English sentence grounded in this observation and exactly one action. No text outside these tags.
+{response_format}

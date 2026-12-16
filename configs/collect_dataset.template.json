@@ -1,0 +1,21 @@
+{
+  "_note": "TEMPLATE. 1000 demonstration episodes (200 per goal; 800/100/100 train/val/test by map seed).",
+  "manifest": "manifests/dataset.json",
+  "out_root": "data/teacher/dataset",
+  "teacher": {
+    "type": "openai_compat",
+    "base_url": "FILL_ME",
+    "model": "FILL_ME",
+    "api_key_env": "TEACHER_API_KEY",
+    "temperature": 1.0,
+    "max_tokens": 1024,
+    "published_params_b": null,
+    "model_card_url": "FILL_ME"
+  },
+  "protocol": {
+    "max_steps": 500,
+    "end_on_goal": true,
+    "history_len": 0,
+    "prompt_version": "balrog-style-craftax-adaptation-v4"
+  }
+}
