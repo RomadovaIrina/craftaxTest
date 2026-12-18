@@ -100,5 +100,19 @@
     "sha256": "97e925909cb427f19a2fa8843e885fab98a12a900177b93cd3d20c00ee2c41a7",
     "arch": "gpt2",
     "evaluation": null
+  },
+  "ppo/r2/best.pt": {
+    "state_hash": "e4468c53a5b65cd8",
+    "sha256": "548a243d88e68fb73c61104e68df3c5369131393e2a764eaf3716cd9213922ef",
+    "arch": "gpt2",
+    "evaluation": "r2_best",
+    "source_sha256": "2e7341666eb5fd425f2900319b4a2bb46fd28076c41505c795f354158623d447"
+  },
+  "ppo/r2/last.pt": {
+    "state_hash": "2d182e4553d5012c",
+    "sha256": "0fe23b9a8d7d80c58fd022e5df6971c5dea754be354cb2e86992cdb62f89b318",
+    "arch": "gpt2",
+    "evaluation": "r2_last",
+    "source_sha256": "d3ec3f2125e45bb3bd8fcae1102d0a1d24b5e73a9201b7b4e03d4645025bc2e0"
   }
 }

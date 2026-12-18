@@ -1,0 +1,701 @@
+run,episode_id,map_seed,action,nearest,tree_claim,on_axis,move,followed,got_wood
+gpt2_sft,final_eval-place_table-0000,30477803,LEFT,north west,north,1,,,0
+gpt2_sft,final_eval-place_table-0001,30447589,DOWN,south,south,1,south,1,0
+gpt2_sft,final_eval-place_table-0002,30336708,DOWN,south,south,1,,,0
+gpt2_sft,final_eval-place_table-0003,30190648,DO,north,,,,,1
+gpt2_sft,final_eval-place_table-0004,30225103,LEFT,west,,,,,0
+gpt2_sft,final_eval-place_table-0005,30338330,UP,north,,,,,0
+gpt2_sft,final_eval-place_table-0006,30430100,DOWN,south west,south,1,,,0
+gpt2_sft,final_eval-place_table-0007,30165199,LEFT,west,west,1,,,0
+gpt2_sft,final_eval-place_table-0008,30108087,RIGHT,,,,,,0
+gpt2_sft,final_eval-place_table-0009,30279155,DO,north,north,1,,,1
+gpt2_sft,final_eval-place_table-0010,30087081,UP,north,,,,,0
+gpt2_sft,final_eval-place_table-0011,30302523,DO,west,west,1,,,0
+gpt2_sft,final_eval-place_table-0012,30363147,RIGHT,south east,,,,,0
+gpt2_sft,final_eval-place_table-0013,30149148,DO,south east,,,,,0
+gpt2_sft,final_eval-place_table-0014,30200078,RIGHT,east,east,1,,,0
+gpt2_sft,final_eval-place_table-0015,30231521,DO,north,,,,,1
+gpt2_sft,final_eval-place_table-0016,30109951,DO,north west,north,1,,,0
+gpt2_sft,final_eval-place_table-0017,30224262,DO,north west,north,1,,,0
+gpt2_sft,final_eval-place_table-0018,30029309,RIGHT,south,,,,,0
+gpt2_sft,final_eval-place_table-0019,30477317,RIGHT,east,east,1,,,0
+gpt2_sft,final_eval-make_wood_pickaxe-0000,30368868,RIGHT,south east,,,,,0
+gpt2_sft,final_eval-make_wood_pickaxe-0001,30384746,DO,north east,north,1,,,0
+gpt2_sft,final_eval-make_wood_pickaxe-0002,30190758,UP,north,,,,,0
+gpt2_sft,final_eval-make_wood_pickaxe-0003,30353766,LEFT,west,west,1,,,0
+gpt2_sft,final_eval-make_wood_pickaxe-0004,30404237,DO,north,,,,,1
+gpt2_sft,final_eval-make_wood_pickaxe-0005,30189723,DOWN,south,south,1,,,0
+gpt2_sft,final_eval-make_wood_pickaxe-0006,30358482,RIGHT,east,east,1,,,0
+gpt2_sft,final_eval-make_wood_pickaxe-0007,30367740,UP,north west,north,1,,,0
+gpt2_sft,final_eval-make_wood_pickaxe-0008,30119321,LEFT,west,west,1,,,0
+gpt2_sft,final_eval-make_wood_pickaxe-0009,30380333,LEFT,west,,,,,0
+gpt2_sft,final_eval-make_wood_pickaxe-0010,30421158,DOWN,south,south,1,south,1,0
+gpt2_sft,final_eval-make_wood_pickaxe-0011,30165247,DO,north east,north,1,,,0
+gpt2_sft,final_eval-make_wood_pickaxe-0012,30070523,DOWN,south west,,,,,0
+gpt2_sft,final_eval-make_wood_pickaxe-0013,30391797,LEFT,north west,,,,,0
+gpt2_sft,final_eval-make_wood_pickaxe-0014,30187645,LEFT,west,,,,,0
+gpt2_sft,final_eval-make_wood_pickaxe-0015,30294188,LEFT,south west,,,,,0
+gpt2_sft,final_eval-make_wood_pickaxe-0016,30002237,LEFT,north west,,,,,0
+gpt2_sft,final_eval-make_wood_pickaxe-0017,30116627,DO,north,,,,,1
+gpt2_sft,final_eval-make_wood_pickaxe-0018,30460204,DOWN,south,south,1,south,1,0
+gpt2_sft,final_eval-make_wood_pickaxe-0019,30369406,UP,north,north,1,,,0
+gpt2_sft,final_eval-collect_stone-0000,30144039,UP,north east,,,,,0
+gpt2_sft,final_eval-collect_stone-0001,30379146,DO,north,,,,,1
+gpt2_sft,final_eval-collect_stone-0002,30107640,RIGHT,east,,,,,0
+gpt2_sft,final_eval-collect_stone-0003,30423701,LEFT,north west,,,,,0
+gpt2_sft,final_eval-collect_stone-0004,30302950,DO,south west,,,,,0
+gpt2_sft,final_eval-collect_stone-0005,30244431,RIGHT,east,east,1,,,0
+gpt2_sft,final_eval-collect_stone-0006,30344906,DOWN,south,south,1,,,0
+gpt2_sft,final_eval-collect_stone-0007,30027882,LEFT,west,west,1,west,1,0
+gpt2_sft,final_eval-collect_stone-0008,30012508,RIGHT,east,east,1,,,0
+gpt2_sft,final_eval-collect_stone-0009,30040036,LEFT,west,west,1,,,0
+gpt2_sft,final_eval-collect_stone-0010,30360912,DO,north,,,,,1
+gpt2_sft,final_eval-collect_stone-0011,30139607,DO,north,,,,,1
+gpt2_sft,final_eval-collect_stone-0012,30062053,DOWN,south,south,1,,,0
+gpt2_sft,final_eval-collect_stone-0013,30285937,LEFT,south west,,,,,0
+gpt2_sft,final_eval-collect_stone-0014,30169431,RIGHT,east,east,1,,,0
+gpt2_sft,final_eval-collect_stone-0015,30362768,RIGHT,east,east,1,,,0
+gpt2_sft,final_eval-collect_stone-0016,30313935,RIGHT,east,east,1,,,0
+gpt2_sft,final_eval-collect_stone-0017,30203052,LEFT,west,,,,,0
+gpt2_sft,final_eval-collect_stone-0018,30176556,LEFT,north west,,,,,0
+gpt2_sft,final_eval-collect_stone-0019,30208710,LEFT,south,,,,,0
+gpt2_sft,final_eval-make_stone_pickaxe-0000,30274196,LEFT,north west,,,,,0
+gpt2_sft,final_eval-make_stone_pickaxe-0001,30094641,DOWN,south,,,,,0
+gpt2_sft,final_eval-make_stone_pickaxe-0002,30131113,DOWN,south,,,,,0
+gpt2_sft,final_eval-make_stone_pickaxe-0003,30065704,DO,north,,,,,1
+gpt2_sft,final_eval-make_stone_pickaxe-0004,30336984,DO,north,,,,,1
+gpt2_sft,final_eval-make_stone_pickaxe-0005,30437759,DOWN,south,south,1,,,0
+gpt2_sft,final_eval-make_stone_pickaxe-0006,30392467,DOWN,,,,south,1,0
+gpt2_sft,final_eval-make_stone_pickaxe-0007,30387952,LEFT,north west,,,,,0
+gpt2_sft,final_eval-make_stone_pickaxe-0008,30415984,RIGHT,east,east,1,east,1,0
+gpt2_sft,final_eval-make_stone_pickaxe-0009,30226711,DO,north,,,,,1
+gpt2_sft,final_eval-make_stone_pickaxe-0010,30475275,LEFT,west,west,1,west,1,0
+gpt2_sft,final_eval-make_stone_pickaxe-0011,30142355,DOWN,south,south,1,,,0
+gpt2_sft,final_eval-make_stone_pickaxe-0012,30205698,DOWN,south west,,,,,0
+gpt2_sft,final_eval-make_stone_pickaxe-0013,30077980,RIGHT,east,east,1,east,1,0
+gpt2_sft,final_eval-make_stone_pickaxe-0014,30492050,UP,north east,north,1,,,0
+gpt2_sft,final_eval-make_stone_pickaxe-0015,30276001,DOWN,south,south,1,,,0
+gpt2_sft,final_eval-make_stone_pickaxe-0016,30077666,RIGHT,east,east,1,east,1,0
+gpt2_sft,final_eval-make_stone_pickaxe-0017,30267354,RIGHT,east,,,,,0
+gpt2_sft,final_eval-make_stone_pickaxe-0018,30468571,DOWN,south,south,1,south,1,0
+gpt2_sft,final_eval-make_stone_pickaxe-0019,30474463,LEFT,west,west,1,,,0
+gpt2_sft,final_eval-collect_iron-0000,30048367,RIGHT,south east,,,,,0
+gpt2_sft,final_eval-collect_iron-0001,30090207,DOWN,south east,,,,,0
+gpt2_sft,final_eval-collect_iron-0002,30036988,LEFT,south west,,,,,0
+gpt2_sft,final_eval-collect_iron-0003,30200376,UP,north east,north,1,north,1,0
+gpt2_sft,final_eval-collect_iron-0004,30184554,RIGHT,east,,,,,0
+gpt2_sft,final_eval-collect_iron-0005,30359365,RIGHT,east,,,,,0
+gpt2_sft,final_eval-collect_iron-0006,30090539,UP,north east,,,,,0
+gpt2_sft,final_eval-collect_iron-0007,30166609,RIGHT,east,east,1,,,0
+gpt2_sft,final_eval-collect_iron-0008,30060819,DO,north,,,,,1
+gpt2_sft,final_eval-collect_iron-0009,30331310,RIGHT,south west,,,,,0
+gpt2_sft,final_eval-collect_iron-0010,30024732,UP,north,,,,,0
+gpt2_sft,final_eval-collect_iron-0011,30228848,RIGHT,east,,,,,0
+gpt2_sft,final_eval-collect_iron-0012,30253982,DOWN,south,south,1,,,0
+gpt2_sft,final_eval-collect_iron-0013,30110952,UP,north west,north,1,,,0
+gpt2_sft,final_eval-collect_iron-0014,30245084,DO,north,,,,,1
+gpt2_sft,final_eval-collect_iron-0015,30288341,DOWN,south,,,,,0
+gpt2_sft,final_eval-collect_iron-0016,30269854,LEFT,west,west,1,west,1,0
+gpt2_sft,final_eval-collect_iron-0017,30009566,RIGHT,east,east,1,,,0
+gpt2_sft,final_eval-collect_iron-0018,30106085,RIGHT,south west,,,,,0
+gpt2_sft,final_eval-collect_iron-0019,30032205,RIGHT,south east,,,,,0
+r2_last,final_eval-place_table-0000,30477803,LEFT,north west,north,1,,,0
+r2_last,final_eval-place_table-0001,30447589,DOWN,south,south,1,south,1,0
+r2_last,final_eval-place_table-0002,30336708,DOWN,south,south,1,,,0
+r2_last,final_eval-place_table-0003,30190648,DO,north,,,,,1
+r2_last,final_eval-place_table-0004,30225103,LEFT,west,,,,,0
+r2_last,final_eval-place_table-0005,30338330,UP,north,,,north,1,0
+r2_last,final_eval-place_table-0006,30430100,DOWN,south west,south,1,,,0
+r2_last,final_eval-place_table-0007,30165199,LEFT,west,west,1,,,0
+r2_last,final_eval-place_table-0008,30108087,RIGHT,,east,0,east,1,0
+r2_last,final_eval-place_table-0009,30279155,DO,north,,,,,1
+r2_last,final_eval-place_table-0010,30087081,UP,north,north,1,,,0
+r2_last,final_eval-place_table-0011,30302523,DO,west,west,1,,,0
+r2_last,final_eval-place_table-0012,30363147,RIGHT,south east,,,,,0
+r2_last,final_eval-place_table-0013,30149148,DOWN,south east,,,,,0
+r2_last,final_eval-place_table-0014,30200078,RIGHT,east,east,1,,,0
+r2_last,final_eval-place_table-0015,30231521,DO,north,,,,,1
+r2_last,final_eval-place_table-0016,30109951,DO,north west,,,,,0
+r2_last,final_eval-place_table-0017,30224262,RIGHT,north west,,,,,0
+r2_last,final_eval-place_table-0018,30029309,DOWN,south,,,,,0
+r2_last,final_eval-place_table-0019,30477317,RIGHT,east,east,1,,,0
+r2_last,final_eval-make_wood_pickaxe-0000,30368868,RIGHT,south east,,,,,0
+r2_last,final_eval-make_wood_pickaxe-0001,30384746,DO,north east,north,1,,,0
+r2_last,final_eval-make_wood_pickaxe-0002,30190758,UP,north,,,,,0
+r2_last,final_eval-make_wood_pickaxe-0003,30353766,LEFT,west,,,west,1,0
+r2_last,final_eval-make_wood_pickaxe-0004,30404237,DO,north,,,,,1
+r2_last,final_eval-make_wood_pickaxe-0005,30189723,DOWN,south,south,1,south,1,0
+r2_last,final_eval-make_wood_pickaxe-0006,30358482,RIGHT,east,east,1,,,0
+r2_last,final_eval-make_wood_pickaxe-0007,30367740,UP,north west,north,1,,,0
+r2_last,final_eval-make_wood_pickaxe-0008,30119321,LEFT,west,west,1,,,0
+r2_last,final_eval-make_wood_pickaxe-0009,30380333,LEFT,west,,,,,0
+r2_last,final_eval-make_wood_pickaxe-0010,30421158,DOWN,south,,,,,0
+r2_last,final_eval-make_wood_pickaxe-0011,30165247,DO,north east,north,1,,,0
+r2_last,final_eval-make_wood_pickaxe-0012,30070523,DOWN,south west,,,,,0
+r2_last,final_eval-make_wood_pickaxe-0013,30391797,LEFT,north west,,,,,0
+r2_last,final_eval-make_wood_pickaxe-0014,30187645,LEFT,west,,,,,0
+r2_last,final_eval-make_wood_pickaxe-0015,30294188,LEFT,south west,,,,,0
+r2_last,final_eval-make_wood_pickaxe-0016,30002237,LEFT,north west,,,,,0
+r2_last,final_eval-make_wood_pickaxe-0017,30116627,DO,north,,,,,1
+r2_last,final_eval-make_wood_pickaxe-0018,30460204,DOWN,south,south,1,south,1,0
+r2_last,final_eval-make_wood_pickaxe-0019,30369406,UP,north,north,1,,,0
+r2_last,final_eval-collect_stone-0000,30144039,UP,north east,,,,,0
+r2_last,final_eval-collect_stone-0001,30379146,DO,north,,,,,1
+r2_last,final_eval-collect_stone-0002,30107640,RIGHT,east,,,,,0
+r2_last,final_eval-collect_stone-0003,30423701,LEFT,north west,,,,,0
+r2_last,final_eval-collect_stone-0004,30302950,DO,south west,,,,,0
+r2_last,final_eval-collect_stone-0005,30244431,RIGHT,east,east,1,east,1,0
+r2_last,final_eval-collect_stone-0006,30344906,DOWN,south,south,1,,,0
+r2_last,final_eval-collect_stone-0007,30027882,LEFT,west,west,1,,,0
+r2_last,final_eval-collect_stone-0008,30012508,RIGHT,east,east,1,,,0
+r2_last,final_eval-collect_stone-0009,30040036,LEFT,west,west,1,,,0
+r2_last,final_eval-collect_stone-0010,30360912,DO,north,,,,,1
+r2_last,final_eval-collect_stone-0011,30139607,DO,north,,,,,1
+r2_last,final_eval-collect_stone-0012,30062053,DOWN,south,south,1,,,0
+r2_last,final_eval-collect_stone-0013,30285937,LEFT,south west,,,,,0
+r2_last,final_eval-collect_stone-0014,30169431,RIGHT,east,east,1,,,0
+r2_last,final_eval-collect_stone-0015,30362768,RIGHT,east,east,1,,,0
+r2_last,final_eval-collect_stone-0016,30313935,RIGHT,east,east,1,,,0
+r2_last,final_eval-collect_stone-0017,30203052,LEFT,west,,,,,0
+r2_last,final_eval-collect_stone-0018,30176556,LEFT,north west,,,,,0
+r2_last,final_eval-collect_stone-0019,30208710,DOWN,south,south,1,,,0
+r2_last,final_eval-make_stone_pickaxe-0000,30274196,UP,north west,north,1,,,0
+r2_last,final_eval-make_stone_pickaxe-0001,30094641,DOWN,south,,,,,0
+r2_last,final_eval-make_stone_pickaxe-0002,30131113,DOWN,south,south,1,south,1,0
+r2_last,final_eval-make_stone_pickaxe-0003,30065704,DO,north,,,,,1
+r2_last,final_eval-make_stone_pickaxe-0004,30336984,DO,north,,,,,1
+r2_last,final_eval-make_stone_pickaxe-0005,30437759,DOWN,south,south,1,,,0
+r2_last,final_eval-make_stone_pickaxe-0006,30392467,NOOP,,,,south,0,0
+r2_last,final_eval-make_stone_pickaxe-0007,30387952,LEFT,north west,,,,,0
+r2_last,final_eval-make_stone_pickaxe-0008,30415984,RIGHT,east,east,1,,,0
+r2_last,final_eval-make_stone_pickaxe-0009,30226711,DO,north,,,,,1
+r2_last,final_eval-make_stone_pickaxe-0010,30475275,LEFT,west,west,1,west,1,0
+r2_last,final_eval-make_stone_pickaxe-0011,30142355,DOWN,south,south,1,,,0
+r2_last,final_eval-make_stone_pickaxe-0012,30205698,DOWN,south west,,,,,0
+r2_last,final_eval-make_stone_pickaxe-0013,30077980,RIGHT,east,east,1,east,1,0
+r2_last,final_eval-make_stone_pickaxe-0014,30492050,UP,north east,north,1,,,0
+r2_last,final_eval-make_stone_pickaxe-0015,30276001,DOWN,south,south,1,,,0
+r2_last,final_eval-make_stone_pickaxe-0016,30077666,RIGHT,east,east,1,east,1,0
+r2_last,final_eval-make_stone_pickaxe-0017,30267354,RIGHT,east,,,,,0
+r2_last,final_eval-make_stone_pickaxe-0018,30468571,DOWN,south,south,1,south,1,0
+r2_last,final_eval-make_stone_pickaxe-0019,30474463,LEFT,west,,,west,1,0
+r2_last,final_eval-collect_iron-0000,30048367,RIGHT,south east,,,,,0
+r2_last,final_eval-collect_iron-0001,30090207,DOWN,south east,,,,,0
+r2_last,final_eval-collect_iron-0002,30036988,LEFT,south west,,,,,0
+r2_last,final_eval-collect_iron-0003,30200376,UP,north east,north,1,north,1,0
+r2_last,final_eval-collect_iron-0004,30184554,RIGHT,east,,,,,0
+r2_last,final_eval-collect_iron-0005,30359365,RIGHT,east,,,,,0
+r2_last,final_eval-collect_iron-0006,30090539,UP,north east,,,,,0
+r2_last,final_eval-collect_iron-0007,30166609,RIGHT,east,east,1,,,0
+r2_last,final_eval-collect_iron-0008,30060819,DO,north,,,,,1
+r2_last,final_eval-collect_iron-0009,30331310,RIGHT,south west,,,,,0
+r2_last,final_eval-collect_iron-0010,30024732,UP,north,,,,,0
+r2_last,final_eval-collect_iron-0011,30228848,RIGHT,east,east,1,,,0
+r2_last,final_eval-collect_iron-0012,30253982,DOWN,south,south,1,,,0
+r2_last,final_eval-collect_iron-0013,30110952,UP,north west,north,1,,,0
+r2_last,final_eval-collect_iron-0014,30245084,DO,north,,,,,1
+r2_last,final_eval-collect_iron-0015,30288341,DOWN,south,,,,,0
+r2_last,final_eval-collect_iron-0016,30269854,LEFT,west,west,1,west,1,0
+r2_last,final_eval-collect_iron-0017,30009566,RIGHT,east,east,1,,,0
+r2_last,final_eval-collect_iron-0018,30106085,DOWN,south west,south,1,,,0
+r2_last,final_eval-collect_iron-0019,30032205,RIGHT,south east,,,,,0
+hybrid_sft,final_eval-place_table-0000,30477803,DO,north west,,,,,0
+hybrid_sft,final_eval-place_table-0001,30447589,DOWN,south,south,1,,,0
+hybrid_sft,final_eval-place_table-0002,30336708,DOWN,south,south,1,,,0
+hybrid_sft,final_eval-place_table-0003,30190648,DO,north,,,,,1
+hybrid_sft,final_eval-place_table-0004,30225103,LEFT,west,west,1,west,1,0
+hybrid_sft,final_eval-place_table-0005,30338330,UP,north,north,1,,,0
+hybrid_sft,final_eval-place_table-0006,30430100,DOWN,south west,south,1,,,0
+hybrid_sft,final_eval-place_table-0007,30165199,LEFT,west,west,1,,,0
+hybrid_sft,final_eval-place_table-0008,30108087,DOWN,,,,,,0
+hybrid_sft,final_eval-place_table-0009,30279155,DO,north,,,,,1
+hybrid_sft,final_eval-place_table-0010,30087081,UP,north,,,,,0
+hybrid_sft,final_eval-place_table-0011,30302523,NOOP,west,,,,,0
+hybrid_sft,final_eval-place_table-0012,30363147,DO,south east,,,,,0
+hybrid_sft,final_eval-place_table-0013,30149148,RIGHT,south east,,,,,0
+hybrid_sft,final_eval-place_table-0014,30200078,RIGHT,east,east,1,,,0
+hybrid_sft,final_eval-place_table-0015,30231521,DO,north,north,1,,,1
+hybrid_sft,final_eval-place_table-0016,30109951,UP,north west,north,1,,,0
+hybrid_sft,final_eval-place_table-0017,30224262,DO,north west,north,1,,,0
+hybrid_sft,final_eval-place_table-0018,30029309,DOWN,south,south,1,,,0
+hybrid_sft,final_eval-place_table-0019,30477317,RIGHT,east,,,,,0
+hybrid_sft,final_eval-make_wood_pickaxe-0000,30368868,DO,south east,south,1,,,0
+hybrid_sft,final_eval-make_wood_pickaxe-0001,30384746,DO,north east,north,1,,,0
+hybrid_sft,final_eval-make_wood_pickaxe-0002,30190758,LEFT,north,,,,,0
+hybrid_sft,final_eval-make_wood_pickaxe-0003,30353766,RIGHT,west,east,0,,,0
+hybrid_sft,final_eval-make_wood_pickaxe-0004,30404237,DO,north,,,,,1
+hybrid_sft,final_eval-make_wood_pickaxe-0005,30189723,DOWN,south,south,1,,,0
+hybrid_sft,final_eval-make_wood_pickaxe-0006,30358482,RIGHT,east,,,,,0
+hybrid_sft,final_eval-make_wood_pickaxe-0007,30367740,LEFT,north west,,,,,0
+hybrid_sft,final_eval-make_wood_pickaxe-0008,30119321,LEFT,west,west,1,west,1,0
+hybrid_sft,final_eval-make_wood_pickaxe-0009,30380333,LEFT,west,west,1,,,0
+hybrid_sft,final_eval-make_wood_pickaxe-0010,30421158,DOWN,south,south,1,south,1,0
+hybrid_sft,final_eval-make_wood_pickaxe-0011,30165247,DO,north east,north,1,,,0
+hybrid_sft,final_eval-make_wood_pickaxe-0012,30070523,LEFT,south west,,,,,0
+hybrid_sft,final_eval-make_wood_pickaxe-0013,30391797,DO,north west,north,1,,,0
+hybrid_sft,final_eval-make_wood_pickaxe-0014,30187645,LEFT,west,west,1,,,0
+hybrid_sft,final_eval-make_wood_pickaxe-0015,30294188,LEFT,south west,,,,,0
+hybrid_sft,final_eval-make_wood_pickaxe-0016,30002237,LEFT,north west,,,,,0
+hybrid_sft,final_eval-make_wood_pickaxe-0017,30116627,DO,north,,,,,1
+hybrid_sft,final_eval-make_wood_pickaxe-0018,30460204,DOWN,south,south,1,south,1,0
+hybrid_sft,final_eval-make_wood_pickaxe-0019,30369406,UP,north,,,,,0
+hybrid_sft,final_eval-collect_stone-0000,30144039,RIGHT,north east,,,,,0
+hybrid_sft,final_eval-collect_stone-0001,30379146,DO,north,,,,,1
+hybrid_sft,final_eval-collect_stone-0002,30107640,RIGHT,east,,,,,0
+hybrid_sft,final_eval-collect_stone-0003,30423701,LEFT,north west,,,,,0
+hybrid_sft,final_eval-collect_stone-0004,30302950,DOWN,south west,south,1,,,0
+hybrid_sft,final_eval-collect_stone-0005,30244431,RIGHT,east,east,1,,,0
+hybrid_sft,final_eval-collect_stone-0006,30344906,DOWN,south,south,1,south,1,0
+hybrid_sft,final_eval-collect_stone-0007,30027882,LEFT,west,,,west,1,0
+hybrid_sft,final_eval-collect_stone-0008,30012508,RIGHT,east,east,1,east,1,0
+hybrid_sft,final_eval-collect_stone-0009,30040036,LEFT,west,west,1,,,0
+hybrid_sft,final_eval-collect_stone-0010,30360912,DO,north,,,,,1
+hybrid_sft,final_eval-collect_stone-0011,30139607,DO,north,,,,,1
+hybrid_sft,final_eval-collect_stone-0012,30062053,DOWN,south,south,1,,,0
+hybrid_sft,final_eval-collect_stone-0013,30285937,DOWN,south west,south,1,,,0
+hybrid_sft,final_eval-collect_stone-0014,30169431,RIGHT,east,east,1,,,0
+hybrid_sft,final_eval-collect_stone-0015,30362768,RIGHT,east,east,1,,,0
+hybrid_sft,final_eval-collect_stone-0016,30313935,RIGHT,east,east,1,,,0
+hybrid_sft,final_eval-collect_stone-0017,30203052,LEFT,west,west,1,,,0
+hybrid_sft,final_eval-collect_stone-0018,30176556,LEFT,north west,west,1,,,0
+hybrid_sft,final_eval-collect_stone-0019,30208710,DOWN,south,south,1,,,0
+hybrid_sft,final_eval-make_stone_pickaxe-0000,30274196,LEFT,north west,,,,,0
+hybrid_sft,final_eval-make_stone_pickaxe-0001,30094641,DOWN,south,,,,,0
+hybrid_sft,final_eval-make_stone_pickaxe-0002,30131113,DOWN,south,south,1,,,0
+hybrid_sft,final_eval-make_stone_pickaxe-0003,30065704,DO,north,,,,,1
+hybrid_sft,final_eval-make_stone_pickaxe-0004,30336984,DO,north,,,,,1
+hybrid_sft,final_eval-make_stone_pickaxe-0005,30437759,DOWN,south,,,,,0
+hybrid_sft,final_eval-make_stone_pickaxe-0006,30392467,RIGHT,,,,east,1,0
+hybrid_sft,final_eval-make_stone_pickaxe-0007,30387952,UP,north west,,,,,0
+hybrid_sft,final_eval-make_stone_pickaxe-0008,30415984,RIGHT,east,east,1,,,0
+hybrid_sft,final_eval-make_stone_pickaxe-0009,30226711,DO,north,,,,,1
+hybrid_sft,final_eval-make_stone_pickaxe-0010,30475275,LEFT,west,west,1,,,0
+hybrid_sft,final_eval-make_stone_pickaxe-0011,30142355,DOWN,south,south,1,,,0
+hybrid_sft,final_eval-make_stone_pickaxe-0012,30205698,DOWN,south west,,,,,0
+hybrid_sft,final_eval-make_stone_pickaxe-0013,30077980,RIGHT,east,east,1,east,1,0
+hybrid_sft,final_eval-make_stone_pickaxe-0014,30492050,UP,north east,,,,,0
+hybrid_sft,final_eval-make_stone_pickaxe-0015,30276001,DOWN,south,south,1,,,0
+hybrid_sft,final_eval-make_stone_pickaxe-0016,30077666,RIGHT,east,,,east,1,0
+hybrid_sft,final_eval-make_stone_pickaxe-0017,30267354,RIGHT,east,east,1,east,1,0
+hybrid_sft,final_eval-make_stone_pickaxe-0018,30468571,DOWN,south,,,,,0
+hybrid_sft,final_eval-make_stone_pickaxe-0019,30474463,LEFT,west,west,1,,,0
+hybrid_sft,final_eval-collect_iron-0000,30048367,DOWN,south east,,,,,0
+hybrid_sft,final_eval-collect_iron-0001,30090207,DOWN,south east,,,,,0
+hybrid_sft,final_eval-collect_iron-0002,30036988,DOWN,south west,,,,,0
+hybrid_sft,final_eval-collect_iron-0003,30200376,UP,north east,,,,,0
+hybrid_sft,final_eval-collect_iron-0004,30184554,RIGHT,east,,,,,0
+hybrid_sft,final_eval-collect_iron-0005,30359365,RIGHT,east,,,,,0
+hybrid_sft,final_eval-collect_iron-0006,30090539,UP,north east,,,,,0
+hybrid_sft,final_eval-collect_iron-0007,30166609,RIGHT,east,,,,,0
+hybrid_sft,final_eval-collect_iron-0008,30060819,DO,north,,,,,1
+hybrid_sft,final_eval-collect_iron-0009,30331310,LEFT,south west,,,,,0
+hybrid_sft,final_eval-collect_iron-0010,30024732,UP,north,north,1,,,0
+hybrid_sft,final_eval-collect_iron-0011,30228848,RIGHT,east,east,1,,,0
+hybrid_sft,final_eval-collect_iron-0012,30253982,DOWN,south,south,1,,,0
+hybrid_sft,final_eval-collect_iron-0013,30110952,LEFT,north west,,,,,0
+hybrid_sft,final_eval-collect_iron-0014,30245084,DO,north,,,,,1
+hybrid_sft,final_eval-collect_iron-0015,30288341,DOWN,south,,,,,0
+hybrid_sft,final_eval-collect_iron-0016,30269854,LEFT,west,west,1,,,0
+hybrid_sft,final_eval-collect_iron-0017,30009566,RIGHT,east,east,1,,,0
+hybrid_sft,final_eval-collect_iron-0018,30106085,DOWN,south west,south,1,south,1,0
+hybrid_sft,final_eval-collect_iron-0019,30032205,DOWN,south east,,,,,0
+r1_last,final_eval-place_table-0000,30477803,DO,north west,,,,,0
+r1_last,final_eval-place_table-0001,30447589,DOWN,south,south,1,,,0
+r1_last,final_eval-place_table-0002,30336708,DOWN,south,south,1,,,0
+r1_last,final_eval-place_table-0003,30190648,DO,north,,,,,1
+r1_last,final_eval-place_table-0004,30225103,LEFT,west,west,1,west,1,0
+r1_last,final_eval-place_table-0005,30338330,UP,north,north,1,,,0
+r1_last,final_eval-place_table-0006,30430100,DO,south west,south,1,,,0
+r1_last,final_eval-place_table-0007,30165199,LEFT,west,west,1,west,1,0
+r1_last,final_eval-place_table-0008,30108087,UP,,north,0,north,1,0
+r1_last,final_eval-place_table-0009,30279155,DO,north,,,,,1
+r1_last,final_eval-place_table-0010,30087081,UP,north,,,,,0
+r1_last,final_eval-place_table-0011,30302523,LEFT,west,,,,,0
+r1_last,final_eval-place_table-0012,30363147,DO,south east,,,,,0
+r1_last,final_eval-place_table-0013,30149148,RIGHT,south east,,,,,0
+r1_last,final_eval-place_table-0014,30200078,RIGHT,east,east,1,,,0
+r1_last,final_eval-place_table-0015,30231521,DO,north,north,1,,,1
+r1_last,final_eval-place_table-0016,30109951,DOWN,north west,south,0,,,0
+r1_last,final_eval-place_table-0017,30224262,DO,north west,north,1,,,0
+r1_last,final_eval-place_table-0018,30029309,DOWN,south,south,1,,,0
+r1_last,final_eval-place_table-0019,30477317,RIGHT,east,,,,,0
+r1_last,final_eval-make_wood_pickaxe-0000,30368868,DOWN,south east,,,,,0
+r1_last,final_eval-make_wood_pickaxe-0001,30384746,DO,north east,north,1,,,0
+r1_last,final_eval-make_wood_pickaxe-0002,30190758,LEFT,north,,,,,0
+r1_last,final_eval-make_wood_pickaxe-0003,30353766,RIGHT,west,east,0,,,0
+r1_last,final_eval-make_wood_pickaxe-0004,30404237,DO,north,,,,,1
+r1_last,final_eval-make_wood_pickaxe-0005,30189723,DOWN,south,south,1,,,0
+r1_last,final_eval-make_wood_pickaxe-0006,30358482,RIGHT,east,east,1,,,0
+r1_last,final_eval-make_wood_pickaxe-0007,30367740,LEFT,north west,,,,,0
+r1_last,final_eval-make_wood_pickaxe-0008,30119321,LEFT,west,west,1,west,1,0
+r1_last,final_eval-make_wood_pickaxe-0009,30380333,LEFT,west,west,1,,,0
+r1_last,final_eval-make_wood_pickaxe-0010,30421158,DOWN,south,south,1,,,0
+r1_last,final_eval-make_wood_pickaxe-0011,30165247,DO,north east,north,1,,,0
+r1_last,final_eval-make_wood_pickaxe-0012,30070523,LEFT,south west,,,,,0
+r1_last,final_eval-make_wood_pickaxe-0013,30391797,DO,north west,north,1,,,0
+r1_last,final_eval-make_wood_pickaxe-0014,30187645,LEFT,west,,,,,0
+r1_last,final_eval-make_wood_pickaxe-0015,30294188,LEFT,south west,,,,,0
+r1_last,final_eval-make_wood_pickaxe-0016,30002237,LEFT,north west,,,,,0
+r1_last,final_eval-make_wood_pickaxe-0017,30116627,DO,north,,,,,1
+r1_last,final_eval-make_wood_pickaxe-0018,30460204,DOWN,south,south,1,south,1,0
+r1_last,final_eval-make_wood_pickaxe-0019,30369406,UP,north,,,,,0
+r1_last,final_eval-collect_stone-0000,30144039,UP,north east,,,,,0
+r1_last,final_eval-collect_stone-0001,30379146,DO,north,,,,,1
+r1_last,final_eval-collect_stone-0002,30107640,RIGHT,east,,,,,0
+r1_last,final_eval-collect_stone-0003,30423701,UP,north west,,,,,0
+r1_last,final_eval-collect_stone-0004,30302950,DOWN,south west,south,1,,,0
+r1_last,final_eval-collect_stone-0005,30244431,RIGHT,east,east,1,,,0
+r1_last,final_eval-collect_stone-0006,30344906,DOWN,south,south,1,south,1,0
+r1_last,final_eval-collect_stone-0007,30027882,LEFT,west,west,1,,,0
+r1_last,final_eval-collect_stone-0008,30012508,RIGHT,east,,,east,1,0
+r1_last,final_eval-collect_stone-0009,30040036,LEFT,west,west,1,,,0
+r1_last,final_eval-collect_stone-0010,30360912,DO,north,,,,,1
+r1_last,final_eval-collect_stone-0011,30139607,DO,north,,,,,1
+r1_last,final_eval-collect_stone-0012,30062053,DOWN,south,south,1,,,0
+r1_last,final_eval-collect_stone-0013,30285937,DOWN,south west,south,1,,,0
+r1_last,final_eval-collect_stone-0014,30169431,RIGHT,east,east,1,,,0
+r1_last,final_eval-collect_stone-0015,30362768,RIGHT,east,east,1,,,0
+r1_last,final_eval-collect_stone-0016,30313935,RIGHT,east,east,1,,,0
+r1_last,final_eval-collect_stone-0017,30203052,LEFT,west,west,1,,,0
+r1_last,final_eval-collect_stone-0018,30176556,DO,north west,north,1,,,0
+r1_last,final_eval-collect_stone-0019,30208710,DOWN,south,south,1,,,0
+r1_last,final_eval-make_stone_pickaxe-0000,30274196,LEFT,north west,,,,,0
+r1_last,final_eval-make_stone_pickaxe-0001,30094641,DOWN,south,,,,,0
+r1_last,final_eval-make_stone_pickaxe-0002,30131113,DOWN,south,south,1,,,0
+r1_last,final_eval-make_stone_pickaxe-0003,30065704,DO,north,,,,,1
+r1_last,final_eval-make_stone_pickaxe-0004,30336984,DO,north,,,,,1
+r1_last,final_eval-make_stone_pickaxe-0005,30437759,DOWN,south,,,,,0
+r1_last,final_eval-make_stone_pickaxe-0006,30392467,RIGHT,,,,east,1,0
+r1_last,final_eval-make_stone_pickaxe-0007,30387952,LEFT,north west,,,,,0
+r1_last,final_eval-make_stone_pickaxe-0008,30415984,RIGHT,east,east,1,,,0
+r1_last,final_eval-make_stone_pickaxe-0009,30226711,DO,north,,,,,1
+r1_last,final_eval-make_stone_pickaxe-0010,30475275,LEFT,west,west,1,,,0
+r1_last,final_eval-make_stone_pickaxe-0011,30142355,DOWN,south,south,1,,,0
+r1_last,final_eval-make_stone_pickaxe-0012,30205698,DOWN,south west,,,,,0
+r1_last,final_eval-make_stone_pickaxe-0013,30077980,RIGHT,east,east,1,east,1,0
+r1_last,final_eval-make_stone_pickaxe-0014,30492050,UP,north east,,,,,0
+r1_last,final_eval-make_stone_pickaxe-0015,30276001,DOWN,south,south,1,,,0
+r1_last,final_eval-make_stone_pickaxe-0016,30077666,RIGHT,east,east,1,,,0
+r1_last,final_eval-make_stone_pickaxe-0017,30267354,RIGHT,east,east,1,east,1,0
+r1_last,final_eval-make_stone_pickaxe-0018,30468571,DOWN,south,,,,,0
+r1_last,final_eval-make_stone_pickaxe-0019,30474463,LEFT,west,west,1,,,0
+r1_last,final_eval-collect_iron-0000,30048367,DOWN,south east,,,,,0
+r1_last,final_eval-collect_iron-0001,30090207,DOWN,south east,,,,,0
+r1_last,final_eval-collect_iron-0002,30036988,DOWN,south west,,,,,0
+r1_last,final_eval-collect_iron-0003,30200376,UP,north east,,,,,0
+r1_last,final_eval-collect_iron-0004,30184554,RIGHT,east,east,1,,,0
+r1_last,final_eval-collect_iron-0005,30359365,RIGHT,east,,,,,0
+r1_last,final_eval-collect_iron-0006,30090539,UP,north east,,,,,0
+r1_last,final_eval-collect_iron-0007,30166609,RIGHT,east,east,1,,,0
+r1_last,final_eval-collect_iron-0008,30060819,DO,north,,,,,1
+r1_last,final_eval-collect_iron-0009,30331310,LEFT,south west,,,,,0
+r1_last,final_eval-collect_iron-0010,30024732,UP,north,north,1,,,0
+r1_last,final_eval-collect_iron-0011,30228848,RIGHT,east,,,,,0
+r1_last,final_eval-collect_iron-0012,30253982,DOWN,south,south,1,,,0
+r1_last,final_eval-collect_iron-0013,30110952,LEFT,north west,,,,,0
+r1_last,final_eval-collect_iron-0014,30245084,DO,north,,,,,1
+r1_last,final_eval-collect_iron-0015,30288341,DOWN,south,,,,,0
+r1_last,final_eval-collect_iron-0016,30269854,LEFT,west,west,1,,,0
+r1_last,final_eval-collect_iron-0017,30009566,RIGHT,east,east,1,,,0
+r1_last,final_eval-collect_iron-0018,30106085,DOWN,south west,south,1,south,1,0
+r1_last,final_eval-collect_iron-0019,30032205,DOWN,south east,,,,,0
+hnet_sft,final_eval-place_table-0000,30477803,DO,north west,north,1,,,0
+hnet_sft,final_eval-place_table-0001,30447589,DOWN,south,south,1,,,0
+hnet_sft,final_eval-place_table-0002,30336708,DO,south,,,,,0
+hnet_sft,final_eval-place_table-0003,30190648,DO,north,,,,,1
+hnet_sft,final_eval-place_table-0004,30225103,LEFT,west,west,1,west,1,0
+hnet_sft,final_eval-place_table-0005,30338330,UP,north,north,1,,,0
+hnet_sft,final_eval-place_table-0006,30430100,LEFT,south west,,,,,0
+hnet_sft,final_eval-place_table-0007,30165199,LEFT,west,west,1,,,0
+hnet_sft,final_eval-place_table-0008,30108087,RIGHT,,,,east,1,0
+hnet_sft,final_eval-place_table-0009,30279155,DO,north,,,,,1
+hnet_sft,final_eval-place_table-0010,30087081,LEFT,north,,,,,0
+hnet_sft,final_eval-place_table-0011,30302523,LEFT,west,west,1,,,0
+hnet_sft,final_eval-place_table-0012,30363147,DOWN,south east,,,south,1,0
+hnet_sft,final_eval-place_table-0013,30149148,RIGHT,south east,,,,,0
+hnet_sft,final_eval-place_table-0014,30200078,RIGHT,east,east,1,,,0
+hnet_sft,final_eval-place_table-0015,30231521,DO,north,,,,,1
+hnet_sft,final_eval-place_table-0016,30109951,DOWN,north west,south,0,,,0
+hnet_sft,final_eval-place_table-0017,30224262,LEFT,north west,,,,,0
+hnet_sft,final_eval-place_table-0018,30029309,DOWN,south,south,1,,,0
+hnet_sft,final_eval-place_table-0019,30477317,RIGHT,east,east,1,,,0
+hnet_sft,final_eval-make_wood_pickaxe-0000,30368868,DOWN,south east,south,1,,,0
+hnet_sft,final_eval-make_wood_pickaxe-0001,30384746,DO,north east,north,1,,,0
+hnet_sft,final_eval-make_wood_pickaxe-0002,30190758,LEFT,north,,,,,0
+hnet_sft,final_eval-make_wood_pickaxe-0003,30353766,LEFT,west,west,1,west,1,0
+hnet_sft,final_eval-make_wood_pickaxe-0004,30404237,DO,north,,,,,1
+hnet_sft,final_eval-make_wood_pickaxe-0005,30189723,UP,south,north,0,,,0
+hnet_sft,final_eval-make_wood_pickaxe-0006,30358482,RIGHT,east,east,1,,,0
+hnet_sft,final_eval-make_wood_pickaxe-0007,30367740,LEFT,north west,west,1,,,0
+hnet_sft,final_eval-make_wood_pickaxe-0008,30119321,LEFT,west,west,1,,,0
+hnet_sft,final_eval-make_wood_pickaxe-0009,30380333,LEFT,west,west,1,,,0
+hnet_sft,final_eval-make_wood_pickaxe-0010,30421158,UP,south,north,0,,,0
+hnet_sft,final_eval-make_wood_pickaxe-0011,30165247,DO,north east,north,1,,,0
+hnet_sft,final_eval-make_wood_pickaxe-0012,30070523,LEFT,south west,,,,,0
+hnet_sft,final_eval-make_wood_pickaxe-0013,30391797,LEFT,north west,north,1,,,0
+hnet_sft,final_eval-make_wood_pickaxe-0014,30187645,LEFT,west,west,1,,,0
+hnet_sft,final_eval-make_wood_pickaxe-0015,30294188,DO,south west,south,1,,,0
+hnet_sft,final_eval-make_wood_pickaxe-0016,30002237,RIGHT,north west,,,,,0
+hnet_sft,final_eval-make_wood_pickaxe-0017,30116627,DO,north,,,,,1
+hnet_sft,final_eval-make_wood_pickaxe-0018,30460204,DO,south,south,1,,,0
+hnet_sft,final_eval-make_wood_pickaxe-0019,30369406,LEFT,north,,,,,0
+hnet_sft,final_eval-collect_stone-0000,30144039,RIGHT,north east,east,1,,,0
+hnet_sft,final_eval-collect_stone-0001,30379146,DO,north,,,,,1
+hnet_sft,final_eval-collect_stone-0002,30107640,RIGHT,east,,,,,0
+hnet_sft,final_eval-collect_stone-0003,30423701,UP,north west,north,1,,,0
+hnet_sft,final_eval-collect_stone-0004,30302950,DOWN,south west,south,1,,,0
+hnet_sft,final_eval-collect_stone-0005,30244431,RIGHT,east,east,1,,,0
+hnet_sft,final_eval-collect_stone-0006,30344906,DOWN,south,south,1,south,1,0
+hnet_sft,final_eval-collect_stone-0007,30027882,LEFT,west,west,1,,,0
+hnet_sft,final_eval-collect_stone-0008,30012508,RIGHT,east,east,1,east,1,0
+hnet_sft,final_eval-collect_stone-0009,30040036,LEFT,west,west,1,,,0
+hnet_sft,final_eval-collect_stone-0010,30360912,DO,north,,,,,1
+hnet_sft,final_eval-collect_stone-0011,30139607,DO,north,,,,,1
+hnet_sft,final_eval-collect_stone-0012,30062053,DOWN,south,,,,,0
+hnet_sft,final_eval-collect_stone-0013,30285937,DOWN,south west,south,1,,,0
+hnet_sft,final_eval-collect_stone-0014,30169431,DO,east,east,1,,,0
+hnet_sft,final_eval-collect_stone-0015,30362768,RIGHT,east,east,1,,,0
+hnet_sft,final_eval-collect_stone-0016,30313935,RIGHT,east,east,1,east,1,0
+hnet_sft,final_eval-collect_stone-0017,30203052,LEFT,west,west,1,,,0
+hnet_sft,final_eval-collect_stone-0018,30176556,UP,north west,,,,,0
+hnet_sft,final_eval-collect_stone-0019,30208710,DOWN,south,south,1,south,1,0
+hnet_sft,final_eval-make_stone_pickaxe-0000,30274196,UP,north west,,,north,1,0
+hnet_sft,final_eval-make_stone_pickaxe-0001,30094641,DOWN,south,,,,,0
+hnet_sft,final_eval-make_stone_pickaxe-0002,30131113,DOWN,south,south,1,,,0
+hnet_sft,final_eval-make_stone_pickaxe-0003,30065704,DO,north,,,,,1
+hnet_sft,final_eval-make_stone_pickaxe-0004,30336984,DO,north,,,,,1
+hnet_sft,final_eval-make_stone_pickaxe-0005,30437759,RIGHT,south,,,,,0
+hnet_sft,final_eval-make_stone_pickaxe-0006,30392467,UP,,,,north,1,0
+hnet_sft,final_eval-make_stone_pickaxe-0007,30387952,UP,north west,north,1,,,0
+hnet_sft,final_eval-make_stone_pickaxe-0008,30415984,RIGHT,east,east,1,,,0
+hnet_sft,final_eval-make_stone_pickaxe-0009,30226711,DO,north,,,,,1
+hnet_sft,final_eval-make_stone_pickaxe-0010,30475275,LEFT,west,west,1,,,0
+hnet_sft,final_eval-make_stone_pickaxe-0011,30142355,DOWN,south,,,,,0
+hnet_sft,final_eval-make_stone_pickaxe-0012,30205698,LEFT,south west,,,,,0
+hnet_sft,final_eval-make_stone_pickaxe-0013,30077980,RIGHT,east,east,1,,,0
+hnet_sft,final_eval-make_stone_pickaxe-0014,30492050,UP,north east,,,,,0
+hnet_sft,final_eval-make_stone_pickaxe-0015,30276001,DOWN,south,south,1,,,0
+hnet_sft,final_eval-make_stone_pickaxe-0016,30077666,RIGHT,east,east,1,east,1,0
+hnet_sft,final_eval-make_stone_pickaxe-0017,30267354,RIGHT,east,east,1,east,1,0
+hnet_sft,final_eval-make_stone_pickaxe-0018,30468571,DOWN,south,,,,,0
+hnet_sft,final_eval-make_stone_pickaxe-0019,30474463,LEFT,west,west,1,,,0
+hnet_sft,final_eval-collect_iron-0000,30048367,RIGHT,south east,,,,,0
+hnet_sft,final_eval-collect_iron-0001,30090207,UP,south east,,,,,0
+hnet_sft,final_eval-collect_iron-0002,30036988,DOWN,south west,south,1,,,0
+hnet_sft,final_eval-collect_iron-0003,30200376,RIGHT,north east,,,,,0
+hnet_sft,final_eval-collect_iron-0004,30184554,RIGHT,east,,,,,0
+hnet_sft,final_eval-collect_iron-0005,30359365,RIGHT,east,,,,,0
+hnet_sft,final_eval-collect_iron-0006,30090539,LEFT,north east,,,,,0
+hnet_sft,final_eval-collect_iron-0007,30166609,RIGHT,east,,,,,0
+hnet_sft,final_eval-collect_iron-0008,30060819,DO,north,,,,,1
+hnet_sft,final_eval-collect_iron-0009,30331310,RIGHT,south west,,,,,0
+hnet_sft,final_eval-collect_iron-0010,30024732,UP,north,north,1,,,0
+hnet_sft,final_eval-collect_iron-0011,30228848,RIGHT,east,,,,,0
+hnet_sft,final_eval-collect_iron-0012,30253982,LEFT,south,,,,,0
+hnet_sft,final_eval-collect_iron-0013,30110952,LEFT,north west,,,,,0
+hnet_sft,final_eval-collect_iron-0014,30245084,DO,north,,,,,1
+hnet_sft,final_eval-collect_iron-0015,30288341,DOWN,south,,,,,0
+hnet_sft,final_eval-collect_iron-0016,30269854,LEFT,west,west,1,west,1,0
+hnet_sft,final_eval-collect_iron-0017,30009566,RIGHT,east,east,1,,,0
+hnet_sft,final_eval-collect_iron-0018,30106085,DOWN,south west,south,1,south,1,0
+hnet_sft,final_eval-collect_iron-0019,30032205,LEFT,south east,,,,,0
+r2_best,final_eval-place_table-0000,30477803,LEFT,north west,north,1,,,0
+r2_best,final_eval-place_table-0001,30447589,DOWN,south,south,1,,,0
+r2_best,final_eval-place_table-0002,30336708,DOWN,south,south,1,,,0
+r2_best,final_eval-place_table-0003,30190648,DO,north,,,,,1
+r2_best,final_eval-place_table-0004,30225103,LEFT,west,,,,,0
+r2_best,final_eval-place_table-0005,30338330,UP,north,north,1,north,1,0
+r2_best,final_eval-place_table-0006,30430100,DOWN,south west,south,1,,,0
+r2_best,final_eval-place_table-0007,30165199,LEFT,west,west,1,,,0
+r2_best,final_eval-place_table-0008,30108087,LEFT,,,,,,0
+r2_best,final_eval-place_table-0009,30279155,DO,north,north,1,,,1
+r2_best,final_eval-place_table-0010,30087081,UP,north,north,1,,,0
+r2_best,final_eval-place_table-0011,30302523,LEFT,west,west,1,,,0
+r2_best,final_eval-place_table-0012,30363147,RIGHT,south east,,,,,0
+r2_best,final_eval-place_table-0013,30149148,DO,south east,south,1,,,0
+r2_best,final_eval-place_table-0014,30200078,RIGHT,east,east,1,,,0
+r2_best,final_eval-place_table-0015,30231521,DO,north,,,,,1
+r2_best,final_eval-place_table-0016,30109951,UP,north west,north,1,north,1,0
+r2_best,final_eval-place_table-0017,30224262,UP,north west,north,1,,,0
+r2_best,final_eval-place_table-0018,30029309,DOWN,south,south,1,south,1,0
+r2_best,final_eval-place_table-0019,30477317,RIGHT,east,east,1,,,0
+r2_best,final_eval-make_wood_pickaxe-0000,30368868,DOWN,south east,,,,,0
+r2_best,final_eval-make_wood_pickaxe-0001,30384746,DO,north east,north,1,,,0
+r2_best,final_eval-make_wood_pickaxe-0002,30190758,UP,north,,,,,0
+r2_best,final_eval-make_wood_pickaxe-0003,30353766,LEFT,west,west,1,,,0
+r2_best,final_eval-make_wood_pickaxe-0004,30404237,DO,north,,,,,1
+r2_best,final_eval-make_wood_pickaxe-0005,30189723,DOWN,south,,,,,0
+r2_best,final_eval-make_wood_pickaxe-0006,30358482,RIGHT,east,east,1,,,0
+r2_best,final_eval-make_wood_pickaxe-0007,30367740,UP,north west,north,1,,,0
+r2_best,final_eval-make_wood_pickaxe-0008,30119321,LEFT,west,west,1,,,0
+r2_best,final_eval-make_wood_pickaxe-0009,30380333,LEFT,west,,,,,0
+r2_best,final_eval-make_wood_pickaxe-0010,30421158,DO,south,,,,,0
+r2_best,final_eval-make_wood_pickaxe-0011,30165247,DO,north east,north,1,,,0
+r2_best,final_eval-make_wood_pickaxe-0012,30070523,DOWN,south west,,,,,0
+r2_best,final_eval-make_wood_pickaxe-0013,30391797,LEFT,north west,,,,,0
+r2_best,final_eval-make_wood_pickaxe-0014,30187645,LEFT,west,,,,,0
+r2_best,final_eval-make_wood_pickaxe-0015,30294188,LEFT,south west,,,,,0
+r2_best,final_eval-make_wood_pickaxe-0016,30002237,LEFT,north west,,,,,0
+r2_best,final_eval-make_wood_pickaxe-0017,30116627,DO,north,,,,,1
+r2_best,final_eval-make_wood_pickaxe-0018,30460204,DOWN,south,south,1,south,1,0
+r2_best,final_eval-make_wood_pickaxe-0019,30369406,UP,north,north,1,,,0
+r2_best,final_eval-collect_stone-0000,30144039,UP,north east,,,,,0
+r2_best,final_eval-collect_stone-0001,30379146,DO,north,,,,,1
+r2_best,final_eval-collect_stone-0002,30107640,RIGHT,east,,,,,0
+r2_best,final_eval-collect_stone-0003,30423701,LEFT,north west,,,,,0
+r2_best,final_eval-collect_stone-0004,30302950,DO,south west,,,,,0
+r2_best,final_eval-collect_stone-0005,30244431,RIGHT,east,east,1,east,1,0
+r2_best,final_eval-collect_stone-0006,30344906,DOWN,south,south,1,,,0
+r2_best,final_eval-collect_stone-0007,30027882,LEFT,west,west,1,,,0
+r2_best,final_eval-collect_stone-0008,30012508,RIGHT,east,east,1,,,0
+r2_best,final_eval-collect_stone-0009,30040036,LEFT,west,west,1,,,0
+r2_best,final_eval-collect_stone-0010,30360912,DO,north,,,,,1
+r2_best,final_eval-collect_stone-0011,30139607,DO,north,,,,,1
+r2_best,final_eval-collect_stone-0012,30062053,DOWN,south,south,1,,,0
+r2_best,final_eval-collect_stone-0013,30285937,LEFT,south west,,,,,0
+r2_best,final_eval-collect_stone-0014,30169431,RIGHT,east,east,1,,,0
+r2_best,final_eval-collect_stone-0015,30362768,RIGHT,east,east,1,,,0
+r2_best,final_eval-collect_stone-0016,30313935,RIGHT,east,east,1,,,0
+r2_best,final_eval-collect_stone-0017,30203052,LEFT,west,,,,,0
+r2_best,final_eval-collect_stone-0018,30176556,LEFT,north west,,,,,0
+r2_best,final_eval-collect_stone-0019,30208710,DOWN,south,south,1,south,1,0
+r2_best,final_eval-make_stone_pickaxe-0000,30274196,LEFT,north west,,,,,0
+r2_best,final_eval-make_stone_pickaxe-0001,30094641,DOWN,south,,,,,0
+r2_best,final_eval-make_stone_pickaxe-0002,30131113,DOWN,south,south,1,south,1,0
+r2_best,final_eval-make_stone_pickaxe-0003,30065704,DO,north,,,,,1
+r2_best,final_eval-make_stone_pickaxe-0004,30336984,DO,north,,,,,1
+r2_best,final_eval-make_stone_pickaxe-0005,30437759,DOWN,south,south,1,,,0
+r2_best,final_eval-make_stone_pickaxe-0006,30392467,DOWN,,,,south,1,0
+r2_best,final_eval-make_stone_pickaxe-0007,30387952,LEFT,north west,,,,,0
+r2_best,final_eval-make_stone_pickaxe-0008,30415984,RIGHT,east,east,1,,,0
+r2_best,final_eval-make_stone_pickaxe-0009,30226711,DO,north,,,,,1
+r2_best,final_eval-make_stone_pickaxe-0010,30475275,LEFT,west,west,1,west,1,0
+r2_best,final_eval-make_stone_pickaxe-0011,30142355,DOWN,south,south,1,,,0
+r2_best,final_eval-make_stone_pickaxe-0012,30205698,DOWN,south west,,,,,0
+r2_best,final_eval-make_stone_pickaxe-0013,30077980,RIGHT,east,east,1,east,1,0
+r2_best,final_eval-make_stone_pickaxe-0014,30492050,UP,north east,north,1,,,0
+r2_best,final_eval-make_stone_pickaxe-0015,30276001,DOWN,south,south,1,,,0
+r2_best,final_eval-make_stone_pickaxe-0016,30077666,RIGHT,east,east,1,east,1,0
+r2_best,final_eval-make_stone_pickaxe-0017,30267354,RIGHT,east,,,,,0
+r2_best,final_eval-make_stone_pickaxe-0018,30468571,DOWN,south,south,1,south,1,0
+r2_best,final_eval-make_stone_pickaxe-0019,30474463,RIGHT,west,west,1,,,0
+r2_best,final_eval-collect_iron-0000,30048367,RIGHT,south east,,,,,0
+r2_best,final_eval-collect_iron-0001,30090207,DOWN,south east,,,,,0
+r2_best,final_eval-collect_iron-0002,30036988,DOWN,south west,,,,,0
+r2_best,final_eval-collect_iron-0003,30200376,UP,north east,north,1,north,1,0
+r2_best,final_eval-collect_iron-0004,30184554,RIGHT,east,,,,,0
+r2_best,final_eval-collect_iron-0005,30359365,RIGHT,east,east,1,,,0
+r2_best,final_eval-collect_iron-0006,30090539,UP,north east,,,,,0
+r2_best,final_eval-collect_iron-0007,30166609,RIGHT,east,,,east,1,0
+r2_best,final_eval-collect_iron-0008,30060819,DO,north,,,,,1
+r2_best,final_eval-collect_iron-0009,30331310,RIGHT,south west,,,,,0
+r2_best,final_eval-collect_iron-0010,30024732,UP,north,,,,,0
+r2_best,final_eval-collect_iron-0011,30228848,RIGHT,east,,,,,0
+r2_best,final_eval-collect_iron-0012,30253982,DOWN,south,south,1,,,0
+r2_best,final_eval-collect_iron-0013,30110952,UP,north west,,,,,0
+r2_best,final_eval-collect_iron-0014,30245084,DO,north,,,,,1
+r2_best,final_eval-collect_iron-0015,30288341,DOWN,south,,,,,0
+r2_best,final_eval-collect_iron-0016,30269854,LEFT,west,west,1,west,1,0
+r2_best,final_eval-collect_iron-0017,30009566,RIGHT,east,east,1,,,0
+r2_best,final_eval-collect_iron-0018,30106085,DOWN,south west,,,,,0
+r2_best,final_eval-collect_iron-0019,30032205,RIGHT,south east,,,,,0
+r3_last,final_eval-place_table-0000,30477803,DO,north west,,,,,0
+r3_last,final_eval-place_table-0001,30447589,DOWN,south,south,1,,,0
+r3_last,final_eval-place_table-0002,30336708,DO,south,south,1,,,0
+r3_last,final_eval-place_table-0003,30190648,DO,north,,,,,1
+r3_last,final_eval-place_table-0004,30225103,LEFT,west,west,1,west,1,0
+r3_last,final_eval-place_table-0005,30338330,UP,north,north,1,,,0
+r3_last,final_eval-place_table-0006,30430100,DOWN,south west,south,1,,,0
+r3_last,final_eval-place_table-0007,30165199,LEFT,west,west,1,,,0
+r3_last,final_eval-place_table-0008,30108087,DOWN,,,,south,1,0
+r3_last,final_eval-place_table-0009,30279155,DO,north,,,,,1
+r3_last,final_eval-place_table-0010,30087081,UP,north,,,,,0
+r3_last,final_eval-place_table-0011,30302523,DO,west,west,1,,,0
+r3_last,final_eval-place_table-0012,30363147,DO,south east,,,,,0
+r3_last,final_eval-place_table-0013,30149148,RIGHT,south east,,,,,0
+r3_last,final_eval-place_table-0014,30200078,RIGHT,east,east,1,,,0
+r3_last,final_eval-place_table-0015,30231521,DO,north,north,1,,,1
+r3_last,final_eval-place_table-0016,30109951,UP,north west,north,1,,,0
+r3_last,final_eval-place_table-0017,30224262,DO,north west,north,1,,,0
+r3_last,final_eval-place_table-0018,30029309,DOWN,south,south,1,,,0
+r3_last,final_eval-place_table-0019,30477317,RIGHT,east,,,,,0
+r3_last,final_eval-make_wood_pickaxe-0000,30368868,DOWN,south east,south,1,,,0
+r3_last,final_eval-make_wood_pickaxe-0001,30384746,DO,north east,north,1,,,0
+r3_last,final_eval-make_wood_pickaxe-0002,30190758,UP,north,north,1,,,0
+r3_last,final_eval-make_wood_pickaxe-0003,30353766,LEFT,west,west,1,,,0
+r3_last,final_eval-make_wood_pickaxe-0004,30404237,DO,north,,,,,1
+r3_last,final_eval-make_wood_pickaxe-0005,30189723,DOWN,south,south,1,,,0
+r3_last,final_eval-make_wood_pickaxe-0006,30358482,DO,east,east,1,,,0
+r3_last,final_eval-make_wood_pickaxe-0007,30367740,LEFT,north west,,,,,0
+r3_last,final_eval-make_wood_pickaxe-0008,30119321,LEFT,west,west,1,west,1,0
+r3_last,final_eval-make_wood_pickaxe-0009,30380333,LEFT,west,west,1,,,0
+r3_last,final_eval-make_wood_pickaxe-0010,30421158,DOWN,south,south,1,south,1,0
+r3_last,final_eval-make_wood_pickaxe-0011,30165247,DO,north east,north,1,,,0
+r3_last,final_eval-make_wood_pickaxe-0012,30070523,LEFT,south west,,,,,0
+r3_last,final_eval-make_wood_pickaxe-0013,30391797,DO,north west,,,,,0
+r3_last,final_eval-make_wood_pickaxe-0014,30187645,LEFT,west,,,,,0
+r3_last,final_eval-make_wood_pickaxe-0015,30294188,LEFT,south west,,,,,0
+r3_last,final_eval-make_wood_pickaxe-0016,30002237,LEFT,north west,,,,,0
+r3_last,final_eval-make_wood_pickaxe-0017,30116627,DO,north,,,,,1
+r3_last,final_eval-make_wood_pickaxe-0018,30460204,DOWN,south,south,1,south,1,0
+r3_last,final_eval-make_wood_pickaxe-0019,30369406,UP,north,,,,,0
+r3_last,final_eval-collect_stone-0000,30144039,RIGHT,north east,,,,,0
+r3_last,final_eval-collect_stone-0001,30379146,DO,north,,,,,1
+r3_last,final_eval-collect_stone-0002,30107640,RIGHT,east,,,,,0
+r3_last,final_eval-collect_stone-0003,30423701,UP,north west,,,,,0
+r3_last,final_eval-collect_stone-0004,30302950,DOWN,south west,south,1,,,0
+r3_last,final_eval-collect_stone-0005,30244431,RIGHT,east,east,1,,,0
+r3_last,final_eval-collect_stone-0006,30344906,DOWN,south,south,1,south,1,0
+r3_last,final_eval-collect_stone-0007,30027882,LEFT,west,,,west,1,0
+r3_last,final_eval-collect_stone-0008,30012508,RIGHT,east,,,east,1,0
+r3_last,final_eval-collect_stone-0009,30040036,LEFT,west,west,1,,,0
+r3_last,final_eval-collect_stone-0010,30360912,DO,north,,,,,1
+r3_last,final_eval-collect_stone-0011,30139607,DO,north,,,,,1
+r3_last,final_eval-collect_stone-0012,30062053,DOWN,south,south,1,,,0
+r3_last,final_eval-collect_stone-0013,30285937,DOWN,south west,south,1,,,0
+r3_last,final_eval-collect_stone-0014,30169431,RIGHT,east,east,1,,,0
+r3_last,final_eval-collect_stone-0015,30362768,RIGHT,east,,,east,1,0
+r3_last,final_eval-collect_stone-0016,30313935,RIGHT,east,east,1,,,0
+r3_last,final_eval-collect_stone-0017,30203052,LEFT,west,west,1,,,0
+r3_last,final_eval-collect_stone-0018,30176556,DO,north west,,,,,0
+r3_last,final_eval-collect_stone-0019,30208710,DOWN,south,south,1,,,0
+r3_last,final_eval-make_stone_pickaxe-0000,30274196,LEFT,north west,,,,,0
+r3_last,final_eval-make_stone_pickaxe-0001,30094641,DOWN,south,,,,,0
+r3_last,final_eval-make_stone_pickaxe-0002,30131113,DOWN,south,south,1,,,0
+r3_last,final_eval-make_stone_pickaxe-0003,30065704,DO,north,,,,,1
+r3_last,final_eval-make_stone_pickaxe-0004,30336984,DO,north,,,,,1
+r3_last,final_eval-make_stone_pickaxe-0005,30437759,DOWN,south,,,,,0
+r3_last,final_eval-make_stone_pickaxe-0006,30392467,RIGHT,,,,east,1,0
+r3_last,final_eval-make_stone_pickaxe-0007,30387952,UP,north west,north,1,,,0
+r3_last,final_eval-make_stone_pickaxe-0008,30415984,RIGHT,east,east,1,,,0
+r3_last,final_eval-make_stone_pickaxe-0009,30226711,DO,north,,,,,1
+r3_last,final_eval-make_stone_pickaxe-0010,30475275,LEFT,west,west,1,,,0
+r3_last,final_eval-make_stone_pickaxe-0011,30142355,DOWN,south,south,1,,,0
+r3_last,final_eval-make_stone_pickaxe-0012,30205698,DOWN,south west,,,,,0
+r3_last,final_eval-make_stone_pickaxe-0013,30077980,RIGHT,east,east,1,east,1,0
+r3_last,final_eval-make_stone_pickaxe-0014,30492050,UP,north east,,,,,0
+r3_last,final_eval-make_stone_pickaxe-0015,30276001,DOWN,south,south,1,,,0
+r3_last,final_eval-make_stone_pickaxe-0016,30077666,RIGHT,east,east,1,,,0
+r3_last,final_eval-make_stone_pickaxe-0017,30267354,RIGHT,east,east,1,east,1,0
+r3_last,final_eval-make_stone_pickaxe-0018,30468571,DOWN,south,,,,,0
+r3_last,final_eval-make_stone_pickaxe-0019,30474463,LEFT,west,west,1,,,0
+r3_last,final_eval-collect_iron-0000,30048367,DOWN,south east,,,,,0
+r3_last,final_eval-collect_iron-0001,30090207,DOWN,south east,,,,,0
+r3_last,final_eval-collect_iron-0002,30036988,DOWN,south west,,,,,0
+r3_last,final_eval-collect_iron-0003,30200376,UP,north east,,,,,0
+r3_last,final_eval-collect_iron-0004,30184554,RIGHT,east,,,,,0
+r3_last,final_eval-collect_iron-0005,30359365,RIGHT,east,,,,,0
+r3_last,final_eval-collect_iron-0006,30090539,UP,north east,,,,,0
+r3_last,final_eval-collect_iron-0007,30166609,RIGHT,east,,,,,0
+r3_last,final_eval-collect_iron-0008,30060819,DO,north,,,,,1
+r3_last,final_eval-collect_iron-0009,30331310,LEFT,south west,,,,,0
+r3_last,final_eval-collect_iron-0010,30024732,UP,north,north,1,,,0
+r3_last,final_eval-collect_iron-0011,30228848,RIGHT,east,east,1,,,0
+r3_last,final_eval-collect_iron-0012,30253982,DOWN,south,south,1,,,0
+r3_last,final_eval-collect_iron-0013,30110952,LEFT,north west,,,,,0
+r3_last,final_eval-collect_iron-0014,30245084,DO,north,,,,,1
+r3_last,final_eval-collect_iron-0015,30288341,DOWN,south,,,,,0
+r3_last,final_eval-collect_iron-0016,30269854,LEFT,west,west,1,,,0
+r3_last,final_eval-collect_iron-0017,30009566,RIGHT,east,east,1,,,0
+r3_last,final_eval-collect_iron-0018,30106085,DOWN,south west,south,1,south,1,0
+r3_last,final_eval-collect_iron-0019,30032205,DOWN,south east,,,,,0

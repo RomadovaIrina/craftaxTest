@@ -66,6 +66,29 @@
       });
     }
     el("events").innerHTML = html + "</tbody></table></div>";
+    const group = points[selected].runs;
+    const picked = group.map((r,j) => [labels[j], r]).filter(([,r]) => r.won).sort((a,b) => a[1].steps-b[1].steps);
+    const texts = [];
+    if (!picked.length) texts.push('Все три попытки закончились без цели. Самый низкий крестик означает самый короткий проигрыш.');
+    else if (picked.length === 1) texts.push('Здесь справился только ' + picked[0][0] + '. Время до успеха с остальными сравнить нельзя.');
+    else {
+      const dt = picked.at(-1)[1].steps-picked[0][1].steps;
+      texts.push(dt ? 'Среди успешных попыток самый короткий путь у ' + picked[0][0] + '. Разброс составил ' + dt + ' ходов.' : 'У всех успешных попыток одинаковое число шагов.');
+    }
+    const names = ['дерево','стол','деревянная кирка','камень','каменная кирка','железо'];
+    const target = ['place_table','make_wood_pickaxe','collect_stone','make_stone_pickaxe','collect_iron'].indexOf(goal.value)+1;
+    group.forEach((r,j) => {
+      if (r.won) return;
+      const last = r.times.slice(0,target).findLastIndex(v => v != null);
+      let result = last < 0 ? 'не удалось собрать дерево' : 'последний пройденный этап — ' + names[last] + ' (шаг ' + r.times[last] + ')';
+      if (target === 5 && last === 4) result += r.ore == null ? ', дальше руда в обзор не попала' : ', руда была видна, до добычи дело не дошло';
+      texts.push(labels[j] + ' — ' + result + '.');
+    });
+    const caption = document.createElement('p');
+    caption.className = 'reading';
+    caption.textContent = 'Карта ' + points[selected].seed + '. ' + texts.join(' ');
+    el('events').prepend(caption);
+
   }
   function populate() {
     const points = rows();
